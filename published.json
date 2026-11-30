@@ -1,6 +1,15 @@
 {
   "items": [
-     {
+    {
+      "title": "النشرة اليمنية اليومية - العدد 57",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue57-newsletter.html",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2026-11-29T00:00:00+03:00",
+      "date_precision": "day"
+    },
+    {
       "title": "النشرة اليمنية اليومية - العدد 56",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue56-newsletter.html",
       "source": "شبكة أبو الأنوف الإعلامية",
@@ -8,7 +17,7 @@
       "verification": "attributed",
       "published_at": "2026-11-28T00:00:00+03:00",
       "date_precision": "day"
-    },  
+    },
     {
       "title": "العدد 55: المالية تعلن إنجاز إجراءات بدل الغلاء والعلاوات",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue55-newsletter.html",

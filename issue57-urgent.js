@@ -1,0 +1,1 @@
+(()=>{function run(){document.querySelectorAll('.urgent57').forEach(b=>b.hidden=Date.now()>=Date.parse(b.dataset.until))}run();setInterval(run,1000)})();
