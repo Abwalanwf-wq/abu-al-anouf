@@ -16,139 +16,135 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
-
-      - name: Publish latest issue
+      - name: Publish next approved issue
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: "-1004435255882"
         run: |
           python - <<'PY'
-          import os
-          import re
-          import json
-          import subprocess
-          import urllib.request
-          import urllib.error
+          import os, re, json, subprocess
+          import urllib.request, urllib.error
           from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin
 
-          base = "https://abwalanwf-wq.github.io/abu-al-anouf/"
-          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-          channel = os.environ["TELEGRAM_CHANNEL"]
-          state = Path(".github/telegram-last-issue.txt")
-
+          base = 'https://abwalanwf-wq.github.io/abu-al-anouf/'
+          token = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
+          channel = os.environ['TELEGRAM_CHANNEL']
+          state = Path('.github/telegram-last-issue.txt')
           if not token:
-              raise SystemExit("Missing Telegram secret")
+              raise SystemExit('Missing Telegram secret')
 
           def api(method, data):
+              req = urllib.request.Request(
+                  'https://api.telegram.org/bot' + token + '/' + method,
+                  data=json.dumps(data).encode(),
+                  headers={'Content-Type': 'application/json'})
               try:
-                  req = urllib.request.Request(
-                      "https://api.telegram.org/bot" + token + "/" + method,
-                      data=json.dumps(data).encode(),
-                      headers={"Content-Type": "application/json"}
-                  )
                   with urllib.request.urlopen(req, timeout=30) as r:
                       result = json.load(r)
               except urllib.error.HTTPError as e:
-                  raise SystemExit(f"Telegram {method}: HTTP {e.code}")
+                  raise SystemExit(f'Telegram {method}: HTTP {e.code}')
               except Exception:
-                  raise SystemExit(f"Telegram {method}: connection failed")
-
-              if not result.get("ok"):
-                  raise SystemExit(f"Telegram {method}: rejected")
-
-              print(f"Telegram {method}: OK")
-              return result["result"]
-
-          bot = api("getMe", {})
-
-          if bot.get("username", "").lower() != "abualanoufmediabot":
-              raise SystemExit("Unexpected bot username")
-
-          chat = api("getChat", {"chat_id": channel})
-
-          member = api("getChatMember", {
-              "chat_id": chat["id"],
-              "user_id": bot["id"]
-          })
-
-          if chat.get("type") != "channel":
-              raise SystemExit("Target is not a channel")
-
-          if not member.get("can_post_messages"):
-              raise SystemExit("Bot needs permission to post messages")
-
-          print("Channel permissions: OK")
+                  raise SystemExit(f'Telegram {method}: connection failed')
+              if not result.get('ok'):
+                  raise SystemExit(f'Telegram {method}: rejected')
+              print(f'Telegram {method}: OK')
+              return result['result']
 
           def fetch(url):
               try:
-                  with urllib.request.urlopen(url, timeout=20) as r:
+                  req = urllib.request.Request(url, headers={'User-Agent': 'AbuAlAnoufPublisher/2.0'})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      if not r.geturl().startswith(base):
+                          raise ValueError('Unexpected redirect')
                       return r.read()
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f'Website HTTP {e.code}: {url}')
               except Exception:
-                  raise SystemExit("Website check failed: " + url)
+                  raise SystemExit('Website check failed: ' + url)
 
-          data = json.loads(fetch(base + "published.json"))
-          numbers = []
+          class PosterParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.poster = None
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == 'meta' and attrs.get('property') == 'og:image':
+                      self.poster = attrs.get('content')
 
-          for item in data.get("items", []):
-              url = item.get("url", "")
-              if item.get("status") == "published" and url.startswith(base):
-                  match = re.match(r"issue(\d+)-newsletter\.html", url[len(base):])
+          if not state.exists():
+              raise SystemExit('Publication state missing; verify history')
+          previous, status = state.read_text().split()
+          if status != 'sent':
+              raise SystemExit('Previous publication needs verification')
+          previous = int(previous)
+          data = json.loads(fetch(base + 'published.json'))
+          numbers = set()
+          for item in data.get('items', []):
+              url = item.get('url', '')
+              if item.get('status') == 'published' and url.startswith(base):
+                  match = re.fullmatch(r'issue(\d+)-newsletter\.html', url[len(base):])
                   if match:
-                      numbers.append(int(match.group(1)))
+                      numbers.add(int(match.group(1)))
+          candidates = sorted(n for n in numbers if n >= 55 and n > previous)
+          if not candidates:
+              print('No new approved issue')
+              raise SystemExit(0)
+          number = candidates[0]
+          if number != max(55, previous + 1):
+              raise SystemExit('Missing preceding issue; verify history')
+          newsletter = base + f'issue{number}-newsletter.html'
+          newspaper = base + f'issue{number}-newspaper.html'
+          for page in (newsletter, newspaper):
+              parser = PosterParser()
+              parser.feed(fetch(page).decode('utf-8', errors='replace'))
+              if not parser.poster:
+                  raise SystemExit('Missing og:image: ' + page)
+              image_url = urljoin(page, parser.poster)
+              if page == newsletter:
+                  poster = image_url
+              elif image_url != poster:
+                  raise SystemExit('Poster mismatch between issue pages')
+          if not poster.startswith(base):
+              raise SystemExit('Poster is outside official website')
+          image = fetch(poster)
+          if not image.startswith((b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n')):
+              raise SystemExit('Invalid JPEG or PNG poster')
+          if len(image) > 10000000:
+              raise SystemExit('Poster exceeds Telegram size limit')
+          print('Verified issue:', number, 'Poster:', poster, 'Bytes:', len(image))
 
-          if not numbers:
-              raise SystemExit("No approved issue found")
-
-          number = max(numbers)
-
-          if number < 54:
-              raise SystemExit("Old issue skipped")
-
-          if state.exists():
-              previous, status = state.read_text().split()
-              if status == "pending":
-                  raise SystemExit("Previous publication needs verification")
-              if number <= int(previous):
-                  print("Already published")
-                  raise SystemExit(0)
-
-          newsletter = base + f"issue{number}-newsletter.html"
-          newspaper = base + f"issue{number}-newspaper.html"
-          poster = base + f"poster-{number}.jpg"
-
-          fetch(newsletter)
-          fetch(newspaper)
-          fetch(poster)
+          bot = api('getMe', {})
+          if bot.get('username', '').lower() != 'abualanoufmediabot':
+              raise SystemExit('Unexpected bot username')
+          chat = api('getChat', {'chat_id': channel})
+          member = api('getChatMember', {'chat_id': chat['id'], 'user_id': bot['id']})
+          if chat.get('type') != 'channel' or not member.get('can_post_messages'):
+              raise SystemExit('Invalid channel or missing posting permission')
 
           def save_state(status):
-              state.write_text(f"{number} {status}\n")
-              subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-              subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
-              subprocess.run(["git", "add", str(state)], check=True)
-              subprocess.run(["git", "commit", "-m", f"Telegram issue {number} {status}"], check=True)
-              subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+              state.write_text(f'{number} {status}\n')
+              subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
+              subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
+              subprocess.run(['git', 'add', str(state)], check=True)
+              subprocess.run(['git', 'commit', '-m', f'Telegram issue {number} {status}'], check=True)
+              subprocess.run(['git', 'push', 'origin', 'HEAD:main'], check=True)
 
           caption = (
-              "شبكة أبو الأنوف الإعلامية\n"
-              f"النشرة اليمنية اليومية — العدد {number}\n\n"
-              "النشرة الإلكترونية:\n" + newsletter + "\n\n"
-              "الصحيفة المصورة:\n" + newspaper + "\n\n"
-              "صوت الوعي والمسؤولية | وعي يصنع الفرق"
+              'شبكة أبو الأنوف الإعلامية\n'
+              f'النشرة اليمنية اليومية — العدد {number}\n\n'
+              'النشرة الإلكترونية:\n' + newsletter + '\n\n'
+              'الصحيفة المصورة:\n' + newspaper + '\n\n'
+              'صوت الوعي والمسؤولية | وعي يصنع الفرق'
           )
-
-          save_state("pending")
-
-          result = api("sendPhoto", {
-              "chat_id": chat["id"],
-              "photo": poster,
-              "caption": caption
-          })
-
-          save_state("sent")
-          print("Publication successful:", result["message_id"])
+          save_state('pending')
+          result = api('sendPhoto', {'chat_id': chat['id'], 'photo': poster, 'caption': caption})
+          print('Telegram message ID:', result['message_id'], flush=True)
+          save_state('sent')
+          print('Publication successful:', result['message_id'])
           PY
