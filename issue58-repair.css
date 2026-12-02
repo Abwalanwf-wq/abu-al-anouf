@@ -22,3 +22,11 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%;height:auto}main,.
   word-break: normal;
   cursor: pointer;
 }
+
+.analysis-portrait { display:block; width:min(100%, 36rem); margin:1rem auto; }
+.analysis-portrait img, .edition-adverts img { display:block; width:100%; height:auto; border-radius:.5rem; }
+.edition-adverts { display:grid; grid-template-columns:minmax(0,2.52fr) minmax(0,1fr); align-items:center; gap:1rem; max-width:60rem; margin:1.5rem auto; }
+@media(max-width:600px) {
+  .edition-adverts { grid-template-columns:1fr; }
+  .edition-adverts #reporter-ad { width:min(100%,22rem); justify-self:center; }
+}
