@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "title": "هيئة النقل تقول إن نحو ٨٥٩ شاحنة وناقلة عالقة على مداخل تعز",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue59-newsletter.html#taiz-trucks",
+      "source": "بيان فرع هيئة النقل البري في تعز",
+      "category": "تعز | إمدادات",
+      "summary": "أفاد فرع هيئة النقل البري في تعز بأن شاحنات تحمل الغذاء والدواء والوقود تكدست في مفرق جبل حبشي والمسراخ. واتهم الفرع الحوثيين بمنعها من مواصلة السير إلى المدينة. وبحسب بيانه، يشهد طريق الصحة–كربة أيضاً تكدس شاحنات أخرى.",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2026-12-01T00:00:00+03:00",
+      "date_precision": "day"
+    },
+    {
+      "title": "القوات الحكومية تعلن حصيلة عملياتها والحوثيون يتحدثون عن غارات على صنعاء",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue59-newsletter.html#military-developments",
+      "source": "الجزيرة | تصريحات أطراف القتال",
+      "category": "اليمن | تطورات عسكرية",
+      "summary": "قال المتحدث باسم القوات الحكومية مساء الثلاثاء إن قواته نفذت ٥٧٦ عملية استهداف خلال الساعات السابقة ضمن عملية «فجر اليمن». وأفادت وسائل إعلام تابعة للحوثيين بوقوع غارات في صنعاء. ونقلت الجزيرة عن التحالف إعلانه اعتراض صاروخين باتجاه الرياض وست مسيّرات في المنطقة الشرقية.",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2026-12-01T00:00:00+03:00",
+      "date_precision": "day"
+    },
+    {
+      "title": "الرئيس الموريتاني يهنئ اليمن بذكرى الاستقلال",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue59-newsletter.html#mauritania-greeting",
+      "source": "وزارة الخارجية اليمنية | أخبار ١ ديسمبر",
+      "category": "عدن | دبلوماسية",
+      "summary": "تلقى رئيس مجلس القيادة الرئاسي رشاد العليمي برقية من الرئيس الموريتاني محمد ولد الشيخ الغزواني بمناسبة الذكرى التاسعة والخمسين للاستقلال، وفق الخبر الذي نشرته وزارة الخارجية اليمنية نقلاً عن سبأ.",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2026-12-01T00:00:00+03:00",
+      "date_precision": "day"
+    },
+    {
       "title": "تغييرات عسكرية جديدة تشمل قيادة المنطقة السابعة ودوائر وزارة الدفاع",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue58-newsletter.html#issue58-military",
       "source": "يمن مونيتور",
@@ -185,5 +218,6 @@
       "published_at": "2026-11-26T00:00:00+03:00",
       "date_precision": "day"
     }
-  ]
+  ],
+  "updated_at": "2026-12-01T00:00:00+03:00"
 }
