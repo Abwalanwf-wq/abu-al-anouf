@@ -1,1 +1,24 @@
 html,body{max-width:100%;overflow-x:hidden}img{max-width:100%;height:auto}main,.content,section,.panel,.hero{min-width:0;max-width:100%;overflow-wrap:anywhere}nav.issue55nav,.buttons,.share58{display:flex!important;flex-wrap:wrap;gap:8px;padding:10px;justify-content:center}nav.issue55nav a,.buttons a,.share58 a,.share58 button{display:inline-block;background:#123d66;color:white!important;border:1px solid #d3ad57;border-radius:9px;padding:8px 12px;text-decoration:none;font:inherit;cursor:pointer} .campaign58{background:linear-gradient(120deg,#075e54,#128c7e);color:white;padding:18px;border:2px solid #d3ad57;border-radius:15px;margin:15px auto;text-align:center}.campaign58 h2{color:white}.campaign58 img{width:125px;display:block;margin:12px auto}.campaign58 a{color:white}.military58{padding:18px;border-right:5px solid #d3ad57;background:white;color:#142d45;border-radius:12px;margin:15px auto}.military58 small{color:#865000}.cover{width:100%;object-fit:contain}.mast-logo img,footer img{object-fit:contain;aspect-ratio:1;width:110px;height:auto}.ft{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.ftlinks{display:flex;flex-wrap:wrap;gap:12px}#aan-global-ticker{width:100%;max-width:100%;overflow:hidden} @media(max-width:600px){.mast-in{flex-wrap:wrap;min-height:0}.mast-logo{flex:0 0 85px}.mast-logo img{width:85px}.content,main{padding-inline:10px}.ft{justify-content:center;text-align:center}nav.issue55nav a,.buttons a{font-size:14px;flex:1 1 42%;text-align:center}}
+/* Keep each Arabic action label together at phone and desktop widths. */
+.issue59-block .issue59-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: stretch;
+  gap: .5rem;
+}
+.issue59-block .issue59-actions > :is(a, button) {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  margin: 0;
+  padding: .55em .65em;
+  border: 1px solid #267795;
+  border-radius: 8px;
+  background: #135b82;
+  color: white;
+  font: inherit;
+  text-align: center;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
