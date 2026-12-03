@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#102d4c;font:1rem/1.7 Tahoma,Arial,sans-serif}header{background:#092c56;color:#fff;border-bottom:4px solid #d9ac53}header>div,main{max-width:1050px;margin:auto;padding:1rem}header img{width:74px;height:74px;object-fit:contain;float:inline-start;margin-inline-end:1rem}h1,h2,p{margin-block:.3em .65em}h1{font-size:clamp(1.35rem,4vw,2rem)}a{color:#10497c}header a{color:#fff}nav{display:flex;gap:.8rem;flex-wrap:wrap}form,section{background:#fff;border:1px solid #d8e2ed;border-radius:12px;padding:1rem;margin-block:1rem}button{font:inherit;background:#092c56;color:#fff;border:0;border-radius:6px;padding:.4rem .7rem;cursor:pointer}input{font:inherit;padding:.35rem;max-width:100%}article+article{border-top:1px solid #d8e2ed;margin-top:1rem;padding-top:1rem}.meta{color:#425d77;font-size:.9rem}#status{margin-top:.8rem}h3{margin-block:.5rem}
 </style>
-</head>
+<script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
 <main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
 <p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">عندما يصعد خبر جديد للواجهة، تظل الأخبار الأقدم هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
@@ -41,7 +41,7 @@ try{
  const stamp=new Date(a.published_at);const noTime=a.date_precision==='day';
  const words=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(noTime?formats.day:formats.time).format(stamp):''].filter(Boolean);
  if(words.length)node('p',words.join(' • '),row).className='meta';
- if(a.summary)node('p',a.summary,row);const u=link(a.url);if(u)node('a','اقرأ المادة أو المصدر',row).href=u;
+ if(a.summary)node('p',a.summary,row);const u=link(a.url);if(u)node('a','اقرأ المادة أو المصدر',row).href=u;const wa=window.AANShare?.button(a,{date:d});if(wa)row.append(wa);
  }}
 }catch{if(s===seq)status.textContent='تعذّر قراءة اللقطة. حاول مرة أخرى.';}
 }
@@ -67,7 +67,7 @@ async function showRecent(){
    const stamp=new Date(a.published_at);
    const meta=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(a.date_precision==='day'?formats.day:formats.time).format(stamp):''].filter(Boolean);
    if(meta.length)node('p',meta.join(' • '),row).className='meta';
-   if(a.summary)node('p',a.summary,row);
+   if(a.summary)node('p',a.summary,row);const wa=window.AANShare?.button(a);if(wa)row.append(wa);
   }
  }catch{if(!recentSignature){recent.replaceChildren();node('p','تعذر تحديث قائمة الأخبار السابقة الآن.',recent);}}
 }
