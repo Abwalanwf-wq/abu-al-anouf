@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "title": "هويتنا الإعلامية: صوت الوعي والمسؤولية",
+      "section": "newspaper",
+      "category": "هوية الشبكة | مادة تعريفية",
+      "summary": "غايتنا التنوير لا التضليل، وإيصال المعرفة لا احتكارها. نلتزم بالمصداقية والمهنية والأمانة والموضوعية والشمول والدقة والسرعة والإنجاز.",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/#aan-identity",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "published_at": "2026-12-03T20:30:22.907Z"
+    },
+    {
+      "title": "من الخبر إلى الوعي: لماذا نتحقق قبل النشر؟",
+      "section": "analysis",
+      "category": "إرشاد إعلامي | سياسة تحريرية",
+      "summary": "نميز بين الخبر والرأي والتحليل، ونرجع إلى المصادر الأصلية، ونحفظ حق الرأي والرأي الآخر. السرعة لا تعني تجاوز التحقق، والأرشيف لا يقدم بوصفه خبراً جديداً.",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/#aan-editorial",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "published_at": "2026-12-03T20:30:22.907Z"
+    },
+    {
       "title": "تصاعد المواجهات في عدة جبهات يمنية",
       "url": "https://www.aljazeera.net/news/2026/12/3/اليمن-تصعيد-بجبهات-عدة-وغارات-جوية-على",
       "source_url": "https://www.aljazeera.net/news/2026/12/3/اليمن-تصعيد-بجبهات-عدة-وغارات-جوية-على",
@@ -299,5 +321,5 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-03T20:09:18.023Z"
+  "updated_at": "2026-12-03T20:30:22.907Z"
 }
