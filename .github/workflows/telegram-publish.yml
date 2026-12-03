@@ -59,7 +59,10 @@ jobs:
               print(f'Telegram {method}: OK')
               return result['result']
 
-          def fetch(url):
+          class IncompleteIssue(Exception):
+              pass
+
+          def fetch(url, *, allow_missing=False):
               try:
                   req = urllib.request.Request(url, headers={'User-Agent': 'AbuAlAnoufPublisher/2.0'})
                   with urllib.request.urlopen(req, timeout=20) as r:
@@ -67,6 +70,8 @@ jobs:
                           raise ValueError('Unexpected redirect')
                       return r.read()
               except urllib.error.HTTPError as e:
+                  if allow_missing and e.code in (404, 410):
+                      raise IncompleteIssue(f'Website HTTP {e.code}: {url}') from e
                   raise SystemExit(f'Website HTTP {e.code}: {url}')
               except Exception:
                   raise SystemExit('Website check failed: ' + url)
@@ -98,37 +103,56 @@ jobs:
           if not candidates:
               print('No new approved issue')
               raise SystemExit(0)
-          number = candidates[0]
-          if number != max(55, previous + 1):
-              raise SystemExit('Missing preceding issue; verify history')
-          # The edition number advances one per Sana'a civil day. Article dates
-          # and midnight archive snapshots do not control the release deadline.
+          # Dates belong to edition numbers, not to individual article timestamps.
           sanaa = timezone(timedelta(hours=3))
-          edition_day = date(2026, 12, 1) + timedelta(days=number - 59)
-          due = datetime.combine(edition_day, time(20), sanaa)
-          if datetime.now(sanaa) < due:
-              print(f'Issue {number} is not due before {due.isoformat()}')
+          now = datetime.now(sanaa)
+
+          def verified_assets(number):
+              newsletter = base + f'issue{number}-newsletter.html'
+              newspaper = base + f'issue{number}-newspaper.html'
+              poster = None
+              for page in (newsletter, newspaper):
+                  parser = PosterParser()
+                  parser.feed(fetch(page, allow_missing=True).decode('utf-8', errors='replace'))
+                  if not parser.poster:
+                      raise IncompleteIssue('Missing og:image: ' + page)
+                  image_url = urljoin(page, parser.poster)
+                  if poster is None:
+                      poster = image_url
+                  elif image_url != poster:
+                      raise IncompleteIssue('Poster mismatch between issue pages')
+              if not poster.startswith(base):
+                  raise IncompleteIssue('Poster is outside official website')
+              image = fetch(poster, allow_missing=True)
+              if not image.startswith((b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n')):
+                  raise IncompleteIssue('Invalid JPEG or PNG poster')
+              if len(image) > 10000000:
+                  raise IncompleteIssue('Poster exceeds Telegram size limit')
+              return newsletter, newspaper, poster, len(image)
+
+          # A missing number is not a publication prerequisite. The persisted
+          # number remains a high-water mark: no issue at or below it is replayed.
+          chosen = None
+          for candidate in candidates:
+              edition_day = date(2026, 12, 1) + timedelta(days=candidate - 59)
+              due = datetime.combine(edition_day, time(20), sanaa)
+              if now < due:
+                  print(f'Issue {candidate} is not due before {due.isoformat()}')
+                  break  # Later numbers have later deadlines.
+              try:
+                  chosen = (candidate, *verified_assets(candidate))
+              except IncompleteIssue as e:
+                  print(f'Skipping incomplete issue {candidate}: {e}')
+                  continue
+              break
+          if chosen is None:
+              print('No complete approved issue currently due')
               raise SystemExit(0)
-          newsletter = base + f'issue{number}-newsletter.html'
-          newspaper = base + f'issue{number}-newspaper.html'
-          for page in (newsletter, newspaper):
-              parser = PosterParser()
-              parser.feed(fetch(page).decode('utf-8', errors='replace'))
-              if not parser.poster:
-                  raise SystemExit('Missing og:image: ' + page)
-              image_url = urljoin(page, parser.poster)
-              if page == newsletter:
-                  poster = image_url
-              elif image_url != poster:
-                  raise SystemExit('Poster mismatch between issue pages')
-          if not poster.startswith(base):
-              raise SystemExit('Poster is outside official website')
-          image = fetch(poster)
-          if not image.startswith((b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n')):
-              raise SystemExit('Invalid JPEG or PNG poster')
-          if len(image) > 10000000:
-              raise SystemExit('Poster exceeds Telegram size limit')
-          print('Verified issue:', number, 'Poster:', poster, 'Bytes:', len(image))
+          number, newsletter, newspaper, poster, poster_size = chosen
+          if number > max(55, previous + 1):
+              print(f'Choosing issue {number} after last sent {previous}; intervening numbers are not marked sent')
+          print('Verified issue:', number, 'Poster:', poster, 'Bytes:', poster_size)
+
 
           bot = api('getMe', {})
           if bot.get('username', '').lower() != 'abualanoufmediabot':
