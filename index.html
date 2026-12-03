@@ -222,7 +222,48 @@ async function readNetworkFeed(name) {
   }
   throw new Error('Feed unavailable');
 }
-</script><script>(()=>{'use strict';const target=document.getElementById('live-newsroom');if(!target)return;const safe=u=>{try{let x=new URL(u,location.href);return ['https:','http:'].includes(x.protocol)?x.href:null}catch{return null}};const el=(tag,txt,cls)=>{let n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n};const fmt=t=>{try{return new Intl.DateTimeFormat('ar-YE',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Aden'}).format(new Date(t))}catch{return t||''}};let sig='';async function update(){try{let d=await readNetworkFeed('published.json'),s=JSON.stringify(d);if(s===sig)return;sig=s;let items=(Array.isArray(d.items)?d.items:[]).filter(x=>x&&x.status==='published'&&x.title&&x.source&&safe(x.url)&&['official','attributed','verified'].includes(x.verification)).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));target.replaceChildren();let h=el('div',null,'live-header');h.append(el('h2','أحدث الأخبار المنشورة في الموقع'),el('span','آخر تحديث للمحتوى: '+fmt(d.updated_at),'live-updated'));target.append(h);if(!items.length){target.append(el('p','لا توجد مستجدات جديدة معتمدة حاليًا. عناوين العدد الأساسي مستمرة دون تغيير.','live-error'));return}let g=el('div',null,'live-grid');for(let x of items.slice(0,target.dataset.all==='true'?50:7)){let a=el('article',null,'live-story');if(x.image&&safe(x.image)){let im=el('img');im.src=safe(x.image);im.alt=x.title;im.className='live-photo';im.loading='lazy';a.append(im)}a.append(el('div',(x.category||'أخبار')+' • '+fmt(x.published_at),'live-source'),el('h3',x.title));if(x.summary)a.append(el('p',x.summary));a.append(el('div','المصدر: '+x.source,'live-source'));let link=el('a','التفاصيل في المصدر الأصلي','live-news-link');link.href=safe(x.url);link.target='_blank';link.rel='noopener noreferrer';a.append(link);g.append(a)}target.append(g)}catch(e){if(!target.children.length)target.append(el('p','تعذر الاتصال بملف الأخبار؛ الشريط الأساسي غير متأثر.','live-error'))}}update();setInterval(update,90000)})();</script>
+</script><script src="edition-feed-view.js"></script><script>
+(() => {
+ 'use strict';
+ const target=document.getElementById('live-newsroom');
+ if (!target||!window.AANLiveFeed) return;
+ const dateFormat=new Intl.DateTimeFormat('ar-YE',{dateStyle:'medium',timeZone:'Asia/Aden'});
+ const dateTime=new Intl.DateTimeFormat('ar-YE',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Aden'});
+ const groups=[['newsletter','النشرة الإلكترونية'],['newspaper','الصحيفة المصورة'],['analysis','ما وراء الخبر']];
+ function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e;}
+ function safeImage(u){try{const a=new URL(u,location.href);return ['https:','http:'].includes(a.protocol)?a.href:null;}catch{return null;}}
+ let signature='';
+ async function update(){
+  try{
+   const d=await readNetworkFeed('published.json');
+   const items=window.AANLiveFeed.read(d.items,location.href,Date.now()).slice(0,window.AANLiveFeed.limit);
+   const key=JSON.stringify([items,d.updated_at]);if(key===signature)return;signature=key;
+   target.replaceChildren();
+   const head=el('div',null,'live-header');
+   head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
+   const changed=new Date(d.updated_at);if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
+   target.append(head);
+   if(!items.length){target.append(el('p','لا توجد مستجدات جديدة معتمدة حاليًا.','live-error'));return;}
+   for(const [group,label] of groups){
+    const part=items.filter(x=>x.section===group);if(!part.length)continue;
+    const section=el('section');section.id='live-'+group;section.append(el('h3',label));
+    const grid=el('div',null,'live-grid');
+    for(const item of part){
+     const a=el('article',null,'live-story');
+     const photo=item.image&&safeImage(item.image);
+     if(photo){const im=el('img',null,'live-photo');im.src=photo;im.alt=item.title;im.loading='lazy';a.append(im);}
+     const time=(item.date_precision==='day'?dateFormat:dateTime).format(new Date(item.ts));
+     a.append(el('div',[item.location,item.category,time].filter(Boolean).join(' • '),'live-source'),el('h3',item.title));
+     if(item.summary)a.append(el('p',item.summary));a.append(el('div','المصدر: '+item.source,'live-source'));
+     const link=el('a','اقرأ المادة أو المصدر','live-news-link');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);grid.append(a);
+    }
+    section.append(grid);target.append(section);
+   }
+  }catch{if(!target.children.length)target.append(el('p','تعذر الاتصال بملف الأخبار؛ الشريط الأساسي غير متأثر.','live-error'));}
+ }
+ update();setInterval(update,90000);
+})();
+</script>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d3d100b7d9ace8c93d315477f667b202"})});</script> <script id="sanaa-daily-edition-clock">
 (() => {
   'use strict';
