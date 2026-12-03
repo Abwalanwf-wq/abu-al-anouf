@@ -243,9 +243,13 @@ async function readNetworkFeed(name) {
    head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
    const changed=new Date(d.updated_at);if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
-   for(const [group,label] of groups){
-    const part=items.filter(x=>x.section===group).slice(0,group==='newsletter'?7:3);
-    const section=el('section');section.id='live-'+group;section.append(el('h3',label));
+   const news=items.filter(x=>x.section==='newsletter').slice(0,7);
+   const analyses=items.filter(x=>x.section==='analysis').slice(0,3);
+   const pictures=items.filter(x=>x.section==='newspaper').slice(0,3);
+   const layout=[['analysis','ما وراء الخبر',analyses.slice(0,1),'live-analysis'],['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['analysis','ما وراء الخبر — قراءة وتحليل',analyses.slice(1,2),'live-analysis-middle'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more'],['newspaper','الصحيفة المصورة',pictures,'live-newspaper'],['analysis','ما وراء الخبر — المزيد',analyses.slice(2),'live-analysis-more']];
+   for(const [group,label,part,sectionId] of layout){
+    if(!part.length && sectionId.endsWith('-middle') || !part.length && sectionId.endsWith('-more'))continue;
+    const section=el('section');section.id=sectionId;section.append(el('h3',label));
     if(!part.length){section.append(el('p','لا توجد مادة جديدة في هذا القسم ضمن آخر المستجدات.','live-source'));target.append(section);continue;}
     const grid=el('div',null,'live-grid');
     for(const item of part){
@@ -255,7 +259,7 @@ async function readNetworkFeed(name) {
      const time=(item.date_precision==='day'?dateFormat:dateTime).format(new Date(item.ts));
      a.append(el('div',[item.location,item.category,time].filter(Boolean).join(' • '),'live-source'),el('h3',item.title));
      if(item.summary)a.append(el('p',item.summary));a.append(el('div','المصدر: '+item.source,'live-source'));
-     const link=el('a','اقرأ المادة أو المصدر','live-news-link');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
+     const link=el('a','فتح الخبر أو المصدر','live-news-link');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
      const articleId='story-'+Array.from(item.url).reduce((n,c)=>Math.imul(31,n)+c.charCodeAt(0)|0,0).toString(36).replace('-','n');
      a.id=articleId;
      const direct=new URL(window.AANShare?.permalink(item)||item.url,location.href);
@@ -265,7 +269,7 @@ async function readNetworkFeed(name) {
      const links=[['مشاركة الخبر على واتساب',window.AANShare?.whatsapp(item)||'https://wa.me/?text='+encodeURIComponent(message)],['تيليجرام','https://t.me/share/url?url='+encodeURIComponent(direct.href)+'&text='+encodeURIComponent([item.title,item.summary,'المصدر: '+item.source,'تابعنا: '+channel].filter(Boolean).join('\n'))],['فيسبوك','https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(direct.href)],['X','https://twitter.com/intent/tweet?url='+encodeURIComponent(direct.href)+'&text='+encodeURIComponent(item.title)]];
      for(const [label,url] of links){const b=el('a',label);b.href=url;b.target='_blank';b.rel='noopener noreferrer';if(label==='مشاركة الخبر على واتساب'){b.classList.add('aan-whatsapp-story');b.setAttribute('aria-label',label+': '+item.title);}share.append(b);}
      const copy=el('button','نسخ الخبر');copy.type='button';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(message);copy.textContent='تم النسخ';}catch{window.prompt('انسخ الخبر',message);}});share.append(copy);
-     const follow=el('a','تابعنا على واتساب');follow.href=channel;follow.target='_blank';follow.rel='noopener noreferrer';follow.className='aan-story-follow';a.append(share,follow);grid.append(a);
+     const follow=el('a','تابعنا على واتساب');follow.href=channel;follow.target='_blank';follow.rel='noopener noreferrer';follow.className='aan-story-follow';share.prepend(link);a.append(share,follow);grid.append(a);
     }
     section.append(grid);target.append(section);
    }
