@@ -10,7 +10,7 @@
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
 <main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
 <p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">عندما يصعد خبر جديد للواجهة، تظل الأخبار الأقدم هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
-<script>
+<script src="edition-feed-view.js"></script><script>
 'use strict';
 const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
 const dayMs=86400000, start='2026-12-03', anchor=Date.UTC(2026,11,1), today=new Date(Date.now()+10800000).toISOString().slice(0,10);
@@ -54,7 +54,8 @@ async function showRecent(){
  try{
   const r=await fetch('published.json',{cache:'no-store'});if(!r.ok)throw Error();
   const j=await r.json();if(!Array.isArray(j.items))throw Error();
-  const archiveItems=j.items.filter(x=>x&&x.status==='published'&&x.title&&x.source&&link(x.url)&&['official','attributed','verified'].includes(x.verification)).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).slice(7);
+  if(!window.AANLiveFeed)throw Error();
+  const archiveItems=window.AANLiveFeed.read(j.items,location.href,Date.now()).slice(window.AANLiveFeed.limit);
   const key=JSON.stringify(archiveItems);if(key===recentSignature)return;
   recentSignature=key;
   recent.replaceChildren();
