@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "title": "بشارة تعز تتجدد… وصلت القافلة، ومتى يبقى الطريق مفتوحًا؟",
+      "section": "analysis",
+      "category": "ما وراء الخبر | تحليل",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis.html#taiz-convoy-dec03",
+      "image": "issue58-analyst-original.png",
+      "source": "أبو الأنوف الفقيه — شبكة أبو الأنوف الإعلامية",
+      "summary": "قراءة في وصول القافلة الغذائية إلى تعز والتضامن أمام مجلس الأمن، وما يحتاجه أهل المدينة حتى يصبح مرور الغذاء والدواء منتظمًا.",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-03",
+      "published_at": "2026-12-03T20:40:30.490Z"
+    },
+    {
       "title": "أبشروا يا أهل تعز… فإن الفرج يلوح في الأفق",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/#taiz-hope-dec02",
       "source": "أبو الأنوف الفقيه — شبكة أبو الأنوف الإعلامية",
@@ -333,5 +346,5 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-03T20:33:23.545Z"
+  "updated_at": "2026-12-03T20:40:30.490Z"
 }
