@@ -3,6 +3,8 @@ name: Telegram Auto Publish
 on:
   workflow_dispatch:
   schedule:
+    # 20:00 in Sana'a (UTC+03:00); hourly recovery for already-due editions.
+    - cron: '0 17 * * *'
     - cron: '25 * * * *'
 
 permissions:
@@ -28,6 +30,7 @@ jobs:
           python - <<'PY'
           import os, re, json, subprocess
           import urllib.request, urllib.error
+          from datetime import date, datetime, time, timedelta, timezone
           from pathlib import Path
           from html.parser import HTMLParser
           from urllib.parse import urljoin
@@ -98,6 +101,14 @@ jobs:
           number = candidates[0]
           if number != max(55, previous + 1):
               raise SystemExit('Missing preceding issue; verify history')
+          # The edition number advances one per Sana'a civil day. Article dates
+          # and midnight archive snapshots do not control the release deadline.
+          sanaa = timezone(timedelta(hours=3))
+          edition_day = date(2026, 12, 1) + timedelta(days=number - 59)
+          due = datetime.combine(edition_day, time(20), sanaa)
+          if datetime.now(sanaa) < due:
+              print(f'Issue {number} is not due before {due.isoformat()}')
+              raise SystemExit(0)
           newsletter = base + f'issue{number}-newsletter.html'
           newspaper = base + f'issue{number}-newspaper.html'
           for page in (newsletter, newspaper):
