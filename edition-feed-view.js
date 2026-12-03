@@ -1,0 +1,29 @@
+/* Live newsroom and archive share the same ranking and duplicate rules. */
+(function (root) {
+  'use strict';
+  const allowed = new Set(['verified','official','attributed','editorial']);
+  function read(items, base, now) {
+    const seen = new Set();
+    return (Array.isArray(items) ? items : []).map(item => {
+      if (!item || item.status !== 'published' || !allowed.has(item.verification) ||
+          typeof item.title !== 'string' || !item.title.trim() || !item.source ||
+          typeof item.url !== 'string' || !item.url.trim()) return null;
+      const ts = Date.parse(item.published_at);
+      if (!Number.isFinite(ts) || ts > now) return null;
+      let url;
+      try { url = new URL(item.url, base); } catch { return null; }
+      if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) return null;
+      if (url.origin === new URL(base).origin && !url.hash && /^issue\d+-newsletter\.html$/.test(url.pathname.split('/').pop())) return null;
+      for (const name of [...url.searchParams.keys()]) {
+        if (/^utm_/i.test(name) || /^(fbclid|gclid)$/i.test(name)) url.searchParams.delete(name);
+      }
+      const section = ['newsletter','newspaper','analysis'].includes(item.section) ? item.section :
+        url.origin === new URL(base).origin && /(?:-newspaper|\/newspaper)\.html$/.test(url.pathname) ? 'newspaper' :
+        url.origin === new URL(base).origin && /(?:-analysis|\/analysis)\.html$/.test(url.pathname) ? 'analysis' : 'newsletter';
+      return {...item, url: url.href, section, ts};
+    }).filter(Boolean).sort((a,b)=>b.ts-a.ts).filter(item => {
+      if (seen.has(item.url)) return false; seen.add(item.url); return true;
+    });
+  }
+  root.AANLiveFeed = { read, limit: 7 };
+})(window);
