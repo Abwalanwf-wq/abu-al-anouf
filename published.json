@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "أبشروا يا أهل تعز… فإن الفرج يلوح في الأفق",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/#taiz-hope-dec02",
+      "source": "أبو الأنوف الفقيه — شبكة أبو الأنوف الإعلامية",
+      "summary": "مقتطف من مادة 2 ديسمبر: قراءة في تعهد فك الحصار والمؤشرات السياسية والميدانية، ورسالة أمل لأهل تعز.",
+      "section": "analysis",
+      "category": "ما وراء الخبر | مقتطف تحليلي",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-03T20:33:23.545Z"
+    },
+    {
       "title": "هويتنا الإعلامية: صوت الوعي والمسؤولية",
       "section": "newspaper",
       "category": "هوية الشبكة | مادة تعريفية",
@@ -321,5 +333,5 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-03T20:30:22.907Z"
+  "updated_at": "2026-12-03T20:33:23.545Z"
 }
