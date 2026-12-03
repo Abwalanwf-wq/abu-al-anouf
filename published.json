@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "title": "وحدة النازحين تسجّل نزوح أكثر من ٦٤ ألف أسرة خلال أربعة أشهر",
+      "url": "https://www.sabanew.net/story/ar/157042",
+      "source_url": "https://www.sabanew.net/story/ar/157042",
+      "source": "الوحدة التنفيذية لإدارة مخيمات النازحين، في تقرير تسلّمته وكالة سبأ",
+      "summary": "أعلنت الوحدة أنها تحققت ميدانياً من نزوح ٦٤٬٢٣٦ أسرة بين أول أغسطس ونهاية نوفمبر. واستقبلت تعز ولحج معاً أكثر من سبع من كل عشر أسر مسجّلة، فيما بقيت بلاغات تخص ١٥٬٥٦٣ أسرة قيد التحقق.",
+      "category": "إنساني | نزوح",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-03",
+      "precision": "day",
+      "published_at": "2026-12-03T22:33:35+03:00"
+    },
+    {
+      "title": "اليمنية تعلن عودة رحلات عدن وجيبوتي من ١٨ ديسمبر",
+      "url": "https://www.sabanew.net/story/ar/157074",
+      "source_url": "https://www.sabanew.net/story/ar/157074",
+      "source": "الخطوط الجوية اليمنية، في بيان تسلّمته وكالة سبأ",
+      "summary": "حددت الخطوط الجوية اليمنية ١٨ ديسمبر موعداً لاستئناف خط عدن–جيبوتي ذهاباً وإياباً، بواقع رحلة كل أسبوعين، ما يتيح للمسافرين خياراً منتظماً للتنقل بين المدينتين.",
+      "governorate": "عدن",
+      "category": "خدمات | نقل جوي",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-03",
+      "precision": "day",
+      "published_at": "2026-12-03T22:33:35+03:00"
+    },
+    {
       "title": "هيئة النقل تقول إن نحو ٨٥٩ شاحنة وناقلة عالقة على مداخل تعز",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue59-newsletter.html#taiz-trucks",
       "source": "بيان فرع هيئة النقل البري في تعز",
@@ -228,5 +257,5 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-01T00:00:00+03:00"
+  "updated_at": "2026-12-03T22:33:35+03:00"
 }
