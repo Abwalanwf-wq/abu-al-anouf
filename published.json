@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "قراران رئاسيان بتعيينات عسكرية في محور تعز",
+      "url": "https://www.presidentalalimi.net/cat3.html",
+      "source_url": "https://www.presidentalalimi.net/cat3.html",
+      "source": "الموقع الرسمي لرئيس مجلس القيادة الرئاسي ووكالة سبأ",
+      "summary": "صدر القراران 268 و280 لسنة 2026 بتعيين محمد عبدالله إبراهيم علي الجرادي رئيساً لأركان اللواء 35 مدرع وترقيته إلى عميد، وتعيين العميد الركن منصور سعد أحمد حساني رئيساً لعمليات محور تعز.",
+      "category": "تعز | قرارات رئاسية",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-03T23:05:00+03:00",
+      "precision": "day"
+    },
+    {
       "title": "وحدة النازحين تسجّل نزوح أكثر من ٦٤ ألف أسرة خلال أربعة أشهر",
       "url": "https://www.sabanew.net/story/ar/157042",
       "source_url": "https://www.sabanew.net/story/ar/157042",
@@ -257,5 +271,5 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-03T22:33:35+03:00"
+  "updated_at": "2026-12-03T23:05:00+03:00"
 }
