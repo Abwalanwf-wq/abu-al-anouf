@@ -259,7 +259,7 @@ async function readNetworkFeed(name) {
      const time=(item.date_precision==='day'?dateFormat:dateTime).format(new Date(item.ts));
      a.append(el('div',[item.location,item.category,time].filter(Boolean).join(' • '),'live-source'),el('h3',item.title));
      if(item.summary && group!=='analysis')a.append(el('p',item.summary));a.append(el('div','المصدر: '+item.source,'live-source'));
-     const link=el('a','فتح الخبر أو المصدر','live-news-link');link.href=group==='analysis'&&item.url.includes('#taiz-hope-dec02')?'analysis.html#taiz-hope-dec02':item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
+     const link=el('a',group==='analysis'?'قراءة التحليل الكامل':'فتح الخبر أو المصدر','live-news-link');link.href=group==='analysis'&&item.url.includes('#taiz-hope-dec02')?'analysis.html#taiz-hope-dec02':item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
      const articleId='story-'+Array.from(item.url).reduce((n,c)=>Math.imul(31,n)+c.charCodeAt(0)|0,0).toString(36).replace('-','n');
      a.id=articleId;
      const direct=new URL(window.AANShare?.permalink(item)||item.url,location.href);
