@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لقطات الأعداد اليومية | شبكة أبو الأنوف الإعلامية</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#102d4c;font:1rem/1.7 Tahoma,Arial,sans-serif}header{background:#092c56;color:#fff;border-bottom:4px solid #d9ac53}header>div,main{max-width:1050px;margin:auto;padding:1rem}header img{width:74px;height:74px;object-fit:contain;float:inline-start;margin-inline-end:1rem}h1,h2,p{margin-block:.3em .65em}h1{font-size:clamp(1.35rem,4vw,2rem)}a{color:#10497c}header a{color:#fff}nav{display:flex;gap:.8rem;flex-wrap:wrap}form,section{background:#fff;border:1px solid #d8e2ed;border-radius:12px;padding:1rem;margin-block:1rem}button{font:inherit;background:#092c56;color:#fff;border:0;border-radius:6px;padding:.4rem .7rem;cursor:pointer}input{font:inherit;padding:.35rem;max-width:100%}article+article{border-top:1px solid #d8e2ed;margin-top:1rem;padding-top:1rem}.meta{color:#425d77;font-size:.9rem}#status{margin-top:.8rem}h3{margin-block:.5rem}
+</style>
+</head>
+<body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
+<main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
+<p role="status" id="status"></p><div id="edition"></div><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
+<script>
+'use strict';
+const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
+const dayMs=86400000, start='2026-12-03', anchor=Date.UTC(2026,11,1), today=new Date(Date.now()+10800000).toISOString().slice(0,10);
+const latest=new Date(Date.parse(today+'T00:00:00Z')-dayMs).toISOString().slice(0,10);
+const formats={day:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'full'}),time:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'medium',timeStyle:'short'}),num:new Intl.NumberFormat('ar-YE-u-nu-arab',{useGrouping:false})};
+const groups=[['breaking','عاجل'],['newsletter','النشرة الإلكترونية'],['newspaper','الصحيفة المصورة'],['analysis','ما وراء الخبر']];
+function node(tag,txt,parent){const n=document.createElement(tag);if(txt)n.textContent=txt;if(parent)parent.append(n);return n;}
+function valid(d){if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||d<start||d>latest)return false;const t=Date.parse(d+'T00:00:00Z');return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===d;}
+function link(u){try{const x=new URL(u,location.href);return ['http:','https:'].includes(x.protocol)?x.href:null;}catch{return null;}}
+let seq=0;
+async function draw(d){
+const s=++seq;out.replaceChildren();status.textContent='';
+if(!valid(d)){status.textContent='لم يحن موعد إقفال هذا العدد، أو أنه من الأعداد السابقة.';return;}
+status.textContent='جارٍ جلب العدد…';
+try{
+ const r=await fetch('daily-snapshots/'+d+'.json',{cache:'no-cache'});
+ if(s!==seq)return;
+ if(r.status===404){status.textContent='لا توجد لقطة محفوظة لهذا اليوم حتى الآن.';return;}
+ if(!r.ok)throw Error();
+ const j=await r.json();if(s!==seq)return;
+ const expected=59+(Date.parse(d+'T00:00:00Z')-anchor)/dayMs;
+ if(j.date!==d||j.issue!==expected||!Array.isArray(j.items))throw Error();
+ status.textContent='';node('h2','العدد '+formats.num.format(expected)+' | '+formats.day.format(new Date(d+'T12:00:00+03:00')),out);
+ if(!j.items.length){node('p','أُقفل العدد بلا مواد منشورة في لقطة هذا اليوم.',out);return;}
+ for(const [key,title] of groups){const entries=j.items.filter(a=>a.section===key);if(!entries.length)continue;
+ const zone=node('section','',out);node('h2',title,zone);
+ for(const a of entries){const row=node('article','',zone);node('h3',a.title,row);
+ const stamp=new Date(a.published_at);const noTime=a.date_precision==='day';
+ const words=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(noTime?formats.day:formats.time).format(stamp):''].filter(Boolean);
+ if(words.length)node('p',words.join(' • '),row).className='meta';
+ if(a.summary)node('p',a.summary,row);const u=link(a.url);if(u)node('a','اقرأ المادة أو المصدر',row).href=u;
+ }}
+}catch{if(s===seq)status.textContent='تعذّر قراءة اللقطة. حاول مرة أخرى.';}
+}
+const requested=new URLSearchParams(location.search).get('date');field.max=latest;field.value=requested&&valid(requested)?requested:latest;
+document.querySelector('#choose').addEventListener('submit',e=>{e.preventDefault();if(valid(field.value)){history.replaceState(null,'','?date='+field.value);draw(field.value);}});
+draw(field.value);
+</script></body></html>
