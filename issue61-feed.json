@@ -1,0 +1,77 @@
+[
+  {
+    "title": "فجر اليمن: تصاعد العمليات العسكرية في مأرب والجوف وتعز",
+    "section": "newsletter",
+    "category": "أخبار العدد 61",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-newspaper.html#field",
+    "summary": "بحسب الحصيلة الواردة في مسودة الصحيفة، نُسب إلى الناطق العسكري إعلان 1,813 عملية استهداف بينها 76 غارة جوية خلال يومين؛ 1,021 عملية يوم الخميس و792 يوم الجمعة، و53 و23 غارة على التوالي. وتشير المسودة إلى عمليات في مأرب والجوف وتعز وجبهات أخرى. لم يتوفر البيان الأصلي للتحقق المستقل من الأرقام.",
+    "source": "المادة التحريرية المقدمة — غير متحقق منها مستقلاً",
+    "status": "draft",
+    "verification": "pending",
+    "event_date": "2026-12-04",
+    "published_at": "2026-12-04T19:30:00Z"
+  },
+  {
+    "title": "مجمع الفقه الإسلامي الدولي وموقفه من الحوثيين",
+    "section": "newsletter",
+    "category": "أخبار العدد 61",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-newspaper.html#council",
+    "summary": "تورد المادة المقدمة أن المجمع التابع لمنظمة التعاون الإسلامي وصف الحوثيين بجماعة باغية وأدان الاعتداءات ودعا إلى عدم دعمها. يلزم الرجوع إلى نص البيان الرسمي للتحقق من الصياغة الدقيقة والتصنيف.",
+    "source": "المادة التحريرية المقدمة — غير متحقق منها مستقلاً",
+    "status": "draft",
+    "verification": "pending",
+    "event_date": "2026-12-04",
+    "published_at": "2026-12-04T19:30:00Z"
+  },
+  {
+    "title": "تعز: إجبار المعلمين على دورات التعبئة ومخاوف من تجنيد الطلاب",
+    "section": "newsletter",
+    "category": "أخبار العدد 61",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-newspaper.html#education",
+    "summary": "بحسب المادة المقدمة، تُجبر سلطات الحوثيين معلمين ومديري مدارس وطلاباً في مناطق سيطرتها بتعز على حضور دورات تعبئة. وتدين الشبكة إقحام المعلمين والطلاب في الصراع وتطالب بحماية المدارس من التعبئة والتجنيد. لم تتوفر إفادات مستقلة لتوثيق تفاصيل الواقعة.",
+    "source": "المادة التحريرية المقدمة — غير متحقق منها مستقلاً",
+    "status": "draft",
+    "verification": "pending",
+    "event_date": "2026-12-04",
+    "published_at": "2026-12-04T19:30:00Z"
+  },
+  {
+    "title": "العراق: المواقف الشعبية من النفوذ الإيراني",
+    "section": "analysis",
+    "category": "ما وراء الخبر",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-analysis.html#iraq-dec04",
+    "image": "issue61-iraq.png",
+    "source": "أبو الأنوف الفقيه — رأي وتحليل",
+    "summary": "قراءة تحليلية — البوستر توضيحي.",
+    "status": "published",
+    "verification": "editorial",
+    "event_date": "2026-12-04",
+    "published_at": "2026-12-04T19:30:00+03:00"
+  },
+  {
+    "title": "تعز: استهداف المقدسات وعسكرة التعليم",
+    "section": "analysis",
+    "category": "ما وراء الخبر",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-analysis.html#taiz-dec03-education",
+    "image": "issue61-taiz.png",
+    "source": "أبو الأنوف الفقيه — رأي وتحليل",
+    "summary": "قراءة تحليلية — البوستر توضيحي.",
+    "status": "published",
+    "verification": "editorial",
+    "event_date": "2026-12-03",
+    "published_at": "2026-12-03T19:30:00+03:00"
+  },
+  {
+    "title": "الصحيفة المصورة — العدد 61",
+    "section": "newspaper",
+    "category": "الصحيفة المصورة",
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-newspaper.html",
+    "image": "issue61-page1.png",
+    "source": "شبكة أبو الأنوف الإعلامية",
+    "summary": "الصفحتان والتفاصيل التحريرية مع تنبيهات التحقق.",
+    "status": "published",
+    "verification": "editorial",
+    "event_date": "2026-12-04",
+    "published_at": "2026-12-04T19:30:00Z"
+  }
+]
