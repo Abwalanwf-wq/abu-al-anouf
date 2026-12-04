@@ -345,7 +345,21 @@
       "verification": "attributed",
       "published_at": "2026-11-26T00:00:00+03:00",
       "date_precision": "day"
+    },
+    {
+      "title": "النشرة اليمنية اليومية - العدد 60",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue60-newsletter.html",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "section": "archive",
+      "category": "أرشيف الأعداد",
+      "image": "issue60-cover.jpg",
+      "event_date": "2026-12-02",
+      "edition_date": "2026-12-02",
+      "published_at": "2026-12-04T05:20:38.553Z",
+      "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-03T20:40:30.490Z"
+  "updated_at": "2026-12-04T05:20:38.553Z"
 }
