@@ -52,8 +52,8 @@ const recent=document.querySelector('#recent-items');
 let recentSignature='';
 async function showRecent(){
  try{
-  const r=await fetch('published.json',{cache:'no-store'});if(!r.ok)throw Error();
-  const j=await r.json();if(!Array.isArray(j.items))throw Error();
+  async function feed(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.items)?j:null;}catch{return null;}}
+  const j=await feed('news.json')||await feed('published.json');if(!j)throw Error();
   if(!window.AANLiveFeed)throw Error();
   const archiveItems=window.AANLiveFeed.read(j.items,location.href,Date.now()).slice(window.AANLiveFeed.limit);
   const key=JSON.stringify(archiveItems);if(key===recentSignature)return;

@@ -6,16 +6,19 @@
 const out=document.getElementById('story'), p=new URLSearchParams(location.search), id=p.get('id')||'', date=p.get('date')||'';
 function add(t,s,parent=out){const n=document.createElement(t);if(s)n.textContent=s;parent.append(n);return n;}
 function safe(value){try{const u=new URL(value,location.href);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
-async function from(path,archived){try{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)return null;const j=await r.json();return (Array.isArray(j.items)?j.items:[]).find(x=>x&&x.title&&x.source&&safe(x.url)&&(archived||x.status==='published')&&window.AANShare.key(x.url)===id)||null;}catch{return null;}}
+async function from(path,archived){try{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)return null;const j=await r.json();return (Array.isArray(j.items)?j.items:[]).find(x=>x&&x.title&&x.source&&safe(x.url)&&(archived||x.status==='published')&&window.AANShare.key(x.url)===lookupId)||null;}catch{return null;}}
+// Preserve the original public permalink already shared for the Taiz editorial.
+const legacyKeys={'1q2se18-19001ht':'18yquon-5l9tm2'};
+const lookupId=Object.hasOwn(legacyKeys,id)?legacyKeys[id]:id;
 const archiveDate=/^\d{4}-\d{2}-\d{2}$/.test(date)?date:'';
 const valid=/^[a-z0-9]{1,7}-[a-z0-9]{1,7}$/.test(id);
-let item=null;if(valid&&window.AANShare){if(archiveDate)item=await from('daily-snapshots/'+archiveDate+'.json',true);if(!item)item=await from('published.json',false);}
+let item=null;if(valid&&window.AANShare){if(archiveDate)item=await from('daily-snapshots/'+archiveDate+'.json',true);if(!item)item=await from('news.json',false);if(!item)item=await from('published.json',false);}
 out.replaceChildren();
 if(!item){add('h1','تعذّر فتح هذا الخبر');add('p','قد تكون نسخة الخبر غير متاحة الآن.');add('a','العودة إلى أخبار الموقع').href='index.html#live-newsroom';return;}
 document.title=item.title+' | شبكة أبو الأنوف الإعلامية';add('h1',item.title);
 const t=new Date(item.published_at);const fmt={timeZone:'Asia/Aden',dateStyle:'medium'};if(item.date_precision!=='day')fmt.timeStyle='short';
 const stamp=Number.isFinite(t.valueOf())?new Intl.DateTimeFormat('ar-YE',fmt).format(t)+' بتوقيت صنعاء':'';
-add('p',[item.location,item.category,stamp].filter(Boolean).join(' • ')).className='meta';
+add('p',[item.location||item.governorate,item.category,stamp].filter(Boolean).join(' • ')).className='meta';
 if(item.image&&safe(item.image)){const img=add('img');img.src=safe(item.image);img.alt=item.title;}
 if(item.summary)add('p',item.summary);
 add('p','المصدر: '+item.source).className='meta';
