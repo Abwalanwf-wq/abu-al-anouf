@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "title": "النشرة اليمنية اليومية - العدد 62",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue62-newsletter.html",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "section": "archive",
+      "edition_date": "2026-12-04",
+      "published_at": "2026-12-05T06:05:00+03:00",
+      "format": "text"
+    },
+    {
       "title": "بشارة تعز تتجدد… وصلت القافلة، ومتى يبقى الطريق مفتوحًا؟",
       "section": "analysis",
       "category": "ما وراء الخبر | تحليل",
@@ -377,5 +388,7 @@
       "published_at": "2026-12-05T02:11:39+03:00"
     }
   ],
-  "updated_at": "2026-12-05T02:11:39+03:00"
+  "updated_at": "2026-12-05T02:11:39+03:00",
+  "current_issue": 63,
+  "current_edition_date": "2026-12-05"
 }
