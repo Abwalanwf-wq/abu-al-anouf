@@ -93,12 +93,15 @@ jobs:
           previous = int(previous)
           data = json.loads(fetch(base + 'news.json'))
           numbers = set()
+          text_editions = set()
           for item in data.get('items', []):
               url = item.get('url', '')
               if item.get('status') == 'published' and url.startswith(base):
                   match = re.fullmatch(r'issue(\d+)-newsletter\.html', url[len(base):])
                   if match:
                       numbers.add(int(match.group(1)))
+                      if item.get('format') == 'text':
+                          text_editions.add(int(match.group(1)))
           candidates = sorted(n for n in numbers if n >= 55 and n > previous)
           if not candidates:
               print('No new approved issue')
@@ -115,12 +118,16 @@ jobs:
                   parser = PosterParser()
                   parser.feed(fetch(page, allow_missing=True).decode('utf-8', errors='replace'))
                   if not parser.poster:
+                      if number in text_editions:
+                          continue
                       raise IncompleteIssue('Missing og:image: ' + page)
                   image_url = urljoin(page, parser.poster)
                   if poster is None:
                       poster = image_url
                   elif image_url != poster:
                       raise IncompleteIssue('Poster mismatch between issue pages')
+              if poster is None and number in text_editions:
+                  return newsletter, newspaper, None, 0
               if not poster.startswith(base):
                   raise IncompleteIssue('Poster is outside official website')
               image = fetch(poster, allow_missing=True)
@@ -178,7 +185,10 @@ jobs:
               'صوت الوعي والمسؤولية | وعي يصنع الفرق'
           )
           save_state('pending')
-          result = api('sendPhoto', {'chat_id': chat['id'], 'photo': poster, 'caption': caption})
+          if poster:
+              result = api('sendPhoto', {'chat_id': chat['id'], 'photo': poster, 'caption': caption})
+          else:
+              result = api('sendMessage', {'chat_id': chat['id'], 'text': caption})
           print('Telegram message ID:', result['message_id'], flush=True)
           save_state('sent')
           print('Publication successful:', result['message_id'])
