@@ -91,7 +91,7 @@ jobs:
           if status != 'sent':
               raise SystemExit('Previous publication needs verification')
           previous = int(previous)
-          data = json.loads(fetch(base + 'published.json'))
+          data = json.loads(fetch(base + 'news.json'))
           numbers = set()
           for item in data.get('items', []):
               url = item.get('url', '')
