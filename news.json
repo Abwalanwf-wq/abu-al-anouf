@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "المركزي اليمني يوقف تراخيص ١١ جهة صرافة وحوالات",
+      "url": "https://www.cby-ye.com/news/990",
+      "source_url": "https://www.cby-ye.com/news/990",
+      "source": "البنك المركزي اليمني – المركز الرئيسي في عدن",
+      "summary": "أصدر محافظ البنك المركزي في ٤ ديسمبر القرار رقم ٢٤ بإيقاف تراخيص خمس شركات وخمس منشآت صرافة ووكيل حوالات، وأمر بإغلاق مقراتها. ويحدد القرار الجهات التي يشملها الإيقاف بالاسم، بما يتيح للمتعاملين التحقق منها قبل إجراء تحويل مالي.",
+      "governorate": "عدن",
+      "category": "اقتصاد | صرافة وحوالات",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-04",
+      "precision": "day",
+      "date_precision": "day",
+      "published_at": "2026-12-05T12:48:44+03:00"
+    },
+    {
       "title": "النشرة اليمنية اليومية - العدد 62",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue62-newsletter.html",
       "source": "شبكة أبو الأنوف الإعلامية",
@@ -388,7 +404,7 @@
       "published_at": "2026-12-05T02:11:39+03:00"
     }
   ],
-  "updated_at": "2026-12-05T02:11:39+03:00",
+  "updated_at": "2026-12-05T12:48:44+03:00",
   "current_issue": 63,
   "current_edition_date": "2026-12-05"
 }
