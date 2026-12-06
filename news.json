@@ -427,9 +427,50 @@
       "event_date": "2026-12-05",
       "precision": "day",
       "published_at": "2026-12-05T19:56:54+03:00"
+    },
+    {
+      "title": "النشرة اليمنية اليومية - العدد 64",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue64-newsletter.html",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-06",
+      "published_at": "2026-12-06T13:28:21.748Z",
+      "date_precision": "day",
+      "section": "archive",
+      "edition_date": "2026-12-06",
+      "image": "issue64-cover.jpg"
+    },
+    {
+      "title": "الصحيفة المصوّرة — العدد 64",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue64-newspaper.html",
+      "source": "شبكة أبو الأنوف الإعلامية، وكالة سبأ ورئاسة مجلس القيادة",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-06",
+      "published_at": "2026-12-06T13:28:21.748Z",
+      "date_precision": "day",
+      "section": "newspaper",
+      "category": "الصحيفة المصوّرة",
+      "image": "issue64-cover.jpg",
+      "summary": "مشروع اتصالات يمني سعودي، وتوجيه بالتحقيق في شكاوى أبناء أدود بتعز."
+    },
+    {
+      "title": "لبنان على صفيح ساخن.. من مواجهة إسرائيل إلى التصعيد ضد الدولة اللبنانية",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue64-analysis.html#lebanon",
+      "source": "أبو الأنوف الفقيه | رأي وتحليل",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-06",
+      "published_at": "2026-12-06T13:28:21.748Z",
+      "date_precision": "day",
+      "section": "analysis",
+      "category": "ما وراء الخبر",
+      "image": "issue64-lebanon-original.webp",
+      "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-05T19:56:54+03:00",
+  "updated_at": "2026-12-06T13:28:21.748Z",
   "current_issue": 63,
   "current_edition_date": "2026-12-05"
 }
