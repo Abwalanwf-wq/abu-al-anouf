@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "title": "السعودية ومصر تؤكدان دعم جهود التسوية السياسية في اليمن",
+      "url": "https://www.yemenmonitor.com/News",
+      "source_url": "https://www.yemenmonitor.com/News",
+      "source": "يمن مونيتور",
+      "category": "سياسة",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-06",
+      "date_precision": "day",
+      "precision": "day",
+      "published_at": "2026-12-06T00:00:00+03:00"
+    },
+    {
+      "title": "الجيش اليمني يعلن تصعيد العمليات في تعز ومأرب",
+      "url": "https://cdnassets.aa.gss.superonline.net/ar/اليمن/بلا-تقدم-قصف-على-الحوثيين-بتعز-ومأرب-وأنباء-عن-غارات-بصنعاء-والحديدة-تقرير-إخباري/4149536",
+      "source_url": "https://cdnassets.aa.gss.superonline.net/ar/اليمن/بلا-تقدم-قصف-على-الحوثيين-بتعز-ومأرب-وأنباء-عن-غارات-بصنعاء-والحديدة-تقرير-إخباري/4149536",
+      "source": "الأناضول",
+      "category": "ميدان",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-06",
+      "date_precision": "day",
+      "precision": "day",
+      "published_at": "2026-12-06T00:00:00+03:00"
+    },
+    {
+      "title": "التحالف يعلن اعتراض مسيرة حوثية باتجاه منطقة الرياض",
+      "url": "https://www.yemenmonitor.com/News",
+      "source_url": "https://www.yemenmonitor.com/News",
+      "source": "يمن مونيتور",
+      "category": "ميدان",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-06",
+      "date_precision": "day",
+      "precision": "day",
+      "published_at": "2026-12-06T00:00:00+03:00"
+    },
+    {
+      "title": "توقعات بأمطار متفاوتة على محافظات يمنية",
+      "url": "https://www.yemenmonitor.com/News",
+      "source_url": "https://www.yemenmonitor.com/News",
+      "source": "يمن مونيتور",
+      "category": "طقس",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-06",
+      "date_precision": "day",
+      "precision": "day",
+      "published_at": "2026-12-06T00:00:00+03:00"
+    },
+    {
+      "title": "القوات الحكومية تعلن قصف مواقع حوثية في عدة جبهات",
+      "url": "https://www.youtube.com/watch?v=8e6rotQJPrI",
+      "source_url": "https://www.youtube.com/watch?v=8e6rotQJPrI",
+      "source": "الجزيرة",
+      "category": "ميدان",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-06",
+      "date_precision": "day",
+      "precision": "day",
+      "published_at": "2026-12-06T00:00:00+03:00"
+    },
+    {
       "title": "المركزي اليمني يوقف تراخيص ١١ جهة صرافة وحوالات",
       "url": "https://www.cby-ye.com/news/990",
       "source_url": "https://www.cby-ye.com/news/990",
@@ -470,7 +540,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-06T13:28:21.748Z",
+  "updated_at": "2026-12-06T18:15:00Z",
   "current_issue": 63,
   "current_edition_date": "2026-12-05"
 }
