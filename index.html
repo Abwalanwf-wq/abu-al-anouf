@@ -233,13 +233,13 @@ async function readNetworkFeed(name) {
  let signature='';
  async function update(){
   try{
-   const d=await readNetworkFeed('news.json').catch(()=>({items:[],updated_at:'2026-12-04T19:30:00Z'}));
-   const edition61=[{"title": "العراق: المواقف الشعبية من النفوذ الإيراني", "section": "analysis", "category": "ما وراء الخبر", "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-analysis.html#iraq-dec04", "image": "issue61-iraq.png", "source": "أبو الأنوف الفقيه — رأي وتحليل", "summary": "قراءة تحليلية — البوستر توضيحي.", "status": "published", "verification": "editorial", "event_date": "2026-12-04", "published_at": "2026-12-04T19:30:00Z", "date_precision": "day"}, {"title": "تعز: استهداف المقدسات وعسكرة التعليم", "section": "analysis", "category": "ما وراء الخبر", "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-analysis.html#taiz-dec03-education", "image": "issue61-taiz.png", "source": "أبو الأنوف الفقيه — رأي وتحليل", "summary": "قراءة تحليلية — البوستر توضيحي.", "status": "published", "verification": "editorial", "event_date": "2026-12-03", "published_at": "2026-12-04T19:30:00Z", "date_precision": "day"}, {"title": "الصحيفة المصورة — العدد 61", "section": "newspaper", "category": "الصحيفة المصورة", "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue61-newspaper.html", "image": "issue61-page1.png", "source": "شبكة أبو الأنوف الإعلامية", "summary": "الصفحتان والتفاصيل التحريرية مع تنبيهات التحقق.", "status": "published", "verification": "editorial", "event_date": "2026-12-04", "published_at": "2026-12-04T19:30:00Z", "date_precision": "day"}]; const merged=[...edition61,...d.items.filter(x=>!edition61.some(y=>y.url===x.url))]; const items=window.AANLiveFeed.read(merged,location.href,Date.now());
+   const d=await readNetworkFeed('news.json');
+   const items=window.AANLiveFeed.read(d.items,location.href,Date.now());
    const key=JSON.stringify([items,d.updated_at]);if(key===signature)return;signature=key;
    target.replaceChildren();
    const head=el('div',null,'live-header');
    head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
-   const changed=new Date(Math.max(Date.parse(d.updated_at)||0,Date.parse('2026-12-04T19:30:00Z')));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
+   const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
    const news=items.filter(x=>x.section==='newsletter').slice(0,7);
    const analyses=items.filter(x=>x.section==='analysis').slice(0,3);
