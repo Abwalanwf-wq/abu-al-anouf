@@ -1,0 +1,10 @@
+(()=>{const area=document.getElementById('current-edition');if(!area)return;
+const links=[...document.querySelectorAll('.issue55nav a[href], #current-edition a[href]')].map(a=>[a,(a.getAttribute('href').match(/^issue\d+-(newsletter|newspaper|analysis)\.html$/)||[])[1]]).filter(x=>x[1]);
+const shown=Number(area.querySelector('a[href]')?.getAttribute('href')?.match(/^issue(\d+)/)?.[1]||0);let current=shown,busy=false;
+async function refresh(){if(busy)return;busy=true;try{const resp=await fetch('news.json',{cache:'no-cache'});if(!resp.ok)return;const feed=await resp.json();const now=Date.now();
+const selections=(feed.items||[]).map(x=>{const m=String(x.url||'').match(/^https:\/\/abwalanwf-wq\.github\.io\/abu-al-anouf\/issue(\d+)-newsletter\.html$/);if(!m||x.status!=='published'||x.verification!=='editorial')return 0;
+const n=+m[1], when=Date.UTC(2026,11,1,17)+86400000*(n-59);return n>=59&&now>=when&&now>=Date.parse(x.published_at)?n:0;});const target=Math.max(current,...selections);
+if(target<=current)return;
+const files=['newsletter','newspaper','analysis'];const ok=await Promise.all(files.map(x=>fetch('issue'+target+'-'+x+'.html',{method:'HEAD',cache:'no-cache'}).then(r=>r.ok)));if(!ok.every(Boolean))return;
+for(const [a,kind] of links)a.setAttribute('href','issue'+target+'-'+kind+'.html');area.querySelector('h2').textContent='النشرة وأقسام الموقع، العدد '+new Intl.NumberFormat('ar-YE',{useGrouping:false}).format(target);current=target;
+}catch(e){}finally{busy=false;}}refresh();setInterval(refresh,30000);})();

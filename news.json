@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "title": "النشرة اليمنية اليومية، العدد ٦٥",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue65-newsletter.html",
+      "section": "newsletter",
+      "summary": "العدد اليومي لشبكة أبو الأنوف الإعلامية، ٧ ديسمبر ٢٠٢٦.",
+      "category": "النشرة اليومية",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue65-cover.jpg"
+    },
+    {
+      "title": "تدشين مشروع خزانات مياه الشرب في ٥٠ نقطة بمديرية المظفر",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue65-newspaper.html#water",
+      "section": "newspaper",
+      "summary": "دُشِّن مشروع لتسليم خزانات مياه الشرب وتركيبها في مديرية المظفر بتعز. ويستهدف المشروع الأسر النازحة والمجتمع المضيف، بدعم من منتدى التنمية السياسية وبالشراكة مع مؤسسة بيرجهوف. وعدد النقاط هو نطاق المشروع المعلن، وليس حصيلة تركيب نهائية.",
+      "category": "خدمات",
+      "location": "تعز",
+      "source_url": "https://www.sabanew.net/story/ar/157277",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue65-cover.jpg"
+    },
+    {
+      "title": "مباحثات يمنية أممية لدعم التعافي المبكر وسبل العيش",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue65-newspaper.html#recovery",
+      "section": "newspaper",
+      "summary": "ناقشت وزيرة الخارجية أفراح الزوبة مع ممثلة برنامج الأمم المتحدة الإنمائي نورا حملادجي سبل استمرار مشاريع دعم سبل العيش. وقالت الوكالة الحكومية إن التدخلات شملت برامج النقد مقابل العمل ودعم المجتمعات المضيفة للنازحين في تعز ولحج وعدن، إضافة إلى مشاريع تنمية محلية في حضرموت ومأرب.",
+      "category": "تنمية",
+      "location": "اليمن",
+      "source_url": "https://www.sabanew.net/story/ar/157283",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue65-cover.jpg"
+    },
+    {
       "title": "وزيرة الخارجية: قافلة الإغاثة الأممية إلى تعز ما زالت متوقفة",
       "url": "https://www.sabanew.net/story/ar/157282",
       "summary": "قالت أفراح الزوبة إن القافلة لم تدخل تعز في الموعد المقرر، وإن الحكومة تتابع تأمين دخولها مع الأمم المتحدة واللجنة الدولية للصليب الأحمر. وكانت الأمم المتحدة قد أعلنت انطلاق القافلة من عدن في ٤ ديسمبر.",
@@ -595,7 +642,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-07T13:25:42.200Z",
+  "updated_at": "2026-12-07T13:29:48.106Z",
   "current_issue": 63,
   "current_edition_date": "2026-12-05"
 }
