@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "النشرة اليمنية اليومية، العدد ٦٦",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue66-newsletter.html",
+      "section": "newsletter",
+      "summary": "نشرة ٨ ديسمبر ٢٠٢٦ من شبكة أبو الأنوف الإعلامية.",
+      "category": "النشرة اليومية",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue66-cover.jpg"
+    },
+    {
+      "title": "تحرير الاتصالات اليمنية: سيادة رقمية تحمي خصوصية المواطن",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue66-analysis.html",
+      "section": "analysis",
+      "summary": "تحليل لأبو الأنوف الفقيه عن السيادة الرقمية وضمان حماية بيانات المواطنين، مع تمييز تفاصيل مشروع الاتصالات المعلنة عن التنفيذ.",
+      "category": "ما وراء الخبر",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue66-cover.jpg"
+    },
+    {
+      "title": "الاتصالات والتحول الرقمي: البوستر المعتمد",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue66-newspaper.html#telecom-poster",
+      "section": "newspaper",
+      "summary": "بوستر توعوي عن الاتصال الآمن وخصوصية المواطن.",
+      "category": "الصحيفة المصوّرة",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "issue66-cover.jpg"
+    },
+    {
+      "title": "اليمن يبحث مع مفوضية اللاجئين تعزيز الحماية وحشد الدعم",
+      "url": "https://www.sabanew.net/story/ar/157344",
+      "summary": "بحث السفير مثنى العامري مع المفوض السامي للأمم المتحدة لشؤون اللاجئين برهم صالح في جنيف سبل توسيع الشراكة وحشد الدعم الدولي. ووفق وكالة سبأ، دعا العامري إلى إيصال المساعدات لمستحقيها وحماية العاملين في المجال الإنساني وربط الاستجابة الطارئة بالتعافي والحلول المستدامة.",
+      "source": "وكالة سبأ الحكومية",
+      "section": "newsletter",
+      "location": "جنيف",
+      "category": "إنساني",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T13:31:00.108Z",
+      "date_precision": "minute",
+      "image": "https://sabanew.net/image-resizer/w850/upload/thumbs/179673491818902683.jpeg"
+    },
+    {
       "title": "النشرة اليمنية اليومية، العدد ٦٥",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue65-newsletter.html",
       "section": "newsletter",
@@ -657,7 +717,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-07T13:29:48.106Z",
+  "updated_at": "2026-12-08T13:31:00.108Z",
   "current_issue": 65,
   "current_edition_date": "2026-12-07"
 }
