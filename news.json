@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "تعز: رؤساء ٣٥ نقابة يناقشون حماية حقوق العمال",
+      "url": "https://www.sabanew.net/story/ar/157401",
+      "section": "newsletter",
+      "summary": "بحث لقاء برئاسة مدير مكتب الشؤون الاجتماعية والعمل في تعز فؤاد الفقيه، وبحضور رئيس فرع اتحاد نقابات العمال علي عطية، أثر ارتفاع كلفة نقل السلع على معيشة العاملين وسبل تنسيق حماية حقوقهم، وفق وكالة سبأ.",
+      "category": "حقوق العمال",
+      "location": "تعز",
+      "source": "وكالة سبأ الحكومية",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09T11:37:00+03:00",
+      "date_precision": "minute"
+    },
+    {
       "title": "النشرة اليمنية اليومية، العدد ٦٦",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue66-newsletter.html",
       "section": "newsletter",
@@ -777,7 +791,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-09T06:00:31+03:00",
+  "updated_at": "2026-12-09T13:21:14.461Z",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
