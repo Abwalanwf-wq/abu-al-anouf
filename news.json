@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "النشرة اليمنية اليومية، العدد ٦٧",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue67-newsletter.html",
+      "section": "newsletter",
+      "summary": "أخبار ٩ ديسمبر ٢٠٢٦ من المصادر المدرجة في التغذية الإخبارية.",
+      "category": "النشرة اليومية",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09T21:06:00+03:00",
+      "date_precision": "day",
+      "image": "issue67-cover.svg"
+    },
+    {
+      "title": "تعز تستصرخ ضمير العالم – الصحيفة المصورة",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue67-newspaper.html",
+      "section": "newspaper",
+      "summary": "بوستر تحريري حول فك الحصار عن تعز.",
+      "category": "الصحيفة المصورة",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09T21:06:00+03:00",
+      "date_precision": "day",
+      "image": "issue67-cover.svg"
+    },
+    {
+      "title": "تعز تستصرخ ضمير العالم.. والأمم المتحدة أمام اختبار الحياد ومواجهة الإرهاب",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue67-analysis.html",
+      "section": "analysis",
+      "summary": "تحليل ورأي بقلم أبو الأنوف الفقيه حول الحصار والمسؤولية الدولية.",
+      "category": "ما وراء الخبر",
+      "location": "اليمن",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09T21:06:00+03:00",
+      "date_precision": "day",
+      "image": "issue67-cover.svg"
+    },
+    {
       "title": "تعز: رؤساء ٣٥ نقابة يناقشون حماية حقوق العمال",
       "url": "https://www.sabanew.net/story/ar/157401",
       "section": "newsletter",
