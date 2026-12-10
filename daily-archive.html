@@ -9,7 +9,7 @@
 <script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
 <main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
-<p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">عندما يصعد خبر جديد للواجهة، تظل الأخبار الأقدم هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
+<p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">بعد مرور ٤٨ ساعة على النشر، تظهر الأخبار هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
 <script src="edition-feed-view.js"></script><script>
 'use strict';
 const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
@@ -53,9 +53,9 @@ let recentSignature='';
 async function showRecent(){
  try{
   async function feed(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.items)?j:null;}catch{return null;}}
-  const j=await feed('news.json')||await feed('published.json');if(!j)throw Error();
+  const j=await feed('news.json');if(!j)throw Error();
   if(!window.AANLiveFeed)throw Error();
-  const archiveItems=window.AANLiveFeed.read(j.items,location.href,Date.now()).slice(window.AANLiveFeed.limit);
+  const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&now-x.ts>=172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
   const key=JSON.stringify(archiveItems);if(key===recentSignature)return;
   recentSignature=key;
   recent.replaceChildren();
