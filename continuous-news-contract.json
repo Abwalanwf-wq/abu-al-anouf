@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "mode": "continuous",
+  "feed": "news.json",
+  "live_template": "news.html",
+  "archive": "archive.html",
+  "timezone": "Asia/Aden",
+  "live_hours": 48,
+  "refresh_seconds": 90,
+  "required_story_fields": [
+    "title",
+    "summary",
+    "body",
+    "image",
+    "image_credit",
+    "source",
+    "source_url",
+    "published_at",
+    "source_published_at",
+    "url",
+    "section",
+    "status",
+    "verification"
+  ],
+  "allowed_verification": [
+    "official",
+    "attributed",
+    "verified"
+  ],
+  "section": "newsletter",
+  "forbidden_live_patterns": [
+    "عناوين العدد",
+    "الصحيفة المصوّرة",
+    "live-newspaper"
+  ],
+  "legacy_policy": "archive-only",
+  "discovery_policy": "RSS candidates are not published stories; editorial verification and complete assets required",
+  "template_policy": "News ingestion must never rewrite HTML templates",
+  "share": [
+    "whatsapp",
+    "facebook",
+    "telegram",
+    "x",
+    "copy",
+    "native"
+  ]
+}
