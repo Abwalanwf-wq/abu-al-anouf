@@ -241,8 +241,8 @@ async function readNetworkFeed(name) {
    head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
    const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
-   const news=items.filter(x=>x.section==='newsletter').slice(0,7);
-   const analyses=items.filter(x=>x.section==='analysis').slice(0,1);
+   const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)).slice(0,7);
+   const analyses=items.filter(x=>x.section==='analysis'&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)).slice(0,1);
    
    const layout=[['analysis','ما وراء الخبر',analyses.slice(0,1),'live-analysis'],['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['analysis','ما وراء الخبر — قراءة وتحليل',analyses.slice(1,2),'live-analysis-middle'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more'],['analysis','ما وراء الخبر — المزيد',analyses.slice(2),'live-analysis-more']];
    for(const [group,label,part,sectionId] of layout){
