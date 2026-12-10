@@ -242,7 +242,7 @@ async function readNetworkFeed(name) {
    const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
    const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)).slice(0,7);
-   const analyses=items.filter(x=>x.section==='analysis'&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)).slice(0,1);
+   const analyses=items.filter(x=>x.section==='analysis'&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&!new URL(x.url).hash).slice(0,1); if(analyses.length){document.querySelectorAll('a[href="analysis.html"],a[data-latest-analysis]').forEach(a=>{a.dataset.latestAnalysis='true';a.href=analyses[0].url;});}
    
    const layout=[['analysis','ما وراء الخبر',analyses.slice(0,1),'live-analysis'],['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['analysis','ما وراء الخبر — قراءة وتحليل',analyses.slice(1,2),'live-analysis-middle'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more'],['analysis','ما وراء الخبر — المزيد',analyses.slice(2),'live-analysis-more']];
    for(const [group,label,part,sectionId] of layout){
@@ -257,7 +257,7 @@ async function readNetworkFeed(name) {
      const time=(item.date_precision==='day'?dateFormat:dateTime).format(new Date(item.ts));
      a.append(el('div',[item.location,item.category,time].filter(Boolean).join(' • '),'live-source'),el('h3',item.title));
      if(item.summary && group!=='analysis')a.append(el('p',item.summary));a.append(el('div','المصدر: '+item.source,'live-source'));
-     const link=el('a',group==='analysis'?'قراءة التحليل الكامل':'فتح الخبر أو المصدر','live-news-link');link.href=group==='analysis'&&item.url.includes('#taiz-hope-dec02')?'analysis.html#taiz-hope-dec02':item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
+     const link=el('a',group==='analysis'?'قراءة التحليل الكامل':'فتح الخبر أو المصدر','live-news-link');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);
      const articleId='story-'+Array.from(item.url).reduce((n,c)=>Math.imul(31,n)+c.charCodeAt(0)|0,0).toString(36).replace('-','n');
      a.id=articleId;
      const direct=new URL(window.AANShare?.permalink(item)||item.url,location.href);
