@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "مياه شرب عبر ٤١ نقطة في تبن والبريقة",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/water-tuban-buraiqa-20261210.html",
+      "source_url": "https://sabanew.net/story/ar/157471",
+      "source": "وكالة الأنباء اليمنية (سبأ)",
+      "summary": "أفادت وكالة سبأ باستمرار إمداد أسر في لحج وعدن بمياه الشرب. وتوزعت نقاط الخدمة بين مديرية تبن ومخيم الفردوس في البريقة. وشملت الخدمة في تبن أسرًا نازحة وأخرى من المجتمعات المضيفة والمتأثرة.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "source_date": "2026-12-10",
+      "source_time": "04:28",
+      "date_precision": "day",
+      "category": "إنساني | مياه الشرب",
+      "governorates": [
+        "لحج",
+        "عدن"
+      ],
+      "image": "logo55.webp",
+      "published_at": "2026-12-10T13:42:56+03:00"
+    },
+    {
       "title": "النشرة اليمنية اليومية، العدد ٦٧",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/issue67-newsletter.html",
       "section": "newsletter",
@@ -836,7 +856,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-09T13:21:14.461Z",
+  "updated_at": "2026-12-10T13:42:56+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
