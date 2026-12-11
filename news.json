@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "تعز.. كلفة سلة الغذاء ترتفع ٧٥٪ مع تراجع حركة الشاحنات",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-food-costs-20261211.html",
+      "source_url": "https://transcripts.un.org/en/briefing/sg/2026-12-10",
+      "source": "الأمم المتحدة، الإحاطة الصحفية اليومية",
+      "summary": "أفادت الأمم المتحدة بأن كلفة سلة الغذاء الأساسية في مدينة تعز ارتفعت ٧٥٪ منذ مطلع أكتوبر. وخلال الفترة نفسها، تراجعت حركة الشاحنات الواصلة إلى المدينة ٨٠٪. وحذّر شركاؤها الإنسانيون من استمرار خطر المجاعة مع القيود على وصول المساعدات والسلع.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-10",
+      "date_precision": "day",
+      "source_date": "2026-12-10",
+      "source_time": "12:00 بتوقيت نيويورك",
+      "published_at": "2026-12-11T10:43:12+03:00",
+      "location": "مدينة تعز",
+      "governorate": "تعز",
+      "category": "إنساني | الأمن الغذائي",
+      "image": "taiz-food-costs-20261211-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
+    },
+    {
       "title": "تعز.. استهداف المعلم وتدمير المدرسة واغتيال مستقبل الأجيال",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-education-2026-12-10.html",
       "section": "analysis",
@@ -930,7 +950,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-10T14:43:08+03:00",
+  "updated_at": "2026-12-11T10:43:12+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
