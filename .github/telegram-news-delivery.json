@@ -22,5 +22,11 @@
     "attempted_at": "2026-12-11T22:44:07.913068+00:00",
     "message_id": 64,
     "delivered_at": "2026-12-11T22:44:10.007869+00:00"
+  },
+  "46dfffad4b11d498d310943eeb0f969905caae0c05ce197c9f7a8adab778fe4f": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-funeral-20261211.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-11T22:44:12.311907+00:00"
   }
 }
