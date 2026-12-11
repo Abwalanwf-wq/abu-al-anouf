@@ -14,5 +14,11 @@
     "attempted_at": "2026-12-11T22:44:04.202166+00:00",
     "message_id": 63,
     "delivered_at": "2026-12-11T22:44:06.236313+00:00"
+  },
+  "220c1218c79f26566783395cc7b226df6c3e5de6e0122f6768cdfe3c060e7afe": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/abyan-food-aid-20261211.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-11T22:44:07.913068+00:00"
   }
 }
