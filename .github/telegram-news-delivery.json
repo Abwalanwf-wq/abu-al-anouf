@@ -10,7 +10,9 @@
   "ee7be0d6ab4f3f99d1bcd9f962524683f5ae43073bcdadea67fec34085b8c94b": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-eu-diplomacy-20261211.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-11T22:44:04.202166+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-11T22:44:04.202166+00:00",
+    "message_id": 63,
+    "delivered_at": "2026-12-11T22:44:06.236313+00:00"
   }
 }
