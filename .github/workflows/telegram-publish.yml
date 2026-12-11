@@ -1,195 +1,126 @@
 name: Telegram Auto Publish
-
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['news.json']
   schedule:
-    # 20:00 in Sana'a (UTC+03:00); hourly recovery for already-due editions.
-    - cron: '0 17 * * *'
-    - cron: '25 * * * *'
-
+    - cron: '*/10 * * * *'
 permissions:
   contents: write
-
 concurrency:
   group: telegram-publish
   cancel-in-progress: false
-
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
-      - name: Publish next approved issue
+      - name: Publish independent approved news
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: "-1004435255882"
         run: |
           python - <<'PY'
-          import os, re, json, subprocess
-          import urllib.request, urllib.error
-          from datetime import date, datetime, time, timedelta, timezone
+          import os, json, subprocess, hashlib, re
           from pathlib import Path
-          from html.parser import HTMLParser
-          from urllib.parse import urljoin
-
+          from datetime import datetime, timezone, timedelta
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlsplit
           base = 'https://abwalanwf-wq.github.io/abu-al-anouf/'
-          token = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
+          token = os.environ.get('TELEGRAM_BOT_TOKEN','').strip()
           channel = os.environ['TELEGRAM_CHANNEL']
-          state = Path('.github/telegram-last-issue.txt')
+          state = Path('.github/telegram-news-delivery.json')
+          # Start at migration time; do not replay historical material.
+          cutoff = datetime.fromisoformat('2026-12-11T03:14:00+03:00')
           if not token:
               raise SystemExit('Missing Telegram secret')
-
           def api(method, data):
-              req = urllib.request.Request(
-                  'https://api.telegram.org/bot' + token + '/' + method,
-                  data=json.dumps(data).encode(),
-                  headers={'Content-Type': 'application/json'})
               try:
-                  with urllib.request.urlopen(req, timeout=30) as r:
-                      result = json.load(r)
-              except urllib.error.HTTPError as e:
-                  raise SystemExit(f'Telegram {method}: HTTP {e.code}')
+                  req = Request('https://api.telegram.org/bot'+token+'/'+method,
+                                data=json.dumps(data).encode(),
+                                headers={'Content-Type':'application/json'})
+                  with urlopen(req, timeout=30) as response:
+                      result = json.load(response)
+                  if not result.get('ok'):
+                      raise ValueError()
+                  return result['result']
               except Exception:
-                  raise SystemExit(f'Telegram {method}: connection failed')
-              if not result.get('ok'):
-                  raise SystemExit(f'Telegram {method}: rejected')
-              print(f'Telegram {method}: OK')
-              return result['result']
-
-          class IncompleteIssue(Exception):
-              pass
-
-          def fetch(url, *, allow_missing=False):
-              try:
-                  req = urllib.request.Request(url, headers={'User-Agent': 'AbuAlAnoufPublisher/2.0'})
-                  with urllib.request.urlopen(req, timeout=20) as r:
-                      if not r.geturl().startswith(base):
-                          raise ValueError('Unexpected redirect')
-                      return r.read()
-              except urllib.error.HTTPError as e:
-                  if allow_missing and e.code in (404, 410):
-                      raise IncompleteIssue(f'Website HTTP {e.code}: {url}') from e
-                  raise SystemExit(f'Website HTTP {e.code}: {url}')
-              except Exception:
-                  raise SystemExit('Website check failed: ' + url)
-
-          class PosterParser(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.poster = None
-              def handle_starttag(self, tag, attrs):
-                  attrs = dict(attrs)
-                  if tag == 'meta' and attrs.get('property') == 'og:image':
-                      self.poster = attrs.get('content')
-
-          if not state.exists():
-              raise SystemExit('Publication state missing; verify history')
-          previous, status = state.read_text().split()
-          if status != 'sent':
-              raise SystemExit('Previous publication needs verification')
-          previous = int(previous)
-          data = json.loads(fetch(base + 'news.json'))
-          numbers = set()
-          text_editions = set()
-          for item in data.get('items', []):
-              url = item.get('url', '')
-              if item.get('status') == 'published' and url.startswith(base):
-                  match = re.fullmatch(r'issue(\d+)-newsletter\.html', url[len(base):])
-                  if match:
-                      numbers.add(int(match.group(1)))
-                      if item.get('format') == 'text':
-                          text_editions.add(int(match.group(1)))
-          candidates = sorted(n for n in numbers if n >= 55 and n > previous)
-          if not candidates:
-              print('No new approved issue')
-              raise SystemExit(0)
-          # Dates belong to edition numbers, not to individual article timestamps.
-          sanaa = timezone(timedelta(hours=3))
-          now = datetime.now(sanaa)
-
-          def verified_assets(number):
-              newsletter = base + f'issue{number}-newsletter.html'
-              newspaper = base + f'issue{number}-newspaper.html'
-              poster = None
-              for page in (newsletter, newspaper):
-                  parser = PosterParser()
-                  parser.feed(fetch(page, allow_missing=True).decode('utf-8', errors='replace'))
-                  if not parser.poster:
-                      if number in text_editions:
-                          continue
-                      raise IncompleteIssue('Missing og:image: ' + page)
-                  image_url = urljoin(page, parser.poster)
-                  if poster is None:
-                      poster = image_url
-                  elif image_url != poster:
-                      raise IncompleteIssue('Poster mismatch between issue pages')
-              if poster is None and number in text_editions:
-                  return newsletter, newspaper, None, 0
-              if not poster.startswith(base):
-                  raise IncompleteIssue('Poster is outside official website')
-              image = fetch(poster, allow_missing=True)
-              if not image.startswith((b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n')):
-                  raise IncompleteIssue('Invalid JPEG or PNG poster')
-              if len(image) > 10000000:
-                  raise IncompleteIssue('Poster exceeds Telegram size limit')
-              return newsletter, newspaper, poster, len(image)
-
-          # A missing number is not a publication prerequisite. The persisted
-          # number remains a high-water mark: no issue at or below it is replayed.
-          chosen = None
-          for candidate in candidates:
-              edition_day = date(2026, 12, 1) + timedelta(days=candidate - 59)
-              due = datetime.combine(edition_day, time(20), sanaa)
-              if now < due:
-                  print(f'Issue {candidate} is not due before {due.isoformat()}')
-                  break  # Later numbers have later deadlines.
-              try:
-                  chosen = (candidate, *verified_assets(candidate))
-              except IncompleteIssue as e:
-                  print(f'Skipping incomplete issue {candidate}: {e}')
-                  continue
-              break
-          if chosen is None:
-              print('No complete approved issue currently due')
-              raise SystemExit(0)
-          number, newsletter, newspaper, poster, poster_size = chosen
-          if number > max(55, previous + 1):
-              print(f'Choosing issue {number} after last sent {previous}; intervening numbers are not marked sent')
-          print('Verified issue:', number, 'Poster:', poster, 'Bytes:', poster_size)
-
-
+                  raise SystemExit('Telegram '+method+' failed; verify pending delivery before retry')
           bot = api('getMe', {})
-          if bot.get('username', '').lower() != 'abualanoufmediabot':
-              raise SystemExit('Unexpected bot username')
-          chat = api('getChat', {'chat_id': channel})
-          member = api('getChatMember', {'chat_id': chat['id'], 'user_id': bot['id']})
+          if bot.get('username','').lower() != 'abualanoufmediabot':
+              raise SystemExit('Unexpected bot')
+          chat = api('getChat', {'chat_id':channel})
+          member = api('getChatMember', {'chat_id':chat['id'],'user_id':bot['id']})
           if chat.get('type') != 'channel' or not member.get('can_post_messages'):
-              raise SystemExit('Invalid channel or missing posting permission')
-
-          def save_state(status):
-              state.write_text(f'{number} {status}\n')
-              subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
-              subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
-              subprocess.run(['git', 'add', str(state)], check=True)
-              subprocess.run(['git', 'commit', '-m', f'Telegram issue {number} {status}'], check=True)
-              subprocess.run(['git', 'push', 'origin', 'HEAD:main'], check=True)
-
-          caption = (
-              'شبكة أبو الأنوف الإعلامية\n'
-              f'النشرة اليمنية اليومية — العدد {number}\n\n'
-              'النشرة الإلكترونية:\n' + newsletter + '\n\n'
-              'الصحيفة المصورة:\n' + newspaper + '\n\n'
-              'صوت الوعي والمسؤولية | وعي يصنع الفرق'
-          )
-          save_state('pending')
-          if poster:
-              result = api('sendPhoto', {'chat_id': chat['id'], 'photo': poster, 'caption': caption})
-          else:
-              result = api('sendMessage', {'chat_id': chat['id'], 'text': caption})
-          print('Telegram message ID:', result['message_id'], flush=True)
-          save_state('sent')
-          print('Publication successful:', result['message_id'])
+              raise SystemExit('Missing channel posting permission')
+          print('Telegram bot and channel posting permissions verified')
+          ledger = json.loads(state.read_text()) if state.exists() else {}
+          def save():
+              state.write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n')
+              for cmd in [
+                  ['git','config','user.name','github-actions[bot]'],
+                  ['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],
+                  ['git','add',str(state)],
+                  ['git','commit','-m','Record Telegram news delivery'],
+                  ['git','push','origin','HEAD:main']]:
+                  subprocess.run(cmd,check=True)
+          def fetch(url):
+              with urlopen(Request(url,headers={'User-Agent':'AbuAlAnoufPublisher/3.0'}),timeout=20) as response:
+                  if not response.geturl().startswith(base):
+                      raise ValueError('Unexpected redirect')
+                  return response.read()
+          data = json.loads(Path('news.json').read_text())
+          candidates = []
+          for item in data.get('items',[]):
+              url = item.get('url','')
+              if item.get('status') != 'published' or not item.get('verification') or not url.startswith(base):
+                  continue
+              if re.match(r'issue\d+',url[len(base):],re.I):
+                  continue
+              if item.get('section') not in ('newsletter','analysis','news','breaking'):
+                  continue
+              if not all(item.get(k) for k in ('title','summary','source','image','published_at')):
+                  continue
+              try:
+                  published = datetime.fromisoformat(item['published_at'].replace('Z','+00:00'))
+                  if published.tzinfo is None or not cutoff <= published <= datetime.now(timezone.utc):
+                      continue
+              except (ValueError,TypeError):
+                  continue
+              candidates.append((published,url,item))
+          for published,url,item in sorted(candidates,key=lambda x:(x[0],x[1])):
+              key = hashlib.sha256(url.encode()).hexdigest()
+              if key in ledger:
+                  if ledger[key]['status'] != 'sent':
+                      print('Pending delivery requires reconciliation:',url)
+                  continue
+              image = urljoin(base,item['image'])
+              if not image.startswith(base):
+                  print('Image outside official website:',url)
+                  continue
+              try:
+                  fetch(url)
+                  raw = fetch(image)
+                  if not raw.startswith((b'\xff\xd8\xff',b'\x89PNG\r\n\x1a\n',b'RIFF')) or len(raw)>10000000:
+                      raise ValueError('Invalid image')
+              except Exception:
+                  print('Public assets not ready:',url)
+                  continue
+              caption = ('شبكة أبو الأنوف الإعلامية\n'+item['title'][:220]+'\n\n'+
+                         item['summary'][:380]+'\nالمصدر: '+item['source'][:100]+'\n'+url+
+                         '\nوعي يصنع الفرق')
+              if len(caption.encode('utf-16-le'))//2 > 1024:
+                  print('Caption too long:',url)
+                  continue
+              ledger[key] = {'url':url,'platform':'telegram','status':'pending','attempted_at':datetime.now(timezone.utc).isoformat()}
+              save()
+              result = api('sendPhoto',{'chat_id':chat['id'],'photo':image,'caption':caption})
+              ledger[key].update(status='sent',message_id=result['message_id'],delivered_at=datetime.now(timezone.utc).isoformat())
+              save()
+              print('Verified Telegram message ID:',result['message_id'])
+          print('Independent news scan complete')
           PY
