@@ -34,7 +34,9 @@
   "53b8cc74c331e353931e4f3848f3115fbf53f804b2eec715b0101e5bc6e9a620": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-power-fuel-grant-20261212.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-11T22:48:02.204434+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-11T22:48:02.204434+00:00",
+    "message_id": 66,
+    "delivered_at": "2026-12-11T22:48:04.630979+00:00"
   }
 }
