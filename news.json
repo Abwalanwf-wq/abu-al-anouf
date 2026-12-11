@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "title": "الحكومة اليمنية تطلب من أوروبا تصنيف الحوثيين وفرض عقوبات على شبكات تمويلهم",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-eu-diplomacy-20261211.html",
+      "source_url": "https://www.mofa-ye.org/Pages/42130/",
+      "source": "وزارة الخارجية وشؤون المغتربين اليمنية",
+      "summary": "طلبت الحكومة اليمنية من الاتحاد الأوروبي إدراج جماعة الحوثي على قائمته للمنظمات الإرهابية. عرضت وزيرتا الخارجية والشؤون القانونية الطلب على سفراء أوروبيين في الرياض يوم الخميس ١٠ ديسمبر. وبحسب بيان الخارجية اليمنية، شمل الطلب عقوبات أوروبية على الجهات التي تموّل الجماعة أو تسلّحها.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-10",
+      "source_date": "2026-12-10",
+      "date_precision": "day",
+      "source_time": "لم يحدد البيان ساعة النشر",
+      "published_at": "2026-12-11T17:42:45+03:00",
+      "location": "الرياض",
+      "category": "سياسة ودبلوماسية",
+      "image": "yemen-eu-diplomacy-20261211-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
+    },
+    {
       "title": "تعز.. كلفة سلة الغذاء ترتفع ٧٥٪ مع تراجع حركة الشاحنات",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-food-costs-20261211.html",
       "source_url": "https://transcripts.un.org/en/briefing/sg/2026-12-10",
@@ -950,7 +969,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-11T10:43:12+03:00",
+  "updated_at": "2026-12-11T17:42:45+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
