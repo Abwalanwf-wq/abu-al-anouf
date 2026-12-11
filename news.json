@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "title": "تعز تشيّع عشرين من أفراد القوات الحكومية",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-funeral-20261211.html",
+      "source_url": "https://www.sabanew.net/story/ar/157536",
+      "source": "وكالة الأنباء اليمنية (سبأ)",
+      "summary": "شيّع سكان ومسؤولون في تعز يوم الجمعة ١١ ديسمبر عشرين من أفراد القوات الحكومية. وقالت وكالة سبأ إنهم قُتلوا الخميس خلال مواجهات مع الحوثيين في المحافظة. وشارك محافظ تعز نبيل شمسان في مراسم التشييع.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-11",
+      "source_date": "2026-12-11",
+      "date_precision": "day",
+      "source_time": "11:37 كما تعرضه سبأ",
+      "published_at": "2026-12-11T19:42:54+03:00",
+      "location": "تعز",
+      "category": "مجتمع",
+      "image": "taiz-funeral-20261211-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
+    },
+    {
+      "title": "أبين تتسلّم ٢١٦٠ سلة غذائية تمهيداً لتوزيعها",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/abyan-food-aid-20261211.html",
+      "source_url": "https://www.sabanew.net/story/ar/157535",
+      "source": "وكالة الأنباء اليمنية (سبأ)",
+      "summary": "أفادت وكالة سبأ الجمعة بأن شحنة غذائية وصلت إلى محافظة أبين على متن ست شاحنات. وتضم الشحنة ٢١٦٠ سلة قدّمها مركز الملك سلمان للإغاثة ضمن مشروع الاستجابة الطارئة في اليمن. وقالت الوكالة إن السلال فُحصت وأُودعت المخازن استعداداً لتوزيعها على الأسر الأشد احتياجاً.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-08",
+      "source_date": "2026-12-11",
+      "date_precision": "day",
+      "source_time": "06:43 كما تعرضه سبأ",
+      "published_at": "2026-12-11T19:42:54+03:00",
+      "location": "أبين",
+      "category": "إغاثة غذائية",
+      "image": "abyan-food-aid-20261211-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
+    },
+    {
       "title": "الحكومة اليمنية تطلب من أوروبا تصنيف الحوثيين وفرض عقوبات على شبكات تمويلهم",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-eu-diplomacy-20261211.html",
       "source_url": "https://www.mofa-ye.org/Pages/42130/",
@@ -969,7 +1007,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-11T17:42:45+03:00",
+  "updated_at": "2026-12-11T19:42:54+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
