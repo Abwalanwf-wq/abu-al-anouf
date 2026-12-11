@@ -8,13 +8,13 @@
 </style>
 <script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
-<main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
+<main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03" max="2026-12-09"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
 <p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">بعد مرور ٤٨ ساعة على النشر، تظهر الأخبار هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
 <script src="edition-feed-view.js"></script><script>
 'use strict';
 const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
 const dayMs=86400000, start='2026-12-03', anchor=Date.UTC(2026,11,1), localNow=new Date(Date.now()+10800000), today=localNow.toISOString().slice(0,10);
-const latest=new Date(Date.parse(today+'T00:00:00Z')-(localNow.getUTCHours()<20?dayMs:0)).toISOString().slice(0,10);
+const latest='2026-12-09';
 const formats={day:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'full'}),time:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'medium',timeStyle:'short'}),num:new Intl.NumberFormat('ar-YE-u-nu-arab',{useGrouping:false})};
 const groups=[['breaking','عاجل'],['newsletter','النشرة الإلكترونية'],['newspaper','الصحيفة المصورة'],['analysis','ما وراء الخبر']];
 function node(tag,txt,parent){const n=document.createElement(tag);if(txt)n.textContent=txt;if(parent)parent.append(n);return n;}
