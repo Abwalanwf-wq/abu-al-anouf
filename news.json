@@ -42,7 +42,8 @@
       "published_at": "2026-12-10T14:54:00+03:00",
       "location": "تعز",
       "category": "حقوقي وتربوي",
-      "image": "logo55.webp"
+      "image": "taiz-education-rights-20261210-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "بدء رصف شارع يربط بريد الديس بجولة الكتاب في المكلا",
@@ -60,7 +61,8 @@
       "published_at": "2026-12-10T14:43:08+03:00",
       "location": "المكلا، حضرموت",
       "category": "خدمات وطرق",
-      "image": "logo55.webp"
+      "image": "mukalla-dis-road-20261210-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "مياه شرب عبر ٤١ نقطة في تبن والبريقة",
@@ -79,8 +81,9 @@
         "لحج",
         "عدن"
       ],
-      "image": "logo55.webp",
-      "published_at": "2026-12-10T13:42:56+03:00"
+      "image": "water-tuban-buraiqa-20261210-poster.svg",
+      "published_at": "2026-12-10T13:42:56+03:00",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "النشرة اليمنية اليومية، العدد ٦٧",
@@ -140,7 +143,9 @@
       "event_date": "2026-12-09",
       "published_at": "2026-12-09T11:37:00+03:00",
       "date_precision": "minute",
-      "source_url": "https://www.sabanew.net/story/ar/157401"
+      "source_url": "https://www.sabanew.net/story/ar/157401",
+      "image": "taiz-workers-meeting-20261209-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "النشرة اليمنية اليومية، العدد ٦٦",
