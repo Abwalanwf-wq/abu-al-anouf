@@ -194,7 +194,7 @@
     },
     {
       "title": "الخنبشي يبحث مع السفيرة الفرنسية مستجدات اليمن",
-      "url": "https://www.sabanew.net/story/ar/157400",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/hadramout-france-20261209.html",
       "source_url": "https://www.sabanew.net/story/ar/157400",
       "summary": "ناقش عضو مجلس القيادة سالم الخنبشي مع السفيرة الفرنسية التعاون الثنائي والتطورات السياسية والأمنية واستئناف صادرات النفط، وفق وكالة سبأ.",
       "source": "وكالة سبأ الحكومية",
@@ -205,11 +205,13 @@
       "verification": "attributed",
       "event_date": "2026-12-09",
       "published_at": "2026-12-09T09:55:00+03:00",
-      "date_precision": "minute"
+      "date_precision": "minute",
+      "image": "hadramout-france-20261209-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "سبأ: مقتل مدني وإصابة سبعة في تعز",
-      "url": "https://www.sabanew.net/story/ar/157399",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-civilians-20261209.html",
       "source_url": "https://www.sabanew.net/story/ar/157399",
       "summary": "نقلت وكالة سبأ عن مصدر محلي سقوط ضحايا مدنيين في هجمات نسبها إلى الحوثيين بمحافظة تعز.",
       "source": "وكالة سبأ الحكومية",
@@ -220,11 +222,13 @@
       "verification": "attributed",
       "event_date": "2026-12-09",
       "published_at": "2026-12-09T09:48:00+03:00",
-      "date_precision": "minute"
+      "date_precision": "minute",
+      "image": "taiz-civilians-20261209-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "تقرير حقوقي يرصد 389 انتهاكاً بحق القطاع الصحي في تعز",
-      "url": "https://www.sabanew.net/story/ar/157398",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-health-report-20261209.html",
       "source_url": "https://www.sabanew.net/story/ar/157398",
       "summary": "نقلت وكالة سبأ عن الشبكة اليمنية للحقوق والحريات تقريراً عن انتهاكات بحق المرافق والطواقم الصحية بين سبتمبر و7 ديسمبر، شملت استهداف سيارات إسعاف.",
       "source": "وكالة سبأ الحكومية",
@@ -235,7 +239,9 @@
       "verification": "attributed",
       "event_date": "2026-12-09",
       "published_at": "2026-12-09T09:44:00+03:00",
-      "date_precision": "minute"
+      "date_precision": "minute",
+      "image": "taiz-health-report-20261209-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
     },
     {
       "title": "الدفاع المدني السعودي يعلن إصابات وأضراراً في برج بالرياض",
