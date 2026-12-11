@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "منحة وقود بـ١٥٠ مليون دولار لأكثر من ٧٠ محطة كهرباء في اليمن",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-power-fuel-grant-20261212.html",
+      "source_url": "https://www.spa.gov.sa/N2748465",
+      "source": "وكالة الأنباء السعودية (واس)",
+      "sources": [
+        "https://www.spa.gov.sa/N2748465",
+        "https://pmo-ye.net/public/post/13484",
+        "https://www.aleqt.com/الطاقة/منحة-مشتقات-نفطية-سعودية-ب-150-مليون-دولار-لتشغيل-محطات-الكهرباء-في-اليمن-17451"
+      ],
+      "summary": "وقّعت السعودية واليمن الخميس ١٠ ديسمبر اتفاقية لتوفير وقود لمحطات توليد الكهرباء في اليمن. وتبلغ قيمة المنحة ١٥٠ مليون دولار، وتشمل الديزل والمازوت لأكثر من ٧٠ محطة. وقال رئيس الوزراء اليمني شائع الزنداني إن توفير الوقود سيساعد الحكومة على تحسين الخدمة.",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-10",
+      "source_date": "2026-12-10",
+      "date_precision": "day",
+      "source_time": "لم تتأكد ساعة نشر واس. نشرت الاقتصادية تفاصيل الاتفاقية الساعة 20:24 يوم 10 ديسمبر.",
+      "published_at": "2026-12-12T01:43:19+03:00",
+      "category": "كهرباء وطاقة",
+      "location": "اليمن",
+      "image": "yemen-power-fuel-grant-20261212-poster.svg",
+      "image_credit": "بوستر توضيحي من إعداد شبكة أبو الأنوف الإعلامية"
+    },
+    {
       "title": "تعز تشيّع عشرين من أفراد القوات الحكومية",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-funeral-20261211.html",
       "source_url": "https://www.sabanew.net/story/ar/157536",
@@ -1007,7 +1031,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-11T19:42:54+03:00",
+  "updated_at": "2026-12-12T01:43:19+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
