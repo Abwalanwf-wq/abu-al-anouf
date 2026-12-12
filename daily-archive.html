@@ -8,11 +8,10 @@
 </style>
 <script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأخبار والأعداد السابقة</h1><nav><a href="index.html">الموقع</a><a href="#recent">أرشيف الأخبار</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
-<main><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">أرشيف الأخبار — الأحدث أولاً</h2><p class="meta">بعد مرور ٤٨ ساعة على النشر، تظهر الأخبار هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أدناه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><h2 id="historical">أرشيف الأعداد التاريخية (حتى العدد ٦٧)</h2><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03" max="2026-12-09"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
-<p role="status" id="status"></p><div id="edition"></div><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
+<main><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">أرشيف الأخبار — الأحدث أولاً</h2><p class="meta">فهرس زمني للأخبار منذ ١٠ ديسمبر. المواد التي لم تكمل ٤٨ ساعة تبقى في النشرة الحية، وتظهر هنا كروابط متابعة فقط؛ ثم تصبح مؤرشفة تلقائياً.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><section id="historical"><h2>أرشيف الأعداد السابقة</h2><p><a href="archive.html">العدد ٦٧ — ٩ ديسمبر ٢٠٢٦ وما قبله</a></p><div id="historical-detail" hidden><p role="status" id="status"></p><div id="edition"></div></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
 <script src="edition-feed-view.js"></script><script>
 'use strict';
-const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
+const status=document.querySelector('#status'),out=document.querySelector('#edition');
 const dayMs=86400000, start='2026-12-03', anchor=Date.UTC(2026,11,1), localNow=new Date(Date.now()+10800000), today=localNow.toISOString().slice(0,10);
 const latest='2026-12-09';
 const formats={day:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'full'}),time:new Intl.DateTimeFormat('ar-YE',{timeZone:'Asia/Aden',dateStyle:'medium',timeStyle:'short'}),num:new Intl.NumberFormat('ar-YE-u-nu-arab',{useGrouping:false})};
@@ -45,9 +44,7 @@ try{
  }}
 }catch{if(s===seq)status.textContent='تعذّر قراءة اللقطة. حاول مرة أخرى.';}
 }
-const requested=new URLSearchParams(location.search).get('date');field.max=latest;field.value=requested&&valid(requested)?requested:latest;
-document.querySelector('#choose').addEventListener('submit',e=>{e.preventDefault();if(valid(field.value)){history.replaceState(null,'','?date='+field.value);draw(field.value);}});
-draw(field.value);
+const requested=new URLSearchParams(location.search).get("date");if(requested&&valid(requested)){document.querySelector("#historical-detail").hidden=false;draw(requested);}
 const recent=document.querySelector('#recent-items');
 let recentSignature='';
 async function showRecent(){
@@ -55,15 +52,15 @@ async function showRecent(){
   async function feed(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.items)?j:null;}catch{return null;}}
   const j=await feed('news.json');if(!j)throw Error();
   if(!window.AANLiveFeed)throw Error();
-  const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&now-x.ts>=172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
-  archiveItems.sort((a,b)=>b.ts-a.ts);const key=JSON.stringify(archiveItems);if(key===recentSignature)return;
+  const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&x.ts>=Date.parse('2026-12-10T00:00:00+03:00')&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
+  archiveItems.sort((a,b)=>b.ts-a.ts);const key=JSON.stringify(archiveItems.map(x=>[x,now-x.ts>=172800000]));if(key===recentSignature)return;
   recentSignature=key;
   recent.replaceChildren();
   if(!archiveItems.length){node('p','لا توجد أخبار أقدم خرجت من الواجهة بعد.',recent);return;}
-  const seen=new Set();
+  const seen=new Set();let lastDay='',zone=recent;const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Aden',year:'numeric',month:'2-digit',day:'2-digit'});
   for(const a of archiveItems){
    const u=link(a.url);if(seen.has(u))continue;seen.add(u);
-   const row=node('article','',recent);const img=link(a.image||a.image_url||'');if((a.image||a.image_url)&&img&&!/logo55\./i.test(img)){const pic=node('img','',row);pic.src=img;pic.alt=a.title;pic.loading='lazy';pic.style.cssText='width:100%;max-height:280px;object-fit:contain';if(a.image_credit)node('p',a.image_credit,row).className='meta';}node('a',a.title,node('h3','',row)).href=u;
+   const dateKey=dayKey.format(new Date(a.ts));if(dateKey!==lastDay){lastDay=dateKey;zone=node('section','',recent);node('h2',formats.day.format(new Date(a.ts)),zone);}const row=node('article','',zone);node('p',now-a.ts>=172800000?'مؤرشف':'في النشرة الحية',row).className='meta';const img=link(a.image||a.image_url||'');if((a.image||a.image_url)&&img&&!/logo55\./i.test(img)){const pic=node('img','',row);pic.src=img;pic.alt=a.title;pic.loading='lazy';pic.style.cssText='width:100%;max-height:280px;object-fit:contain';if(a.image_credit)node('p',a.image_credit,row).className='meta';}node('a',a.title,node('h3','',row)).href=u;
    const stamp=new Date(a.published_at);
    const meta=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(a.date_precision==='day'?formats.day:formats.time).format(stamp):''].filter(Boolean);
    if(meta.length)node('p',meta.join(' • '),row).className='meta';
