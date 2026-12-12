@@ -38,5 +38,11 @@
     "attempted_at": "2026-12-11T22:48:02.204434+00:00",
     "message_id": 66,
     "delivered_at": "2026-12-11T22:48:04.630979+00:00"
+  },
+  "3dda8cf2da8e50f5a8b938109c16fb7cabd5e4e1397e0b1af9463ccc856edd6b": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-food-baskets-20261212.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-12T10:43:16.648361+00:00"
   }
 }
