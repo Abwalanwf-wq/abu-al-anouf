@@ -70,5 +70,11 @@
     "attempted_at": "2026-12-12T15:43:38.533341+00:00",
     "message_id": 70,
     "delivered_at": "2026-12-12T15:43:41.316872+00:00"
+  },
+  "ef4d152192f2f9c8bdaff259f0788063c3719093b0dd2ae03a6aaa33e3a3d7a1": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/radfan-labs-20261212.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-12T16:43:14.380198+00:00"
   }
 }
