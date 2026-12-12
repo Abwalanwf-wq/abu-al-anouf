@@ -66,7 +66,9 @@
   "dec86beaafb386d17dfb3e92329227f7d5ce8691368464c429a94313184be307": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-civilian-toll-dec10-11.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-12T15:43:38.533341+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-12T15:43:38.533341+00:00",
+    "message_id": 70,
+    "delivered_at": "2026-12-12T15:43:41.316872+00:00"
   }
 }
