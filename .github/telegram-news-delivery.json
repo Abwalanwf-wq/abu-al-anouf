@@ -58,7 +58,9 @@
   "0ccf0b525131141399fc5824269a194d1a921164058992daade3cf31ae433049": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/hadramout-rural-graduates-20261212.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-12T12:43:35.995645+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-12T12:43:35.995645+00:00",
+    "message_id": 69,
+    "delivered_at": "2026-12-12T12:43:38.238489+00:00"
   }
 }
