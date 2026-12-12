@@ -46,5 +46,11 @@
     "attempted_at": "2026-12-12T10:43:16.648361+00:00",
     "message_id": 67,
     "delivered_at": "2026-12-12T10:43:20.010663+00:00"
+  },
+  "7f5158f245eb1a61ed2d19e2e30754e364c2a6b1420a3bc9e3cd913dd8c43f72": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-market-statement-20261212.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-12T12:43:30.832840+00:00"
   }
 }
