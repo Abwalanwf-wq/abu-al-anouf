@@ -7,9 +7,9 @@
 *{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#102d4c;font:1rem/1.7 Tahoma,Arial,sans-serif}header{background:#092c56;color:#fff;border-bottom:4px solid #d9ac53}header>div,main{max-width:1050px;margin:auto;padding:1rem}header img{width:74px;height:74px;object-fit:contain;float:inline-start;margin-inline-end:1rem}h1,h2,p{margin-block:.3em .65em}h1{font-size:clamp(1.35rem,4vw,2rem)}a{color:#10497c}header a{color:#fff}nav{display:flex;gap:.8rem;flex-wrap:wrap}form,section{background:#fff;border:1px solid #d8e2ed;border-radius:12px;padding:1rem;margin-block:1rem}button{font:inherit;background:#092c56;color:#fff;border:0;border-radius:6px;padding:.4rem .7rem;cursor:pointer}input{font:inherit;padding:.35rem;max-width:100%}article+article{border-top:1px solid #d8e2ed;margin-top:1rem;padding-top:1rem}.meta{color:#425d77;font-size:.9rem}#status{margin-top:.8rem}h3{margin-block:.5rem}
 </style>
 <script src="share-story.js"></script></head>
-<body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأعداد اليومية</h1><nav><a href="index.html">الموقع</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
-<main><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03" max="2026-12-09"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
-<p role="status" id="status"></p><div id="edition"></div><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">الأخبار التي سبقت آخر المستجدات</h2><p class="meta">بعد مرور ٤٨ ساعة على النشر، تظهر الأخبار هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أعلاه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
+<body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأخبار والأعداد السابقة</h1><nav><a href="index.html">الموقع</a><a href="#recent">أرشيف الأخبار</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
+<main><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">أرشيف الأخبار — الأحدث أولاً</h2><p class="meta">بعد مرور ٤٨ ساعة على النشر، تظهر الأخبار هنا برابطها وتاريخها الأصليين. وهذه القائمة منفصلة عن لقطات الأعداد الثابتة أدناه.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><h2 id="historical">أرشيف الأعداد التاريخية (حتى العدد ٦٧)</h2><form id="choose"><label for="day">تاريخ العدد بتوقيت صنعاء</label> <input required type="date" id="day" min="2026-12-03" max="2026-12-09"> <button type="submit">عرض العدد</button><p class="meta">تُحفظ المواد المنشورة عند إقفال اليوم، ويحتفظ كل خبر بمصدره وتاريخه. بقاء الخبر في الواجهة لا يغيّر النسخة المحفوظة.</p></form>
+<p role="status" id="status"></p><div id="edition"></div><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
 <script src="edition-feed-view.js"></script><script>
 'use strict';
 const field=document.querySelector('#day'),status=document.querySelector('#status'),out=document.querySelector('#edition');
@@ -56,14 +56,14 @@ async function showRecent(){
   const j=await feed('news.json');if(!j)throw Error();
   if(!window.AANLiveFeed)throw Error();
   const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&now-x.ts>=172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
-  const key=JSON.stringify(archiveItems);if(key===recentSignature)return;
+  archiveItems.sort((a,b)=>b.ts-a.ts);const key=JSON.stringify(archiveItems);if(key===recentSignature)return;
   recentSignature=key;
   recent.replaceChildren();
   if(!archiveItems.length){node('p','لا توجد أخبار أقدم خرجت من الواجهة بعد.',recent);return;}
   const seen=new Set();
   for(const a of archiveItems){
    const u=link(a.url);if(seen.has(u))continue;seen.add(u);
-   const row=node('article','',recent);node('a',a.title,node('h3','',row)).href=u;
+   const row=node('article','',recent);const img=link(a.image||a.image_url||'');if((a.image||a.image_url)&&img&&!/logo55\./i.test(img)){const pic=node('img','',row);pic.src=img;pic.alt=a.title;pic.loading='lazy';pic.style.cssText='width:100%;max-height:280px;object-fit:contain';if(a.image_credit)node('p',a.image_credit,row).className='meta';}node('a',a.title,node('h3','',row)).href=u;
    const stamp=new Date(a.published_at);
    const meta=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(a.date_precision==='day'?formats.day:formats.time).format(stamp):''].filter(Boolean);
    if(meta.length)node('p',meta.join(' • '),row).className='meta';
