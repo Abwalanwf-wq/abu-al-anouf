@@ -94,5 +94,11 @@
     "attempted_at": "2026-12-12T21:42:53.724600+00:00",
     "message_id": 73,
     "delivered_at": "2026-12-12T21:42:56.925179+00:00"
+  },
+  "6705053815e61088bc2909bf55cfa51da8e0751280174ddf1e20e9bf5eabd061": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/arab-league-taiz-access-20261212.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-12T21:42:58.374557+00:00"
   }
 }
