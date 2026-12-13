@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "الزوبة تطلب تحركاً أممياً لفتح طرق تعز أمام السكان والإمدادات",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-un-aid-access-20261213.html",
+      "source_url": "https://mail.sabanew.net/story/ar/157607",
+      "sources": [
+        "https://mail.sabanew.net/story/ar/157607",
+        "https://yemen.un.org/sites/default/files/2026-12/20261201_SOM_VIII_Joint_Statement_EN.pdf"
+      ],
+      "source": "وكالة سبأ وبيان المنظمات الإنسانية في اليمن",
+      "section": "newsletter",
+      "summary": "طلبت وزيرة الخارجية اليمنية أفراح الزوبة من الأمم المتحدة التدخل لإعادة فتح الطرق المؤدية إلى تعز. وبحثت في اتصال هاتفي السبت مع سامر عبد الجابر، منسق الشؤون الإنسانية في اليمن، أثر إغلاق الطرق على تنقّل السكان ووصول الغذاء والمياه والوقود. وقال عبد الجابر إن الأمم المتحدة تواصل العمل لإيصال المساعدات والسلع الأساسية إلى المدينة، وفق ما نقلته وكالة سبأ.",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-12",
+      "source_date": "2026-12-12",
+      "source_time": "05:39 كما تعرضها سبأ دون تحديد الفترة",
+      "published_at": "2026-12-13T03:42:53+03:00",
+      "category": "شؤون إنسانية",
+      "location": "تعز",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/City_of_Taiz%2C_Yemen.jpg",
+      "image_credit": "صورة أرشيفية لمدينة تعز في ١٨ أغسطس ٢٠١٣. تصوير رود وادينغتون (Rod Waddington).",
+      "image_license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "image_source": "https://commons.wikimedia.org/wiki/File:City_of_Taiz,_Yemen.jpg"
+    },
+    {
       "title": "أحزاب يمنية تطلب جلسة طارئة لمجلس الأمن لفتح منافذ تعز",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-parties-security-council-20261213.html",
       "source_url": "https://mail.sabanew.net/story/ar/157610",
@@ -1262,7 +1286,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-12T01:43:19+03:00",
+  "updated_at": "2026-12-13T03:42:53+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
