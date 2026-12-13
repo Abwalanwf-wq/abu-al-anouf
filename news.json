@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "section": "newsletter",
+      "title": "إغلاق ست محطات غاز في البريقة بعد تجاوز سعر الأسطوانة المحدد بـ٩٥٠٠ ريال",
+      "category": "خدمات وأسعار",
+      "location": "البريقة، عدن",
+      "source": "مكتب الصناعة والتجارة بالبريقة عبر عدن الغد ووكالة سبأ",
+      "sources": [
+        "https://www.adngad.net/news/907214",
+        "https://www.sabanew.net/story/ar/157658"
+      ],
+      "source_time": "13:51 بتوقيت عدن في عدن الغد",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/LPG_Cylinders.jpg",
+      "image_source": "https://commons.wikimedia.org/wiki/File:LPG_Cylinders.jpg",
+      "image_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "image_credit": "صورة أرشيفية توضيحية لأسطوانات غاز ومعدات إطفاء، يونيو ٢٠٢٤. تصوير Kullatan Kin.",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/aden-buraiqa-gas-price-20261213.html",
+      "summary": "أغلق مكتب الصناعة والتجارة في مديرية البريقة بمحافظة عدن ست محطات لبيع الغاز المنزلي يوم الأحد. وقال مدير المكتب فتحي كرم إن المحطات باعت الغاز بأكثر من السعر المعتمد من شركة الغاز. وتبلغ التسعيرة في المديرية ٩٥٠٠ ريال يمني للأسطوانة سعة ٢٠ لتراً.",
+      "source_url": "https://www.adngad.net/news/907214",
+      "event_date": "2026-12-13",
+      "source_date": "2026-12-13",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2026-12-13T18:42:48+03:00"
+    },
+    {
+      "section": "analysis",
+      "title": "حين تصل العيادة إلى حيّ في تعز، ماذا يحدث للمريض بعد الزيارة؟",
+      "category": "ما وراء الخبر",
+      "location": "تعز",
+      "source": "تصريحات السلطة المحلية في تعز وبيان منظمات العمل الإنساني",
+      "sources": [
+        "https://www.sabanew.net/story/ar/157634",
+        "https://yemen.un.org/sites/default/files/2026-12/20261201_SOM_VIII_Joint_Statement_AR.pdf"
+      ],
+      "source_time": "10:31 كما تعرضها وكالة سبأ",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/City_of_Taiz%2C_Yemen.jpg",
+      "image_source": "https://commons.wikimedia.org/wiki/File:City_of_Taiz,_Yemen.jpg",
+      "image_license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "image_credit": "صورة أرشيفية لمدينة تعز في ١٨ أغسطس ٢٠١٣. تصوير رود وادينغتون (Rod Waddington).",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-clinic-access-20261213.html",
+      "summary": "حين تزور عيادة متنقلة حيّاً يصعب على سكانه الوصول إلى الطبيب، قد يحصل المريض على فحصه الأول قرب بيته. لكن من يحتاج إلى دواء يتناوله شهرياً أو إحالة إلى مستشفى يبدأ رحلة أخرى بعد مغادرة الفريق. وهنا يبرز سؤال مشروع تعز الجديد الذي يجمع الرعاية الأولية ورفع النفايات: كيف تستمر الخدمة بين زيارتين؟",
+      "source_url": "https://www.sabanew.net/story/ar/157634",
+      "event_date": "2026-12-13",
+      "source_date": "2026-12-13",
+      "status": "published",
+      "verification": "editorial",
+      "published_at": "2026-12-13T18:42:46+03:00"
+    },
+    {
       "title": "نزيلات إصلاحية عدن يبدأن امتحانات محو الأمية والوزارة تدرس إعادة فتح المدرسة",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/aden-literacy-exams-20261213.html",
       "source_url": "https://www.adngad.net/news/907285",
