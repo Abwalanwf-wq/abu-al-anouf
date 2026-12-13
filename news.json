@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "title": "حرية الملاحة على جدول اجتماع وزراء الخليج والاتحاد الأوروبي مساء اليوم",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/brussels-gulf-eu-navigation-20261213.html",
+      "source_url": "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/13/",
+      "sources": [
+        "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/13/",
+        "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/190736",
+        "https://aawsat.com/العالم-العربي/الخليج/5352056-وزاري-خليجي-أوروبي-يناقش-الأمن-الإقليمي-وحرية-الملاحة"
+      ],
+      "source": "مجلس الاتحاد الأوروبي",
+      "section": "newsletter",
+      "summary": "يجتمع وزراء دول مجلس التعاون الخليجي والاتحاد الأوروبي مساء الأحد ١٣ ديسمبر في بروكسل لبحث أمن الخليج والشرق الأوسط وحرية الملاحة البحرية. ويتقاسم رئاسة الاجتماع وزير الخارجية البحريني عبد اللطيف الزياني ومسؤولة السياسة الخارجية الأوروبية كايا كالاس. وحدّد مجلس الاتحاد الأوروبي موعد الجلسة بالسابعة مساءً بتوقيت بروكسل، الموافق التاسعة مساءً بتوقيت اليمن.",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-13",
+      "source_date": "2026-12-11",
+      "source_time": "آخر مراجعة للصفحة الرسمية في ١١ ديسمبر دون ساعة معلنة",
+      "published_at": "2026-12-13T06:42:40+03:00",
+      "category": "شؤون إقليمية",
+      "location": "بروكسل",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/European_Commission_flags.jpg",
+      "image_credit": "أعلام أمام مقر المفوضية الأوروبية في بروكسل، صورة أرشيفية التقطها سيباستيان برتران في ٣ مايو ٢٠١٠.",
+      "image_license": "https://creativecommons.org/licenses/by/2.0/",
+      "image_source": "https://commons.wikimedia.org/wiki/File:European_Commission_flags.jpg"
+    },
+    {
       "title": "الزوبة تطلب تحركاً أممياً لفتح طرق تعز أمام السكان والإمدادات",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-un-aid-access-20261213.html",
       "source_url": "https://mail.sabanew.net/story/ar/157607",
@@ -1286,7 +1311,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-13T03:42:53+03:00",
+  "updated_at": "2026-12-13T06:42:40+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
