@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "title": "أمطار محتملة جنوباً وصغرى تلامس ٤ درجات في ذمار",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-weather-20261213.html",
+      "source_url": "https://www.sabanew.net/story/ar/157617",
+      "sources": [
+        "https://www.sabanew.net/story/ar/157617"
+      ],
+      "source": "مركز التنبؤات الجوية والإنذار المبكر عبر وكالة سبأ",
+      "section": "newsletter",
+      "summary": "توقّع مركز التنبؤات الجوية والإنذار المبكر أمطاراً متفرقة على أجزاء من سواحل اليمن الجنوبية والمناطق المجاورة لها اليوم الأحد. وفي المرتفعات الشمالية الغربية، يشتد البرد خلال الليل وفي ساعات الصباح الأولى. وتضع النشرة الصغرى المتوقعة عند ٤ درجات مئوية في ذمار و٥ درجات في صنعاء والبيضاء.",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-13",
+      "source_date": "2026-12-13",
+      "source_time": "04:56 بحسب توقيت وكالة سبأ",
+      "published_at": "2026-12-13T11:42:46+03:00",
+      "category": "طقس",
+      "location": "اليمن",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Aden_coast-2012_01.jpg",
+      "image_credit": "ساحل عدن في صورة أرشيفية من ٣٠ أكتوبر ٢٠١٢. تصوير Mr. Ibrahem.",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Aden_coast-2012_01.jpg",
+      "image_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
       "title": "حرية الملاحة على جدول اجتماع وزراء الخليج والاتحاد الأوروبي مساء اليوم",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/brussels-gulf-eu-navigation-20261213.html",
       "source_url": "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/13/",
