@@ -126,5 +126,11 @@
     "attempted_at": "2026-12-15T18:46:50.874893+00:00",
     "message_id": 78,
     "delivered_at": "2026-12-15T18:46:55.637221+00:00"
+  },
+  "0817641ba7326b5373f574627b6811329346b359114e0b187891514efc43e9d2": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/saada-analysis-15-language-fixed.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-15T18:47:00.370190+00:00"
   }
 }
