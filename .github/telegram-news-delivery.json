@@ -102,5 +102,11 @@
     "attempted_at": "2026-12-12T21:42:58.374557+00:00",
     "message_id": 74,
     "delivered_at": "2026-12-12T21:43:00.281312+00:00"
+  },
+  "0816cf31e905b1ea991b59993a1389dfd0a1d17c2afe71576c5cd755f083f45f": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/campaign-yemeni-teachers-20261215.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-15T18:30:40.005697+00:00"
   }
 }
