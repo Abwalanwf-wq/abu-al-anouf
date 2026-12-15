@@ -122,7 +122,9 @@
   "f1fb6a6443ac1b772b2178eb3aeadde24ceaf5d1bfefee3c6e793845c5e8498e": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-siege-20261214.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-15T18:46:50.874893+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-15T18:46:50.874893+00:00",
+    "message_id": 78,
+    "delivered_at": "2026-12-15T18:46:55.637221+00:00"
   }
 }
