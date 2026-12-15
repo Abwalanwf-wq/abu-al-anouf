@@ -114,7 +114,9 @@
   "7963787e6c43c49d3791cad60f7f102e2e61b18daa173eeddbcad3bbbf934365": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/poet-appeal-20261215.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-15T18:34:57.410235+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-15T18:34:57.410235+00:00",
+    "message_id": 77,
+    "delivered_at": "2026-12-15T18:35:00.469213+00:00"
   }
 }
