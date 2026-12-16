@@ -8,7 +8,7 @@
 </style>
 <script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأخبار والأعداد السابقة</h1><nav><a href="index.html">الموقع</a><a href="#recent">أرشيف الأخبار</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
-<main><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">أرشيف الأخبار — الأحدث أولاً</h2><p class="meta">فهرس زمني للأخبار منذ ١٠ ديسمبر. المواد التي لم تكمل ٤٨ ساعة تبقى في النشرة الحية، وتظهر هنا كروابط متابعة فقط؛ ثم تصبح مؤرشفة تلقائياً.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><section id="historical"><h2>أرشيف الأعداد السابقة</h2><p><a href="archive.html">العدد ٦٧ — ٩ ديسمبر ٢٠٢٦ وما قبله</a></p><div id="historical-detail" hidden><p role="status" id="status"></p><div id="edition"></div></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
+<main><section id="recent" aria-labelledby="recent-title"><h2 id="recent-title">أرشيف الأخبار — الأحدث أولاً</h2><p class="meta">فهرس زمني للأخبار منذ ١٠ ديسمبر. المواد التي لم تكمل ٤٨ ساعة تبقى في النشرة الحية؛ وتظهر هنا تلقائياً عند اكتمال ٤٨ ساعة.</p><div id="recent-items"><p>جارٍ جلب الأخبار السابقة…</p></div></section><section id="historical"><h2>أرشيف الأعداد السابقة</h2><p><a href="archive.html">العدد ٦٧ — ٩ ديسمبر ٢٠٢٦ وما قبله</a></p><div id="historical-detail" hidden><p role="status" id="status"></p><div id="edition"></div></div></section><noscript>يتطلب عرض اللقطات اليومية تشغيل JavaScript. <a href="archive.html">الأعداد السابقة</a></noscript></main>
 <script src="edition-feed-view.js"></script><script>
 'use strict';
 const status=document.querySelector('#status'),out=document.querySelector('#edition');
@@ -52,7 +52,7 @@ async function showRecent(){
   async function feed(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.items)?j:null;}catch{return null;}}
   const j=await feed('news.json');if(!j)throw Error();
   if(!window.AANLiveFeed)throw Error();
-  const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&x.ts>=Date.parse('2026-12-10T00:00:00+03:00')&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
+  const now=Date.now();const archiveItems=window.AANLiveFeed.read(j.items,location.href,now).filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&x.ts>=Date.parse('2026-12-10T00:00:00+03:00')&&now-x.ts>=172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&x.category!=='النشرة اليومية'&&x.category!=='الصحيفة المصورة');
   archiveItems.sort((a,b)=>b.ts-a.ts);const key=JSON.stringify(archiveItems.map(x=>[x,now-x.ts>=172800000]));if(key===recentSignature)return;
   recentSignature=key;
   recent.replaceChildren();
