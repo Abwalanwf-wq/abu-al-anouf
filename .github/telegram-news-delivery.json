@@ -142,5 +142,11 @@
     "attempted_at": "2026-12-16T22:42:52.859831+00:00",
     "message_id": 80,
     "delivered_at": "2026-12-16T22:42:56.025117+00:00"
+  },
+  "8c1f531e1265ed7eaaf1ebf06c84e687632f486cf7fe909100522dd2f58428d2": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/ksrelief-food-water-five-governorates-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-16T23:42:52.376152+00:00"
   }
 }
