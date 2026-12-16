@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">رسم توضيحي لمشروع محطتي كهرباء في عدن</title><desc id="d">رسم توضيحي أصلي لشبكة كهرباء ومحطتين تحويليتين، وليس صورة ميدانية للمشروع.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071d38"/><stop offset="1" stop-color="#123d62"/></linearGradient><linearGradient id="gold"><stop stop-color="#f5df9b"/><stop offset="1" stop-color="#c69b43"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><path d="M0 510 Q240 450 460 510 T900 500 T1200 485 V675 H0Z" fill="#0a2945"/>
+<g stroke="url(#gold)" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 485 L240 190 L310 485 M195 390 H285 M210 320 H270 M225 250 H255 M240 190 L175 125 M240 190 L305 125 M195 390 L285 320 M285 390 L195 320"/>
+<path d="M890 485 L960 190 L1030 485 M915 390 H1005 M930 320 H990 M945 250 H975 M960 190 L895 125 M960 190 L1025 125 M915 390 L1005 320 M1005 390 L915 320"/>
+<path d="M240 190 C420 110 760 110 960 190" stroke-width="5" stroke-dasharray="13 14"/>
+</g>
+<g fill="#f5e5b4" stroke="#d3ad5d" stroke-width="4"><rect x="385" y="365" width="170" height="125" rx="10"/><rect x="645" y="365" width="170" height="125" rx="10"/></g>
+<g stroke="#123d62" stroke-width="9" fill="none"><path d="M425 405 H515 M470 385 V470 M685 405 H775 M730 385 V470"/></g>
+<g fill="#fff" font-family="Tahoma,Arial,sans-serif" text-anchor="middle"><text x="600" y="75" font-size="30" fill="#e9c977">شبكة أبو الأنوف الإعلامية</text><text x="600" y="555" font-size="46" font-weight="bold">محطتان تحويليتان للكهرباء في عدن</text><text x="600" y="610" font-size="28">خورمكسر • بير فضل – البريقة</text><text x="600" y="650" font-size="21" fill="#f1d58c">رسم توضيحي أصلي — ليس صورة ميدانية للمشروع • ١٧ ديسمبر ٢٠٢٦</text></g>
+</svg>
