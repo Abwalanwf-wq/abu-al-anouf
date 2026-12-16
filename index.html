@@ -242,6 +242,18 @@ async function readNetworkFeed(name) {
    const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
    const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname));
+   const track=document.querySelector('#aan-global-ticker .aan-track');
+   if(track){
+     const cycle=document.createElement('span');cycle.className='aan-copy';
+     for(const item of news.slice(0,12)){
+       const a=el('a',item.title);
+       const id='story-'+Array.from(item.url).reduce((n,c)=>Math.imul(31,n)+c.charCodeAt(0)|0,0).toString(36).replace('-','n');
+       a.href=new URL('news.html#'+id,location.href).href;cycle.append(a,document.createTextNode(' ◆ '));
+     }
+     if(!news.length)cycle.append(document.createTextNode('لا توجد أخبار حديثة معتمدة حالياً'));
+     const duplicate=cycle.cloneNode(true);duplicate.setAttribute('aria-hidden','true');duplicate.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
+     track.replaceChildren(cycle,duplicate);
+   }
    const analyses=items.filter(x=>x.section==='analysis'&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&!new URL(x.url).hash).slice(0,1);
    
    const layout=[['analysis','ما وراء الخبر',analyses.slice(0,1),'live-analysis'],['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['analysis','ما وراء الخبر — قراءة وتحليل',analyses.slice(1,2),'live-analysis-middle'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more'],['analysis','ما وراء الخبر — المزيد',analyses.slice(2),'live-analysis-more']];
