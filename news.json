@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "title": "تعز: الجزيرة توثق إصابات أطفال إثر قصف ملعب لكرة القدم",
+      "summary": "أفادت الجزيرة في تقرير نشرته اليوم بإصابة أطفال إثر هجوم بطائرة مسيرة نسبته إلى الحوثيين أثناء لعبهم كرة القدم في تعز.",
+      "body": "يسلط التقرير الضوء على المخاطر التي يتعرض لها الأطفال في المدينة، ويتضمن مادة مرئية وصوتية في صفحة المصدر.",
+      "source": "الجزيرة",
+      "url": "https://www.ajnet.me/news/2026/12/16/%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%AA%D8%B9%D8%B2-%D9%81%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-10-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D9%82%D9%81",
+      "source_url": "https://www.ajnet.me/news/2026/12/16/%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%AA%D8%B9%D8%B2-%D9%81%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-10-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D9%82%D9%81",
+      "location": "تعز",
+      "category": "إنساني",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "source_date": "2026-12-16",
+      "published_at": "2026-12-16T22:15:00+03:00",
+      "image": "https://abwalanwf-wq.github.io/abu-al-anouf/logo55.webp",
+      "image_credit": "شعار الشبكة — لا توجد صورة ميدانية مأذون بإعادة نشرها؛ الصور الأصلية في المصدر"
+    },
+    {
+      "title": "العليمي يدعو واشنطن إلى دعم جهود فك حصار تعز",
+      "summary": "ذكرت وكالة الأناضول أن رئيس مجلس القيادة الرئاسي رشاد العليمي أكد لمسؤول أمريكي أن إنهاء حصار تعز أولوية ثابتة.",
+      "body": "جاءت التصريحات خلال لقاء في الرياض، بحسب الوكالة، التي حدثت تقريرها في 16 ديسمبر.",
+      "source": "الأناضول",
+      "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D9%8A%D9%85%D9%86/%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AF%D8%B9%D9%85-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%84%D9%81%D9%83-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%86-%D8%AA%D8%B9%D8%B2/4160543",
+      "source_url": "https://aa.com.tr/ar/%D8%A7%D9%84%D9%8A%D9%85%D9%86/%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AF%D8%B9%D9%85-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%84%D9%81%D9%83-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%86-%D8%AA%D8%B9%D8%B2/4160543",
+      "location": "تعز",
+      "category": "سياسة",
+      "section": "newsletter",
+      "status": "published",
+      "verification": "attributed",
+      "source_date": "2026-12-16",
+      "published_at": "2026-12-16T22:15:00+03:00",
+      "image": "https://abwalanwf-wq.github.io/abu-al-anouf/logo55.webp",
+      "image_credit": "شعار الشبكة — لا توجد صورة ميدانية مأذون بإعادة نشرها؛ الصور الأصلية في المصدر"
+    },
+    {
       "title": "تعز بين إرادة الشعب وخذلان العالم",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-siege-20261214.html",
       "image": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis14-poster.jpg",
@@ -1577,7 +1611,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-13T06:42:40+03:00",
+  "updated_at": "2026-12-16T22:15:00+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
