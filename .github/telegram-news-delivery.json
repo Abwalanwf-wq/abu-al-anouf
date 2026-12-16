@@ -134,5 +134,11 @@
     "attempted_at": "2026-12-15T18:47:00.370190+00:00",
     "message_id": 79,
     "delivered_at": "2026-12-15T18:47:04.539220+00:00"
+  },
+  "ab2df18ecc831fb957f2ea2dc96476b21398973e9d86ee75df62b9c9cb48d7f2": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/aden-electric-substations-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-16T22:42:52.859831+00:00"
   }
 }
