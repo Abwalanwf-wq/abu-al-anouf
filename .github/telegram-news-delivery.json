@@ -250,7 +250,9 @@
   "9089f236d06c06e9ba8eebb1414807e8bc3466e63e4c932bae952dc5f617b186": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/lilac-rescue-count-discrepancy-20261217.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-17T12:42:43.696853+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-17T12:42:43.696853+00:00",
+    "message_id": 94,
+    "delivered_at": "2026-12-17T12:42:46.535993+00:00"
   }
 }
