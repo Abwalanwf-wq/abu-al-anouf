@@ -150,5 +150,11 @@
     "attempted_at": "2026-12-16T23:42:52.376152+00:00",
     "message_id": 81,
     "delivered_at": "2026-12-16T23:42:55.617141+00:00"
+  },
+  "3ae37d9921c935172d19a62e983f2cf53e9ac61f76609cfa2ac79d5ac784dc7d": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/aden-africa-sun-port-arrival-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T00:22:13.769291+00:00"
   }
 }
