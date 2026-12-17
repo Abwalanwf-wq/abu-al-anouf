@@ -294,5 +294,11 @@
     "attempted_at": "2026-12-17T17:47:10.864969+00:00",
     "message_id": 99,
     "delivered_at": "2026-12-17T17:47:14.039428+00:00"
+  },
+  "b219d0a61fd9f3310c1dec54f1d759d2319f16956512ab7162b670ccc9a92dcb": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/health-emergency-response-committee-aden-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T19:43:13.588132+00:00"
   }
 }
