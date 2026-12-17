@@ -170,7 +170,9 @@
   "79fc6b52e1cca65d81a4d5d95ecfd68462f55f1817417cc0248dd97627a0214c": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-world-bank-economic-monitor-20261216.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-17T02:43:15.892157+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-17T02:43:15.892157+00:00",
+    "message_id": 84,
+    "delivered_at": "2026-12-17T02:43:19.328198+00:00"
   }
 }
