@@ -254,5 +254,11 @@
     "attempted_at": "2026-12-17T12:42:43.696853+00:00",
     "message_id": 94,
     "delivered_at": "2026-12-17T12:42:46.535993+00:00"
+  },
+  "4bbac4a62c8a8297a219390edc6a463e523624f0e53afaf68f788ccddcc2ed88": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-un-human-rights-catastrophe-warning-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T13:43:51.667475+00:00"
   }
 }
