@@ -1,7 +1,7 @@
 /* Live newsroom and archive share the same ranking and duplicate rules. */
 (function (root) {
   'use strict';
-  const allowed = new Set(['verified','official','attributed','editorial']);
+  const allowed = new Set(['verified','official','attributed','editorial','official_report_with_followup_attribution']);
   function read(items, base, now) {
     const seen = new Set();
     return (Array.isArray(items) ? items : []).map(item => {
