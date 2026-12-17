@@ -31,6 +31,8 @@ jobs:
           from pathlib import Path
           from datetime import datetime, timezone, timedelta
           from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          from time import sleep
           from urllib.parse import urljoin, urlsplit
           base = 'https://abwalanwf-wq.github.io/abu-al-anouf/'
           token = os.environ.get('TELEGRAM_BOT_TOKEN','').strip()
@@ -90,6 +92,21 @@ jobs:
                   if not response.geturl().startswith(base):
                       raise ValueError('Unexpected redirect')
                   return response.read()
+          def fetch_ready(url, attempts=12, delay=10):
+              last_error = None
+              for attempt in range(attempts):
+                  try:
+                      return fetch(url)
+                  except HTTPError as exc:
+                      if exc.code not in (404,408,425,429,500,502,503,504):
+                          raise
+                      last_error = exc
+                  except (URLError, TimeoutError) as exc:
+                      last_error = exc
+                  if attempt + 1 < attempts:
+                      print(f'Public asset not ready; retry {attempt + 1}/{attempts}')
+                      sleep(delay)
+              raise RuntimeError('Public assets unavailable after bounded retries') from last_error
           data = json.loads(Path('news.json').read_text())
           candidates = []
           for item in data.get('items',[]):
@@ -120,8 +137,8 @@ jobs:
                   print('Image outside official website:',url)
                   continue
               try:
-                  fetch(url)
-                  raw = fetch(image)
+                  fetch_ready(url)
+                  raw = fetch_ready(image)
                   if urlsplit(image).path.lower().endswith('.svg'):
                       raw = subprocess.run(['rsvg-convert','--format=png','--width=1200','--keep-aspect-ratio'], input=raw, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True, timeout=30).stdout
                   if not raw.startswith((b'\xff\xd8\xff',b'\x89PNG\r\n\x1a\n',b'RIFF')) or len(raw)>10000000:
