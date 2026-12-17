@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "title": "السعودية: استهداف محطة كهرباء في جازان بمقذوف جوي دون إصابات",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/jazan-power-plant-projectile-20261217.html",
+      "summary": "أعلنت وزارة الطاقة السعودية أن محطة لتوليد الكهرباء في منطقة جازان تعرضت يوم 16 ديسمبر لاستهداف بمقذوف جوي، دون وقوع إصابات. وقالت إن الخدمة تأثرت لدى عدد محدود من المشتركين، وأُعيد التيار لمعظمهم فيما استمرت أعمال التقييم والإصلاح.",
+      "body": "بيان وزارة الطاقة لم يسم الجهة المسؤولة، بينما نسب المتحدث باسم التحالف بقيادة السعودية إطلاق المقذوف إلى الحوثيين وتوعد بالرد. وأكدت الوزارة استمرار تقييم الأضرار والتحقق من سلامة المنشأة والعاملين. تفصل الشبكة بين معلومة الأثر الخدمي الواردة من الوزارة وبين إسناد المسؤولية الصادر عن التحالف، وهو طرف في النزاع.",
+      "source": "وزارة الطاقة السعودية عبر وكالة الأنباء السعودية (واس)؛ بيان منفصل للمتحدث باسم التحالف؛ تغطيات من الأناضول ويمن مونيتور والجزيرة وArab News",
+      "source_url": "https://www.spa.gov.sa/N2756583",
+      "sources": [
+        "https://www.spa.gov.sa/N2756583",
+        "https://www.spa.gov.sa/N2756496",
+        "https://www.aa.com.tr/en/middle-east/houthi-projectile-strikes-power-plant-in-southwestern-saudi-arabia-says-saudi-led-coalition/4161974",
+        "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191212",
+        "https://www.aljazeera.net/news/liveblog/2026/12/17/اليمن-مباشر-انفجارات-بصنعاء-والتحالف",
+        "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765"
+      ],
+      "section": "newsletter",
+      "category": "تطورات إقليمية | أمن الطاقة",
+      "location": "جازان، المملكة العربية السعودية",
+      "status": "published",
+      "verification": "official",
+      "event_date": "2026-12-16",
+      "source_date": "2026-12-17",
+      "source_time": "لم تعرض صفحة واس ساعة نشر دقيقة؛ بيان التحالف منشور بتاريخ 16 ديسمبر 2026",
+      "published_at": "2026-12-17T07:42:55+03:00",
+      "image": "https://abwalanwf-wq.github.io/abu-al-anouf/jazan-power-plant-projectile-20261217.svg",
+      "image_credit": "رسم توضيحي أصلي من إعداد شبكة أبو الأنوف الإعلامية؛ لا يصور المحطة الفعلية أو موقع الضرر."
+    },
+    {
       "title": "مكتب شؤون الحصار: قتيل وثلاثة جرحى بقصف استهدف منازل في تعز",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-civilian-homes-shelling-20261217.html",
       "summary": "أفاد مكتب شؤون الحصار بمحافظة تعز بمقتل مدني وإصابة ثلاثة آخرين، بينهم طفل، جراء قصف استهدف مناطق سكنية في مدينة تعز ومديرية صبر الموادم يوم الأربعاء 16 ديسمبر. وشملت المواقع المذكورة حي وادي القاضي وقريتي الشقب ودبّة وعزلة أدود.",
@@ -1809,7 +1836,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-17T07:41:25+03:00",
+  "updated_at": "2026-12-17T07:42:55+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
