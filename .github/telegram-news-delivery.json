@@ -262,5 +262,11 @@
     "attempted_at": "2026-12-17T13:43:51.667475+00:00",
     "message_id": 95,
     "delivered_at": "2026-12-17T13:43:54.671450+00:00"
+  },
+  "4560dc5a49d75cc02c33293725c8001fe20d042f3df31da1850de2704e13f665": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-health-system-anesthetic-shortage-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T14:43:34.997620+00:00"
   }
 }
