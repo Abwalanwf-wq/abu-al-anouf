@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172f"/><stop offset="1" stop-color="#174a7d"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><path d="M0 545L300 385 470 480 720 280 1200 520V675H0Z" fill="#0a2749" opacity=".9"/>
+<path d="M0 565H1200" stroke="#d9ac52" stroke-width="8"/>
+<g fill="#f5d991" font-family="Tahoma,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="115" font-size="34">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="225" font-size="54" font-weight="bold">بيان عسكري معلن</text>
+<text x="600" y="335" font-size="100" font-weight="bold">749</text>
+<text x="600" y="395" font-size="38">عملية استهداف وفق بيان القوات المسلحة</text>
+<text x="600" y="470" font-size="30">352 قتيلاً أو جريحاً أو أسيراً وفق توصيف البيان</text>
+<text x="600" y="520" font-size="25">الأرقام والنتائج منسوبة إلى الجهة المعلنة ولم تتحقق منها الشبكة مستقلاً</text>
+</g>
+<text x="600" y="625" fill="#fff" font-family="Tahoma,Arial,sans-serif" font-size="24" text-anchor="middle">رسم توضيحي تحريري — ليس صورة ميدانية</text>
+</svg>
