@@ -158,5 +158,11 @@
     "attempted_at": "2026-12-17T00:22:13.769291+00:00",
     "message_id": 82,
     "delivered_at": "2026-12-17T00:22:17.843292+00:00"
+  },
+  "6ba2fd45499301b5bd6b815f25455981a9ab21ef0a27f90b7bb549406c947e69": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-supply-water-crisis-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T01:42:42.379029+00:00"
   }
 }
