@@ -242,7 +242,7 @@ async function readNetworkFeed(name) {
    head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
    const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
-   const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified','attributed_official_military_statement'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname));
+   const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified','official_report_with_followup_attribution','multi_source_with_local_attribution','attributed_official_military_statement'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname));
    const track=document.querySelector('#aan-global-ticker .aan-track');
    if(track){
      const cycle=document.createElement('span');cycle.className='aan-copy';
