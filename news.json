@@ -17,7 +17,7 @@
       "category": "تعز | المياه | الوقود | الخدمات الأساسية | دعم تنموي",
       "section": "newsletter",
       "status": "published",
-      "verification": "official_announcement_attributed; implementation_not_independently_verified",
+      "verification": "official",
       "event_date": "2026-12-17",
       "date_precision": "day",
       "source_date": "2026-12-17",
@@ -33,7 +33,8 @@
         "الديزل",
         "البرنامج السعودي لتنمية وإعمار اليمن",
         "الخدمات الأساسية"
-      ]
+      ],
+      "verification_note": "بيان رسمي من واس؛ التغطيات الأخرى ناقلة عن الإعلان ذاته ولا تعد تحققاً مستقلاً من التنفيذ."
     },
     {
       "title": "سبأ: استهداف سيارة إسعاف في جبل صبر وإصابة سائقها",
