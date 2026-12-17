@@ -238,5 +238,11 @@
     "attempted_at": "2026-12-17T09:44:20.069661+00:00",
     "message_id": 92,
     "delivered_at": "2026-12-17T09:44:22.226547+00:00"
+  },
+  "5b1ae324619f7817f791cf8546a4a9e26d8acc7b69bc32685137d0566b16539f": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/un-yemen-envoy-iran-fm-tehran-meeting-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T11:43:16.151463+00:00"
   }
 }
