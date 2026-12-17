@@ -25,7 +25,8 @@
   "allowed_verification": [
     "official",
     "attributed",
-    "verified"
+    "verified",
+    "multi_source_with_local_attribution"
   ],
   "section": "newsletter",
   "forbidden_live_patterns": [
