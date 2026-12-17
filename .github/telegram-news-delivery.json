@@ -178,7 +178,9 @@
   "5050e8ce1225471d70e2d730e081aa96f1b7a7ab542c0d5a6c75545124382cdd": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/army-672-operations-dawn-yemen-20261217.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-17T03:24:52.293943+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-17T03:24:52.293943+00:00",
+    "message_id": 85,
+    "delivered_at": "2026-12-17T03:24:55.981682+00:00"
   }
 }
