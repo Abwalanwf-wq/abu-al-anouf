@@ -218,7 +218,9 @@
   "bb0eb65c9a0bd1c279caf68650406d8afd6592916fbb333e39243242101d0718": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/coalition-intercepts-two-ballistic-missiles-east-saudi-20261217.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-17T08:42:58.981208+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-17T08:42:58.981208+00:00",
+    "message_id": 90,
+    "delivered_at": "2026-12-17T08:43:02.578892+00:00"
   }
 }
