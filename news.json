@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "title": "UKMTO: غرق ناقلة بعد إصابتها بمقذوف مجهول قبالة جيبوتي",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/tanker-sunk-off-djibouti-ukmto-20261217.html",
+      "summary": "أفادت هيئة عمليات التجارة البحرية البريطانية بأنها تلقت بلاغاً من مصدر موثوق عن إصابة ناقلة بمقذوف مجهول على مسافة 33 ميلاً بحرياً شمال شرقي ساحل جيبوتي، ما أدى إلى غرقها ووقوع عدة إصابات، دون إعلان حصيلة أو تحديد الجهة المسؤولة.",
+      "body": "وقع الحادث في 16 ديسمبر 2026 عند 13:37 UTC (16:37 بتوقيت اليمن)، وفق التحذير رقم 250-26. لم تسمِّ UKMTO السفينة أو علمها أو مشغلها، ولم تحدد المسؤولية، وقالت إن السلطات تحقق في الواقعة. وذكرت تقارير لاحقة نقلاً عن جهات استخبارات بحرية هوية محتملة للناقلة وتفاصيل عن عمليات الإنقاذ، لكنها ليست مثبتة في التحذير الأولي؛ لذلك لا تعتمدها الشبكة كحقائق محسومة. دعت UKMTO السفن إلى توخي الحذر والإبلاغ عن أي نشاط مشبوه.",
+      "source": "هيئة عمليات التجارة البحرية البريطانية UKMTO، التحذير 250-26؛ تغطيات متابعة من الجزيرة وReuters وgCaptain",
+      "source_url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf",
+      "sources": [
+        "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf",
+        "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+        "https://www.arabnews.com/world/ukmto-gets-report-that-tanker-sunk-off-djibouti-after-strike-from-projectile-3016747",
+        "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+      ],
+      "section": "newsletter",
+      "category": "ملاحة بحرية | أمن خليج عدن",
+      "location": "شمال شرقي جيبوتي، خليج عدن",
+      "status": "published",
+      "verification": "official_report_with_followup_attribution",
+      "event_date": "2026-12-16",
+      "source_date": "2026-12-16",
+      "source_time": "13:37 UTC وقت الحادث؛ وقت نشر التحذير غير محدد في نص الوثيقة",
+      "published_at": "2026-12-17T06:41:26+03:00",
+      "image": "https://abwalanwf-wq.github.io/abu-al-anouf/tanker-sunk-off-djibouti-ukmto-20261217.svg",
+      "image_credit": "رسم توضيحي تخطيطي أصلي من إعداد شبكة أبو الأنوف الإعلامية؛ لا يمثل صورة السفينة أو موقع الحادث الفعلي."
+    },
+    {
       "title": "الجيش يعلن تنفيذ 672 عملية ضمن «فجر اليمن» ويقول إنه حيّد 254 عنصراً",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/army-672-operations-dawn-yemen-20261217.html",
       "summary": "قال المتحدث الرسمي للقوات المسلحة اليمنية إن القوات نفذت 672 عملية استهداف خلال الساعات الماضية ضمن عملية «فجر اليمن»، وذكر البيان أن العمليات شملت جبهات في عدة محافظات وأن القوات صدّت هجومين على جبهتي الشقب والأقروض في تعز.",
@@ -1758,7 +1783,7 @@
       "summary": "قراءة في الخلاف بين حزب الله والحكومة اللبنانية، وحدود التصعيد وأثره على السلم الأهلي."
     }
   ],
-  "updated_at": "2026-12-17T05:41:26+03:00",
+  "updated_at": "2026-12-17T06:41:26+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
