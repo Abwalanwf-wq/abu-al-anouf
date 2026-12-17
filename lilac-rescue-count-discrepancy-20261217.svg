@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">رسم توضيحي لعمليات البحث عن طاقم الناقلة ليلاك قبالة جيبوتي</title>
+<desc id="d">رسم تخطيطي أصلي لسفينة إنقاذ وناقلة في مياه خليج عدن، وليس صورة للحادث.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#092b50"/><stop offset="1" stop-color="#06182d"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#1b5876"/><stop offset="1" stop-color="#0b2e4b"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 390 Q180 350 360 390 T720 390 T1200 385 V675 H0Z" fill="url(#sea)"/>
+<g fill="none" stroke="#7eb1c6" opacity=".55" stroke-width="4"><path d="M0 455 Q100 430 200 455 T400 455 T600 455 T800 455 T1000 455 T1200 455"/><path d="M0 520 Q100 495 200 520 T400 520 T600 520 T800 520 T1000 520 T1200 520"/></g>
+<g transform="translate(245 300)"><path d="M0 80 L510 80 L450 155 L70 155Z" fill="#d8e2e9" stroke="#f2c76a" stroke-width="6"/><rect x="110" y="5" width="250" height="75" rx="8" fill="#173d5c" stroke="#f2c76a" stroke-width="5"/><rect x="160" y="-28" width="120" height="33" fill="#d7e3ec"/><path d="M220 -28 V-90" stroke="#f2c76a" stroke-width="7"/><path d="M220 -88 L285 -55 L220 -55Z" fill="#f2c76a"/></g>
+<g transform="translate(820 390)"><path d="M0 30 L210 30 L180 80 L35 80Z" fill="#e7edf2" stroke="#f2c76a" stroke-width="4"/><rect x="65" y="-8" width="65" height="38" fill="#174467"/><path d="M98 -8 V-70" stroke="#fff" stroke-width="5"/><path d="M98 -70 L135 -45 L98 -45Z" fill="#d7b45e"/></g>
+<g fill="#f5d78f" font-family="Tahoma,Arial,sans-serif" text-anchor="middle"><text x="600" y="105" font-size="40" font-weight="bold">عمليات البحث عن طاقم «ليلاك»</text><text x="600" y="155" font-size="25" fill="#fff">روايتان مختلفتان بشأن عدد الموجودين والمفقودين</text><text x="600" y="610" font-size="22" fill="#fff">رسم توضيحي أصلي — لا يمثل صورة الناقلة أو موقع الحادث الفعلي</text></g>
+</svg>
