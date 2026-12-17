@@ -290,7 +290,9 @@
   "9098033786f049cf13d2e5b99e593df1a5f057c357e70cfac8a141ff62a8964f": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-cold-weather-warning-highlands-20261217.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-17T17:47:10.864969+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-17T17:47:10.864969+00:00",
+    "message_id": 99,
+    "delivered_at": "2026-12-17T17:47:14.039428+00:00"
   }
 }
