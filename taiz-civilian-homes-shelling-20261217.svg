@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">رسم توضيحي عن تقارير قصف منازل مدنيين في تعز</title>
+<desc id="d">رسم توضيحي غير فوتوغرافي يرمز إلى منازل مدنية في مديرية صبر الموادم بمحافظة تعز.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06172f"/><stop offset="1" stop-color="#123e69"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 520 Q250 450 480 520 T960 505 T1200 490 V675 H0Z" fill="#0a294b"/>
+<g fill="#173d60" stroke="#d9ac52" stroke-width="5">
+<path d="M130 390 L250 285 L370 390 V530 H130Z"/><path d="M330 420 L450 315 L570 420 V540 H330Z"/><path d="M650 400 L770 295 L890 400 V535 H650Z"/>
+</g>
+<g fill="#d9ac52"><rect x="205" y="425" width="48" height="105"/><rect x="405" y="445" width="48" height="95"/><rect x="725" y="430" width="48" height="105"/></g>
+<g fill="#fff" font-family="Tahoma,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="105" font-size="30" fill="#e8c777">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="190" font-size="48" font-weight="bold">تقارير عن قصف منازل مدنيين</text>
+<text x="600" y="252" font-size="36">في صبر الموادم – تعز</text>
+<text x="600" y="600" font-size="25">رسم توضيحي أصلي • ليس تصويراً ميدانياً للحدث</text>
+</g>
+<path d="M80 125 H1120" stroke="#d9ac52" stroke-width="3"/>
+</svg>
