@@ -310,5 +310,11 @@
     "attempted_at": "2026-12-17T20:43:01.678324+00:00",
     "message_id": 101,
     "delivered_at": "2026-12-17T20:43:04.791873+00:00"
+  },
+  "988eed2974f64a3f2cf0e11f6a51dd2c2be8b700dbcf4dee0f6007b4b871daf9": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/army-749-operations-dawn-yemen-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T20:44:56.592989+00:00"
   }
 }
