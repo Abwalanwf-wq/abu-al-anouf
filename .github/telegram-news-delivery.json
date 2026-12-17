@@ -198,5 +198,11 @@
     "attempted_at": "2026-12-17T05:43:13.070028+00:00",
     "message_id": 87,
     "delivered_at": "2026-12-17T05:43:16.156043+00:00"
+  },
+  "da1523430d0e1ce6f87db27dfea421e260f55082de883ef387a1ff8d45be39f3": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/jazan-power-plant-projectile-20261217.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-17T05:43:17.374111+00:00"
   }
 }
