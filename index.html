@@ -228,7 +228,7 @@ async function readNetworkFeed(name) {
  if (!target||!window.AANLiveFeed) return;
  const dateFormat=new Intl.DateTimeFormat('ar-YE',{dateStyle:'medium',timeZone:'Asia/Aden'});
  const dateTime=new Intl.DateTimeFormat('ar-YE',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Aden'});
- const groups=[['newsletter','النشرة الإلكترونية'],['newspaper','الصحيفة المصورة'],['analysis','ما وراء الخبر']];
+ const groups=[['newsletter','النشرة الإلكترونية'],['analysis','ما وراء الخبر']];
  function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e;}
  function safeImage(u){try{const a=new URL(u,location.href);return ['https:','http:'].includes(a.protocol)?a.href:null;}catch{return null;}}
  let signature='';
