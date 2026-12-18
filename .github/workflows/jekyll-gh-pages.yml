@@ -57,6 +57,45 @@ jobs:
           magick /tmp/yemen-displacement-over-400000-ifrc-20261218.png -quality 92 /tmp/yemen-displacement-over-400000-ifrc-20261218.jpg
           sudo install -m 644 /tmp/yemen-displacement-over-400000-ifrc-20261218.jpg "$GITHUB_WORKSPACE/_site/yemen-displacement-over-400000-ifrc-20261218.jpg"
           file "$GITHUB_WORKSPACE/_site/taiz-food-costs-20261211-poster.jpg" "$GITHUB_WORKSPACE/_site/water-tuban-buraiqa-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/mukalla-dis-road-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg" "$GITHUB_WORKSPACE/_site/yemen-displacement-over-400000-ifrc-20261218.jpg"
+          # Export social-preview JPEGs for newly published SVG news images only.
+          python3 - <<'PY'
+          import json, os, subprocess, shutil
+          from pathlib import Path
+          from datetime import datetime, timezone, timedelta
+          root = Path(os.environ['GITHUB_WORKSPACE'])
+          now = datetime.now(timezone.utc)
+          data = json.loads((root / 'news.json').read_text(encoding='utf-8'))
+          seen = set()
+          for item in data.get('items', []):
+              try:
+                  published = datetime.fromisoformat(str(item.get('published_at', '')).replace('Z', '+00:00'))
+              except (ValueError, TypeError):
+                  continue
+              if published.tzinfo is None or not (now - timedelta(hours=48) <= published <= now):
+                  continue
+              image = item.get('image', '')
+              if not isinstance(image, str) or not image.lower().endswith('.svg'):
+                  continue
+              relative = Path(image)
+              if relative.is_absolute() or '..' in relative.parts:
+                  raise SystemExit(f'Unsafe news image path: {image}')
+              if relative in seen:
+                  continue
+              seen.add(relative)
+              source = root / relative
+              if not source.is_file():
+                  raise SystemExit(f'Published news SVG is missing: {source}')
+              output = root / '_site' / relative.with_suffix('.jpg')
+              output.parent.mkdir(parents=True, exist_ok=True)
+              png = Path('/tmp') / (relative.stem + '-social-preview.png')
+              jpg = Path('/tmp') / (relative.stem + '-social-preview.jpg')
+              subprocess.run(['rsvg-convert', '--format=png', '--width=1200', '--keep-aspect-ratio', '--output', str(png), str(source)], check=True)
+              subprocess.run(['magick', str(png), '-quality', '92', str(jpg)], check=True)
+              shutil.copyfile(jpg, output)
+              raw = output.read_bytes()
+              assert raw.startswith(b'\\xff\\xd8') and raw.endswith(b'\\xff\\xd9') and len(raw) > 10000, f'Invalid social JPEG: {output}'
+              print(f'Validated recent-news social JPEG: {output} ({len(raw)} bytes)')
+          PY
           python3 - <<'PY'
           import os
           from pathlib import Path
