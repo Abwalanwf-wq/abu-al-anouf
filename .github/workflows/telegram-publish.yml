@@ -6,6 +6,9 @@ on:
     paths: ['news.json']
   schedule:
     - cron: '*/10 * * * *'
+  workflow_run:
+    workflows: ["Deploy Jekyll with GitHub Pages dependencies preinstalled"]
+    types: [completed]
 permissions:
   contents: write
 concurrency:
@@ -13,6 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -92,7 +96,7 @@ jobs:
                   if not response.geturl().startswith(base):
                       raise ValueError('Unexpected redirect')
                   return response.read()
-          def fetch_ready(url, attempts=12, delay=10):
+          def fetch_ready(url, attempts=18, delay=10):
               last_error = None
               for attempt in range(attempts):
                   try:
