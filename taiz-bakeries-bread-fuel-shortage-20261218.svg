@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">رسم توضيحي لأزمة المخابز والخبز في تعز</title>
+<desc id="desc">مشهد تحريري رمزي لمخبز وقطع خبز وأكياس دقيق وأسطوانة غاز، وليس صورة فوتوغرافية للحدث.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061c34"/><stop offset="1" stop-color="#174365"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f6dfa0"/><stop offset="1" stop-color="#c18a34"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 515 Q260 455 500 520 T1200 495 V675 H0Z" fill="#0a2944"/>
+<g opacity=".2" fill="none" stroke="#d9b45d" stroke-width="3"><path d="M60 110H1140M60 132H1140M60 154H1140"/></g>
+<g transform="translate(95 205)">
+<rect x="0" y="120" width="425" height="230" rx="16" fill="#e8edf0"/>
+<path d="M-20 130L210 0 450 130Z" fill="#c18a34"/>
+<rect x="55" y="190" width="120" height="160" rx="8" fill="#173d5a"/>
+<rect x="215" y="190" width="160" height="100" rx="8" fill="#173d5a"/>
+<path d="M242 230h105M242 255h105" stroke="#d9b45d" stroke-width="8" stroke-linecap="round"/>
+<rect x="215" y="305" width="160" height="45" rx="6" fill="#d7b46d"/>
+<text x="212" y="95" fill="#fff" font-size="27" font-family="Tahoma,Arial" text-anchor="middle">مخبز</text>
+</g>
+<g transform="translate(600 270)">
+<path d="M0 110 Q70 0 150 110 Q80 185 0 110Z" fill="url(#gold)" stroke="#fff0c6" stroke-width="5"/>
+<path d="M170 110 Q240 0 320 110 Q250 185 170 110Z" fill="url(#gold)" stroke="#fff0c6" stroke-width="5"/>
+<path d="M340 110 Q410 0 490 110 Q420 185 340 110Z" fill="url(#gold)" stroke="#fff0c6" stroke-width="5"/>
+<path d="M35 105l35 -38M205 105l35 -38M375 105l35 -38" stroke="#9a6728" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g transform="translate(760 470)"><path d="M0 30h95l-12 115H12Z" fill="#d8c5a0"/><path d="M22 30V10h50v20" fill="none" stroke="#f1e6d0" stroke-width="9"/><text x="48" y="95" fill="#594b38" font-size="22" text-anchor="middle" font-family="Tahoma,Arial">دقيق</text></g>
+<g transform="translate(920 450)"><rect x="0" y="35" width="92" height="135" rx="20" fill="#b9c7cf"/><rect x="28" y="5" width="36" height="32" rx="5" fill="#d9b45d"/><path d="M46 5V-8" stroke="#d9b45d" stroke-width="8"/><text x="46" y="110" fill="#15344c" font-size="20" text-anchor="middle" font-family="Tahoma,Arial">غاز</text></g>
+<text x="600" y="76" fill="#f5d994" font-family="Tahoma,Arial" font-size="31" text-anchor="middle" font-weight="bold">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="160" fill="#fff" font-family="Tahoma,Arial" font-size="48" text-anchor="middle" font-weight="bold">أزمة الخبز في تعز</text>
+<text x="600" y="220" fill="#f4d99b" font-family="Tahoma,Arial" font-size="25" text-anchor="middle">رسم توضيحي تحريري — لا يصور واقعة ميدانية</text>
+<text x="600" y="630" fill="#fff" opacity=".85" font-family="Tahoma,Arial" font-size="22" text-anchor="middle">الوقود والدقيق والغاز.. إمدادات تضغط على المخابز</text>
+</svg>
