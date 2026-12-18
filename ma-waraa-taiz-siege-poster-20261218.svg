@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="t d">
+<title id="t">تعز تستغيث — ما وراء الخبر</title><desc id="d">بوستر ختامي لشبكة أبو الأنوف الإعلامية عن الحصار والأزمة الإنسانية في تعز بتاريخ 18 ديسمبر 2026</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#04172e"/><stop offset=".55" stop-color="#0d3a68"/><stop offset="1" stop-color="#031126"/></linearGradient><linearGradient id="gold"><stop stop-color="#f9e4a2"/><stop offset=".5" stop-color="#c79535"/><stop offset="1" stop-color="#ffe6a3"/></linearGradient></defs>
+<rect width="1200" height="1500" fill="url(#bg)"/><path d="M0 0H1200V22H0Z" fill="url(#gold)"/><path d="M35 35H1165V1465H35Z" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<image href="ma-waraa-alkhabar.png" x="340" y="55" width="520" height="310" preserveAspectRatio="xMidYMid meet"/>
+<text x="600" y="430" fill="#f4d27b" font-size="45" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">ما وراء الخبر | الجمعة 18 ديسمبر 2026</text>
+<text x="600" y="570" fill="#fff" font-size="74" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">تعز تستغيث..</text>
+<text x="600" y="690" fill="#f3ca58" font-size="66" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">الحصار يهدد الإنسان</text>
+<text x="600" y="780" fill="#fff" font-size="66" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">والصحة والتعليم</text>
+<path d="M130 850H1070" stroke="url(#gold)" stroke-width="5"/>
+<text x="600" y="945" fill="#fff" font-size="38" text-anchor="middle" font-family="Arial,Tahoma,sans-serif">فتح الطرق • حماية المدنيين • وصول الإغاثة</text>
+<text x="600" y="1080" fill="#f3d37e" font-size="42" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">عبده سالم الفقيه</text>
+<text x="600" y="1140" fill="#fff" font-size="32" text-anchor="middle" font-family="Arial,Tahoma,sans-serif">المحلل السياسي والإعلامي</text>
+<text x="600" y="1280" fill="#fff" font-size="40" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-weight="bold">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="1350" fill="#f3d37e" font-size="30" text-anchor="middle" font-family="Arial,Tahoma,sans-serif">الخبر من مصدره… والتحقق قبل النشر</text>
+<path d="M0 1470H1200V1500H0Z" fill="url(#gold)"/>
+</svg>
