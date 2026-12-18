@@ -59,10 +59,13 @@ jobs:
           file "$GITHUB_WORKSPACE/_site/taiz-food-costs-20261211-poster.jpg" "$GITHUB_WORKSPACE/_site/water-tuban-buraiqa-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/mukalla-dis-road-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg" "$GITHUB_WORKSPACE/_site/yemen-displacement-over-400000-ifrc-20261218.jpg"
           # Export social-preview JPEGs for newly published SVG news images only.
           python3 - <<'PY'
-          import json, os, subprocess, shutil
+          import json, os, subprocess
           from pathlib import Path
           from datetime import datetime, timezone, timedelta
-          root = Path(os.environ['GITHUB_WORKSPACE'])
+          from urllib.parse import urlsplit, unquote
+          root = Path(os.environ['GITHUB_WORKSPACE']).resolve()
+          site_prefix = '/abu-al-anouf/'
+          allowed_host = 'abwalanwf-wq.github.io'
           now = datetime.now(timezone.utc)
           data = json.loads((root / 'news.json').read_text(encoding='utf-8'))
           seen = set()
@@ -76,23 +79,30 @@ jobs:
               image = item.get('image', '')
               if not isinstance(image, str) or not image.lower().endswith('.svg'):
                   continue
-              relative = Path(image)
-              if relative.is_absolute() or '..' in relative.parts:
+              parts = urlsplit(image)
+              if parts.scheme or parts.netloc:
+                  if parts.scheme != 'https' or parts.hostname != allowed_host or parts.query or parts.fragment or not parts.path.startswith(site_prefix):
+                      raise SystemExit(f'Unapproved absolute news image URL: {image}')
+                  relative_text = unquote(parts.path[len(site_prefix):])
+              else:
+                  if image.startswith('/') or '?' in image or '#' in image:
+                      raise SystemExit(f'Unsafe news image path: {image}')
+                  relative_text = image
+              relative = Path(relative_text)
+              if not relative_text or relative.is_absolute() or '..' in relative.parts or '\\' in relative_text:
                   raise SystemExit(f'Unsafe news image path: {image}')
               if relative in seen:
                   continue
               seen.add(relative)
-              source = root / relative
-              if not source.is_file():
-                  raise SystemExit(f'Published news SVG is missing: {source}')
+              source = (root / relative).resolve()
+              if os.path.commonpath([str(root), str(source)]) != str(root) or not source.is_file():
+                  raise SystemExit(f'Published news SVG is missing or outside repository: {image}')
               output = root / '_site' / relative.with_suffix('.jpg')
               output.parent.mkdir(parents=True, exist_ok=True)
               png = Path('/tmp') / (relative.stem + '-social-preview.png')
               jpg = Path('/tmp') / (relative.stem + '-social-preview.jpg')
               subprocess.run(['rsvg-convert', '--format=png', '--width=1200', '--keep-aspect-ratio', '--output', str(png), str(source)], check=True)
               subprocess.run(['magick', str(png), '-quality', '92', str(jpg)], check=True)
-              # Install as root because Jekyll may create read-only files in _site.
-              # install replaces an existing preview and sets predictable public permissions.
               subprocess.run(['sudo', 'install', '-m', '644', str(jpg), str(output)], check=True)
               raw = output.read_bytes()
               assert raw.startswith(b'\xff\xd8') and raw.endswith(b'\xff\xd9') and len(raw) > 10000, f'Invalid social JPEG: {output}'
