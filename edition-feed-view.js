@@ -1,7 +1,7 @@
 /* Live newsroom and archive share the same ranking and duplicate rules. */
 (function (root) {
   'use strict';
-  const allowed = new Set(['verified','official','attributed','editorial','attributed_primary_interview_with_secondary_context','multi_source_with_local_attribution','official_report_with_followup_attribution','attributed_official_military_statement','official_un_humanitarian_update','official_statement_cross_published','attributed_local_and_military_sources','official_report_preliminary','official_statement_with_attributed_statistics','attributed_discrepancy']);
+  const allowed = new Set(['verified','official','attributed','editorial','attributed_primary_interview_with_secondary_context','multi_source_with_local_attribution','official_report_with_followup_attribution','attributed_official_military_statement','official_un_humanitarian_update','official_statement_cross_published','attributed_local_and_military_sources','official_report_preliminary','official_statement_with_attributed_statistics','attributed_discrepancy','satellite_imagery_analysis_attributed']);
   function read(items, base, now) {
     const seen = new Set();
     return (Array.isArray(items) ? items : []).map(item => {
