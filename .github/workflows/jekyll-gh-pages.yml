@@ -45,10 +45,12 @@ jobs:
           convert /tmp/water-tuban-buraiqa-20261210-poster.png -quality 92 _site/water-tuban-buraiqa-20261210-poster.jpg
           rsvg-convert --format=png --width=1200 --height=600 --output=/tmp/mukalla-dis-road-20261210-poster.png mukalla-dis-road-20261210-poster.svg
           convert /tmp/mukalla-dis-road-20261210-poster.png -quality 92 _site/mukalla-dis-road-20261210-poster.jpg
+          rsvg-convert --format=png --width=1200 --height=675 --output=/tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.png un-taiz-aid-convoy-stalled-one-percent-20261218.svg
+          convert /tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.png -quality 92 _site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg
           file _site/taiz-food-costs-20261211-poster.jpg _site/water-tuban-buraiqa-20261210-poster.jpg _site/mukalla-dis-road-20261210-poster.jpg
           python3 - <<'PY'
           from pathlib import Path
-          for name in ('taiz-food-costs-20261211-poster.jpg', 'water-tuban-buraiqa-20261210-poster.jpg', 'mukalla-dis-road-20261210-poster.jpg'):
+          for name in ('taiz-food-costs-20261211-poster.jpg', 'water-tuban-buraiqa-20261210-poster.jpg', 'mukalla-dis-road-20261210-poster.jpg', 'un-taiz-aid-convoy-stalled-one-percent-20261218.jpg'):
               p = Path('_site') / name
               data = p.read_bytes()
               assert data.startswith(b'\\xff\\xd8') and data.endswith(b'\\xff\\xd9') and len(data) > 10000, f'JPEG validation failed: {p}'
