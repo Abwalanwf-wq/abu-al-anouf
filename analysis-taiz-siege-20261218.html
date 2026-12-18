@@ -91,9 +91,15 @@ h2{color:#123b60}h3{color:#173d60}.kicker{color:#8a6521;font-weight:bold}.lead{f
 <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fabwalanwf-wq.github.io%2Fabu-al-anouf%2Fanalysis-taiz-siege-20261218.html">فيسبوك</a>
 <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=%D8%AA%D8%B9%D8%B2%20%D8%AA%D8%AD%D8%AA%20%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1%20%7C%20%D9%85%D8%A7%20%D9%88%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1&url=https%3A%2F%2Fabwalanwf-wq.github.io%2Fabu-al-anouf%2Fanalysis-taiz-siege-20261218.html">X</a>
 <a target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fabwalanwf-wq.github.io%2Fabu-al-anouf%2Fanalysis-taiz-siege-20261218.html&text=%D8%AA%D8%B9%D8%B2%20%D8%AA%D8%AD%D8%AA%20%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1">تيليجرام</a>
-<button type="button" onclick="navigator.clipboard.writeText(location.href).then(()=>this.textContent='تم نسخ الرابط').catch(()=>this.textContent='انسخ الرابط من شريط العنوان')">نسخ الرابط</button>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/@%D8%A3%D8%A8%D9%88%D8%A7%D9%84%D8%A3%D9%86%D9%88%D9%81">قناة يوتيوب</a>
+<button type="button" data-copy-youtube>نسخ ليوتيوب</button>
+<button type="button" data-copy-page>نسخ الرابط</button>
 </div>
 <p>يوتيوب: انسخ رابط التحليل وضعه في وصف الفيديو أو منشور المجتمع.</p>
 </section>
+<script>
+document.querySelector('[data-copy-page]')?.addEventListener('click',async function(){try{await navigator.clipboard.writeText(location.href);this.textContent='تم نسخ الرابط';}catch(e){this.textContent='انسخ الرابط من شريط العنوان';}});
+document.querySelector('[data-copy-youtube]')?.addEventListener('click',async function(){try{await navigator.clipboard.writeText(document.title+' — شبكة أبو الأنوف الإعلامية '+location.href);this.textContent='تم نسخ نص يوتيوب';}catch(e){this.textContent='انسخ الرابط يدويًا';}});
+</script>
 <footer class="panel hero"><p>شبكة أبو الأنوف الإعلامية</p><p>الخبر من مصدره… والتحقق قبل النشر</p><p>صوت الوعي والمسؤولية | وعي يصنع الفرق</p></footer>
 </main></body></html>
