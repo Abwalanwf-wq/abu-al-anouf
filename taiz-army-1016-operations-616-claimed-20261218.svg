@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">رسم توضيحي لبيان العمليات العسكرية في اليمن</title>
+<desc id="d">رسم تحريري غير ميداني يعرض أرقاماً أعلنتها القوات المسلحة اليمنية ونقلتها وسائل إعلام، وهي ادعاءات عسكرية لم تتحقق الشبكة منها بصورة مستقلة.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#082744"/><stop offset="1" stop-color="#173f60"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><circle cx="1000" cy="120" r="90" fill="#d7b65e" opacity=".12"/>
+<path d="M0 455 L150 340 275 405 430 280 560 420 735 260 870 405 1030 300 1200 420V675H0Z" fill="#294c68" stroke="#d6b45e" stroke-width="3"/>
+<path d="M0 520 Q250 455 460 500 T900 490 T1200 510V675H0Z" fill="#102f4c"/>
+<g font-family="Tahoma,Arial,sans-serif" text-anchor="middle" fill="#fff">
+<text x="600" y="95" font-size="40" font-weight="bold" fill="#f0d58d">بيان عسكري يمني</text>
+<text x="600" y="150" font-size="27">حصيلة عمليات معلنة خلال الساعات الماضية</text>
+<text x="600" y="280" font-size="100" font-weight="bold" fill="#f0d58d">1,016</text>
+<text x="600" y="325" font-size="27">عملية استهداف وفق البيان المنقول</text>
+<text x="330" y="405" font-size="52" font-weight="bold">616</text>
+<text x="330" y="445" font-size="21">قال البيان إنه تم تحييدهم</text>
+<text x="850" y="405" font-size="52" font-weight="bold">124</text>
+<text x="850" y="445" font-size="21">معدة ووسيلة قال إنها دُمّرت أو أُعطبت</text>
+<text x="600" y="590" font-size="22" fill="#f2d78e">رسم توضيحي أصلي — الأرقام منسوبة لمصدرها وغير متحققة مستقلاً</text>
+<text x="600" y="630" font-size="20">شبكة أبو الأنوف الإعلامية | صوت الوعي والمسؤولية</text>
+</g><rect x="24" y="24" width="1152" height="627" rx="20" fill="none" stroke="#d6b45e" stroke-width="3"/>
+</svg>
