@@ -374,5 +374,11 @@
     "attempted_at": "2026-12-18T05:42:30.157502+00:00",
     "message_id": 111,
     "delivered_at": "2026-12-18T05:42:32.451058+00:00"
+  },
+  "4d0353f0ef1edd07c8449894fbde8924d3a3d988ba92553186b6b30240bfabce": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-axis-airstrikes-163-claimed-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T07:43:12.110492+00:00"
   }
 }
