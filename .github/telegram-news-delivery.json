@@ -406,5 +406,11 @@
     "attempted_at": "2026-12-18T09:44:58.975509+00:00",
     "message_id": 115,
     "delivered_at": "2026-12-18T09:45:02.073428+00:00"
+  },
+  "8ac01e02e33b8706cdcad34298bb50c5c3c0ac8a8c15916a89135aa14beb2ea4": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-displacement-over-400000-ifrc-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T10:04:49.852531+00:00"
   }
 }
