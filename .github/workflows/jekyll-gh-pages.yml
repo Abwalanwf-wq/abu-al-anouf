@@ -35,6 +35,19 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Export approved Arabic social preview as JPEG
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin fonts-noto-core
+          rsvg-convert --format=jpeg --width=1200 --height=630 --output=_site/taiz-food-costs-20261211-poster.jpg taiz-food-costs-20261211-poster.svg
+          file _site/taiz-food-costs-20261211-poster.jpg
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('_site/taiz-food-costs-20261211-poster.jpg')
+          data = p.read_bytes()
+          assert data.startswith(b'\\xff\\xd8') and data.endswith(b'\\xff\\xd9') and len(data) > 10000, 'JPEG validation failed'
+          print(f'Validated public social image: {p} ({len(data)} bytes)')
+          PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
