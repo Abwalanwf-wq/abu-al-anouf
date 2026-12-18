@@ -358,5 +358,11 @@
     "attempted_at": "2026-12-18T02:44:46.158160+00:00",
     "message_id": 109,
     "delivered_at": "2026-12-18T02:44:49.400087+00:00"
+  },
+  "1d00f2905f00c8d1aba4d1bec1e90ac9c0dfd3d9aa3c01faa916380f919d0526": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/shabwa-jardan-ied-devices-dismantled-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T05:42:25.285766+00:00"
   }
 }
