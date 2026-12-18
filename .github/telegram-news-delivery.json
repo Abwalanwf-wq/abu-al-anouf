@@ -442,7 +442,9 @@
   "c33fe46707ba20ebd18a325c7f7485b767f1c8bab62e78e7959f30addb700418": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-shuqb-kahlan-control-claims-20261218.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-18T17:43:12.192999+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-18T17:43:12.192999+00:00",
+    "message_id": 122,
+    "delivered_at": "2026-12-18T17:43:14.397114+00:00"
   }
 }
