@@ -91,6 +91,9 @@ jobs:
               jpg = Path('/tmp') / (relative.stem + '-social-preview.jpg')
               subprocess.run(['rsvg-convert', '--format=png', '--width=1200', '--keep-aspect-ratio', '--output', str(png), str(source)], check=True)
               subprocess.run(['magick', str(png), '-quality', '92', str(jpg)], check=True)
+              # Jekyll may have copied an existing read-only preview into _site.
+              # Remove that build copy before writing the freshly rendered JPEG.
+              output.unlink(missing_ok=True)
               shutil.copyfile(jpg, output)
               raw = output.read_bytes()
               assert raw.startswith(b'\xff\xd8') and raw.endswith(b'\xff\xd9') and len(raw) > 10000, f'Invalid social JPEG: {output}'
