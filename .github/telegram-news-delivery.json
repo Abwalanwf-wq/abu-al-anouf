@@ -350,5 +350,11 @@
     "attempted_at": "2026-12-18T00:44:45.444855+00:00",
     "message_id": 108,
     "delivered_at": "2026-12-18T00:44:49.181915+00:00"
+  },
+  "710732c8b210002f1ce1a0f7c6c53992c575d199278ae95247c7b33aefe8364b": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/un-taiz-aid-convoy-stalled-one-percent-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T02:44:46.158160+00:00"
   }
 }
