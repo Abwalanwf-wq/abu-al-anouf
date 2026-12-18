@@ -56,7 +56,7 @@ jobs:
           for name in ('taiz-food-costs-20261211-poster.jpg', 'water-tuban-buraiqa-20261210-poster.jpg', 'mukalla-dis-road-20261210-poster.jpg', 'un-taiz-aid-convoy-stalled-one-percent-20261218.jpg'):
               p = root / name
               data = p.read_bytes()
-              assert data.startswith(b'\\xff\\xd8') and data.endswith(b'\\xff\\xd9') and len(data) > 10000, f'JPEG validation failed: {p}'
+              assert data.startswith(b'\xff\xd8') and data.endswith(b'\xff\xd9') and len(data) > 10000, f'JPEG validation failed: {p}'
               print(f'Validated public social image: {p} ({len(data)} bytes)')
           PY
       - name: Upload artifact
