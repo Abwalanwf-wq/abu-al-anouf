@@ -414,5 +414,11 @@
     "attempted_at": "2026-12-18T10:04:49.852531+00:00",
     "message_id": 116,
     "delivered_at": "2026-12-18T10:04:52.365436+00:00"
+  },
+  "240a07e63e7cb6d841c252ba2d100afe440b652cdbee65c88ef7c016408907e2": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/coalition-intercepts-two-uavs-riyadh-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T11:44:20.424297+00:00"
   }
 }
