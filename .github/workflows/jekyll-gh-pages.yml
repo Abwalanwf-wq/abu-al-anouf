@@ -38,10 +38,13 @@ jobs:
       - name: Export approved Arabic social preview as JPEG
         run: |
           sudo apt-get update
-          sudo apt-get install -y librsvg2-bin fonts-noto-core
-          rsvg-convert --format=jpeg --width=1200 --height=630 --output=_site/taiz-food-costs-20261211-poster.jpg taiz-food-costs-20261211-poster.svg
-          rsvg-convert --format=jpeg --width=1200 --height=600 --output=_site/water-tuban-buraiqa-20261210-poster.jpg water-tuban-buraiqa-20261210-poster.svg
-          rsvg-convert --format=jpeg --width=1200 --height=600 --output=_site/mukalla-dis-road-20261210-poster.jpg mukalla-dis-road-20261210-poster.svg
+          sudo apt-get install -y librsvg2-bin fonts-noto-core imagemagick
+          rsvg-convert --format=png --width=1200 --height=630 --output=/tmp/taiz-food-costs-20261211-poster.png taiz-food-costs-20261211-poster.svg
+          convert /tmp/taiz-food-costs-20261211-poster.png -quality 92 _site/taiz-food-costs-20261211-poster.jpg
+          rsvg-convert --format=png --width=1200 --height=600 --output=/tmp/water-tuban-buraiqa-20261210-poster.png water-tuban-buraiqa-20261210-poster.svg
+          convert /tmp/water-tuban-buraiqa-20261210-poster.png -quality 92 _site/water-tuban-buraiqa-20261210-poster.jpg
+          rsvg-convert --format=png --width=1200 --height=600 --output=/tmp/mukalla-dis-road-20261210-poster.png mukalla-dis-road-20261210-poster.svg
+          convert /tmp/mukalla-dis-road-20261210-poster.png -quality 92 _site/mukalla-dis-road-20261210-poster.jpg
           file _site/taiz-food-costs-20261211-poster.jpg _site/water-tuban-buraiqa-20261210-poster.jpg _site/mukalla-dis-road-20261210-poster.jpg
           python3 - <<'PY'
           from pathlib import Path
