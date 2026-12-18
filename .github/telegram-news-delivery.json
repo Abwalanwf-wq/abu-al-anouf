@@ -462,5 +462,11 @@
     "attempted_at": "2026-12-18T21:05:58.286117+00:00",
     "message_id": 124,
     "delivered_at": "2026-12-18T21:06:01.600869+00:00"
+  },
+  "16fcf9da102d47f83e64c614b809c3ca49552584b1cd113296a6f42440479248": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-clashes-zunuj-air-defense-dabbah-aqroud-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T21:06:03.302053+00:00"
   }
 }
