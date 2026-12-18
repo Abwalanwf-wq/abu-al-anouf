@@ -93,7 +93,7 @@ jobs:
               subprocess.run(['magick', str(png), '-quality', '92', str(jpg)], check=True)
               shutil.copyfile(jpg, output)
               raw = output.read_bytes()
-              assert raw.startswith(b'\\xff\\xd8') and raw.endswith(b'\\xff\\xd9') and len(raw) > 10000, f'Invalid social JPEG: {output}'
+              assert raw.startswith(b'\xff\xd8') and raw.endswith(b'\xff\xd9') and len(raw) > 10000, f'Invalid social JPEG: {output}'
               print(f'Validated recent-news social JPEG: {output} ({len(raw)} bytes)')
           PY
           python3 - <<'PY'
