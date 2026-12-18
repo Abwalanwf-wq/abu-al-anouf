@@ -342,5 +342,11 @@
     "attempted_at": "2026-12-17T23:55:31.439192+00:00",
     "message_id": 106,
     "delivered_at": "2026-12-17T23:55:33.928328+00:00"
+  },
+  "ac27c51c765155959a2b1a0c2204e7a8e9f3c2c2d9ca9189010d5898744175ea": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-fronts-clashes-civilian-casualties-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T00:44:45.444855+00:00"
   }
 }
