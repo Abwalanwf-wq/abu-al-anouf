@@ -458,7 +458,9 @@
   "ce30ff1124b8a50a8c195689a1ce18565283f930942fe2f71410b34030058bd5": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/yemen-foreign-minister-un-letter-taiz-siege-20261218.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-18T21:05:58.286117+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-18T21:05:58.286117+00:00",
+    "message_id": 124,
+    "delivered_at": "2026-12-18T21:06:01.600869+00:00"
   }
 }
