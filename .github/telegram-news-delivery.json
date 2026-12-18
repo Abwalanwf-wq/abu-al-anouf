@@ -366,5 +366,11 @@
     "attempted_at": "2026-12-18T05:42:25.285766+00:00",
     "message_id": 110,
     "delivered_at": "2026-12-18T05:42:28.402041+00:00"
+  },
+  "f2d0631efb918c5631c33187d36e623446ff744f6bf4e054f8baaf1433d6ef93": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/lahj-satellite-imagery-new-roads-al-mudaribah-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T05:42:30.157502+00:00"
   }
 }
