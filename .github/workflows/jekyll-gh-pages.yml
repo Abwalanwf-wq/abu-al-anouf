@@ -40,14 +40,19 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y librsvg2-bin fonts-noto-core imagemagick
           test -f "$GITHUB_WORKSPACE/_site/index.html" || { echo "Jekyll output is missing: $GITHUB_WORKSPACE/_site/index.html"; ls -la "$GITHUB_WORKSPACE"; exit 1; }
+          mkdir -p "$GITHUB_WORKSPACE/_site"
           rsvg-convert --format=png --width=1200 --height=630 --output=/tmp/taiz-food-costs-20261211-poster.png taiz-food-costs-20261211-poster.svg
-          magick /tmp/taiz-food-costs-20261211-poster.png -quality 92 "$GITHUB_WORKSPACE/_site/taiz-food-costs-20261211-poster.jpg"
+          magick /tmp/taiz-food-costs-20261211-poster.png -quality 92 /tmp/taiz-food-costs-20261211-poster.jpg
+          install -m 644 /tmp/taiz-food-costs-20261211-poster.jpg "$GITHUB_WORKSPACE/_site/taiz-food-costs-20261211-poster.jpg"
           rsvg-convert --format=png --width=1200 --height=600 --output=/tmp/water-tuban-buraiqa-20261210-poster.png water-tuban-buraiqa-20261210-poster.svg
-          magick /tmp/water-tuban-buraiqa-20261210-poster.png -quality 92 "$GITHUB_WORKSPACE/_site/water-tuban-buraiqa-20261210-poster.jpg"
+          magick /tmp/water-tuban-buraiqa-20261210-poster.png -quality 92 /tmp/water-tuban-buraiqa-20261210-poster.jpg
+          install -m 644 /tmp/water-tuban-buraiqa-20261210-poster.jpg "$GITHUB_WORKSPACE/_site/water-tuban-buraiqa-20261210-poster.jpg"
           rsvg-convert --format=png --width=1200 --height=600 --output=/tmp/mukalla-dis-road-20261210-poster.png mukalla-dis-road-20261210-poster.svg
-          magick /tmp/mukalla-dis-road-20261210-poster.png -quality 92 "$GITHUB_WORKSPACE/_site/mukalla-dis-road-20261210-poster.jpg"
+          magick /tmp/mukalla-dis-road-20261210-poster.png -quality 92 /tmp/mukalla-dis-road-20261210-poster.jpg
+          install -m 644 /tmp/mukalla-dis-road-20261210-poster.jpg "$GITHUB_WORKSPACE/_site/mukalla-dis-road-20261210-poster.jpg"
           rsvg-convert --format=png --width=1200 --height=675 --output=/tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.png un-taiz-aid-convoy-stalled-one-percent-20261218.svg
-          magick /tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.png -quality 92 "$GITHUB_WORKSPACE/_site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg"
+          magick /tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.png -quality 92 /tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg
+          install -m 644 /tmp/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg "$GITHUB_WORKSPACE/_site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg"
           file "$GITHUB_WORKSPACE/_site/taiz-food-costs-20261211-poster.jpg" "$GITHUB_WORKSPACE/_site/water-tuban-buraiqa-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/mukalla-dis-road-20261210-poster.jpg" "$GITHUB_WORKSPACE/_site/un-taiz-aid-convoy-stalled-one-percent-20261218.jpg"
           python3 - <<'PY'
           import os
