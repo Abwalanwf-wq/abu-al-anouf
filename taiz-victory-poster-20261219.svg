@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06172b"/><stop offset=".55" stop-color="#0d3760"/><stop offset="1" stop-color="#020b18"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe58b"/><stop offset=".5" stop-color="#d7a92e"/><stop offset="1" stop-color="#8f6412"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><path d="M0 0H1200V18H0Z" fill="url(#gold)"/><path d="M0 780H1200V800H0Z" fill="url(#gold)"/>
+<image href="ma-waraa-alkhabar.png" x="34" y="28" width="430" height="185" preserveAspectRatio="xMidYMid meet"/>
+<image href="analyst-portrait-20261219.svg" x="850" y="35" width="300" height="420" preserveAspectRatio="xMidYMid slice"/>
+<rect x="28" y="230" width="820" height="400" rx="28" fill="#0a2544" stroke="url(#gold)" stroke-width="6"/>
+<text x="438" y="300" text-anchor="middle" fill="#f7d46c" font-family="Arial,Tahoma,sans-serif" font-size="54" font-weight="bold">تعز..</text>
+<text x="438" y="390" text-anchor="middle" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="66" font-weight="bold">حكاية صمود</text>
+<text x="438" y="475" text-anchor="middle" fill="#f7d46c" font-family="Arial,Tahoma,sans-serif" font-size="53" font-weight="bold">بين خطاب النصر وحقائق الميدان</text>
+<text x="438" y="545" text-anchor="middle" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="30">قراءة في المعنويات وتبدّل خطوط المواجهة</text>
+<rect x="850" y="475" width="300" height="130" rx="18" fill="#071a29" stroke="url(#gold)" stroke-width="4"/>
+<text x="1000" y="520" text-anchor="middle" fill="#f7d46c" font-family="Arial,Tahoma,sans-serif" font-size="27" font-weight="bold">أ/ عبده سالم الفقيه</text>
+<text x="1000" y="560" text-anchor="middle" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="22">محلل سياسي وإعلامي</text>
+<text x="1000" y="590" text-anchor="middle" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="19">شبكة أبو الأنوف الإعلامية</text>
+<rect x="28" y="660" width="1122" height="82" rx="18" fill="url(#gold)"/>
+<text x="589" y="710" text-anchor="middle" fill="#071a29" font-family="Arial,Tahoma,sans-serif" font-size="35" font-weight="bold">صوت الوعي والمسؤولية • وعي يصنع الفرق</text>
+</svg>
