@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061a33"/><stop offset="1" stop-color="#17466b"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 500L180 420 330 465 520 350 700 445 900 330 1080 430 1200 370V675H0Z" fill="#244d68" opacity=".75"/>
+<path d="M0 555L180 475 330 520 520 405 700 500 900 385 1080 485 1200 425" fill="none" stroke="#d9b45d" stroke-width="5"/>
+<g transform="translate(1050 86)" fill="none" stroke="#e5c777" stroke-width="6"><circle r="43"/><path d="M-43 0H43M0-43V43M-30-30Q0 0-30 30M30-30Q0 0 30 30"/></g>
+<g text-anchor="middle" font-family="Tahoma,Arial,sans-serif">
+<text x="600" y="83" font-size="34" fill="#f0d38b" font-weight="bold">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="155" font-size="29" fill="#ffffff">النزوح في اليمن | تحديث إنساني</text>
+<text x="600" y="290" font-size="112" fill="#f1ce78" font-weight="bold">400,000+</text>
+<text x="600" y="345" font-size="34" fill="#ffffff">شخص نزحوا مع تصاعد الأعمال القتالية</text>
+<g fill="#ffffff" font-size="27">
+<text x="350" y="430">أكثر من 77 ألفاً في نوفمبر</text>
+<text x="850" y="430">نحو نصف النازحين أطفال</text>
+</g>
+<text x="600" y="555" font-size="25" fill="#f5dda0">الأرقام منسوبة إلى الاتحاد الدولي للصليب الأحمر والهلال الأحمر</text>
+<text x="600" y="610" font-size="23" fill="#ffffff">رسم معلوماتي توضيحي أصلي — لا يصور حدثاً ميدانياً</text>
+<text x="600" y="648" font-size="19" fill="#d7e3ed">وعي يصنع الفرق</text>
+</g></svg>
