@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">رسم توضيحي لرسالة دبلوماسية بشأن حصار تعز</title>
+<desc id="desc">رسم تحريري أصلي يرمز إلى رسالة موجهة للأمم المتحدة بشأن الوضع في تعز. لا يصور الوثيقة الأصلية أو لقاءً دبلوماسياً حقيقياً.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172f"/><stop offset="1" stop-color="#123d70"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b98b35"/><stop offset=".5" stop-color="#f2d68a"/><stop offset="1" stop-color="#b98b35"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".28"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 520 Q300 430 600 520 T1200 500 V675 H0Z" fill="#041225" opacity=".55"/>
+<path d="M0 22 H1200" stroke="url(#gold)" stroke-width="8"/>
+<g transform="translate(70 86)">
+  <rect width="1060" height="500" rx="28" fill="#0c294b" stroke="#d9ac52" stroke-width="3" filter="url(#shadow)"/>
+  <g transform="translate(72 70)">
+    <rect x="0" y="20" width="350" height="285" rx="18" fill="#f4f6f9"/>
+    <path d="M25 70 H325 M25 105 H325 M25 140 H325 M25 175 H325 M25 210 H325" stroke="#d6dee8" stroke-width="5"/>
+    <path d="M45 20 V305 M90 20 V305 M135 20 V305 M180 20 V305 M225 20 V305 M270 20 V305" stroke="#d6dee8" stroke-width="3"/>
+    <path d="M0 20 L175 -40 L350 20" fill="#d9ac52"/>
+    <path d="M25 305 H325" stroke="#d9ac52" stroke-width="12"/>
+    <g transform="translate(420 30)">
+      <path d="M0 60 L190 0 L380 60 V90 H0Z" fill="#d9ac52"/>
+      <rect x="15" y="90" width="350" height="185" rx="8" fill="#e9edf2"/>
+      <path d="M45 110 V245 M95 110 V245 M145 110 V245 M195 110 V245 M245 110 V245 M295 110 V245 M345 110 V245" stroke="#123d70" stroke-width="13"/>
+      <path d="M0 275 H380" stroke="#d9ac52" stroke-width="12"/>
+      <circle cx="190" cy="42" r="18" fill="#123d70"/>
+      <path d="M190 18 V66 M166 42 H214" stroke="#e9edf2" stroke-width="5"/>
+    </g>
+  </g>
+  <g transform="translate(125 355)">
+    <rect width="810" height="94" rx="14" fill="#071a31" stroke="#d9ac52" stroke-width="2"/>
+    <text x="405" y="38" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#f5d88d" font-family="Noto Naskh Arabic, Tahoma, sans-serif" font-size="28" font-weight="700">رسالة دبلوماسية إلى الأمم المتحدة</text>
+    <text x="405" y="73" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#ffffff" font-family="Noto Naskh Arabic, Tahoma, sans-serif" font-size="22">بشأن الحصار وتيسير وصول المساعدات إلى تعز</text>
+  </g>
+  <text x="530" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#e6c16d" font-family="Noto Naskh Arabic, Tahoma, sans-serif" font-size="18">رسم توضيحي أصلي — لا يمثل صورة الوثيقة أو لقاءً فعلياً</text>
+</g>
+<text x="600" y="635" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#f2d68a" font-family="Noto Naskh Arabic, Tahoma, sans-serif" font-size="23" font-weight="700">شبكة أبو الأنوف الإعلامية • صوت الوعي والمسؤولية</text>
+</svg>
