@@ -398,5 +398,11 @@
     "attempted_at": "2026-12-18T09:07:32.721035+00:00",
     "message_id": 114,
     "delivered_at": "2026-12-18T09:07:36.266471+00:00"
+  },
+  "f1ff8d0ea22c179d9ad2edfdb7e0d5fae6a27e8bf1ba951f3d32dcbd3c2dae8b": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/hajjah-local-authority-solidarity-taiz-20261218.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-18T09:44:58.975509+00:00"
   }
 }
