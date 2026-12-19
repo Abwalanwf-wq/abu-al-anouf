@@ -478,5 +478,11 @@
     "attempted_at": "2026-12-19T02:03:01.006047+00:00",
     "message_id": 126,
     "delivered_at": "2026-12-19T02:03:04.278064+00:00"
+  },
+  "6b0175f6c5bb48fa021565948ab15b8a836d0f03d37c2755fa1d247903517f04": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-casualties-update-seven-killed-fourteen-injured-20261219.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-19T08:04:59.083066+00:00"
   }
 }
