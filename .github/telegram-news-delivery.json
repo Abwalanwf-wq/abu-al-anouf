@@ -502,5 +502,11 @@
     "attempted_at": "2026-12-19T14:03:10.746083+00:00",
     "message_id": 129,
     "delivered_at": "2026-12-19T14:03:13.830538+00:00"
+  },
+  "755978420bd1a179ab01b9fe4c2ee068964a515b1d5dee36ae8594384872d86d": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-un-aid-health-collapse-20261219.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-19T20:59:02.125840+00:00"
   }
 }
