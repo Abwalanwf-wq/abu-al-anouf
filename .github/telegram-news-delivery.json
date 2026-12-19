@@ -486,5 +486,11 @@
     "attempted_at": "2026-12-19T08:04:59.083066+00:00",
     "message_id": 127,
     "delivered_at": "2026-12-19T08:05:01.798018+00:00"
+  },
+  "caf079216d1534631512760efcba004d52adb062c16c14a8cc99abdc5a74ce76": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/lilac-tanker-afloat-update-djibouti-20261219.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-19T09:08:03.780552+00:00"
   }
 }
