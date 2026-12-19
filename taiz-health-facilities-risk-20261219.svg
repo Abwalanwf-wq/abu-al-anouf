@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172f"/><stop offset="1" stop-color="#16466c"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M0 530L180 455 360 500 560 410 760 490 960 390 1200 470V675H0Z" fill="#1e4c69" opacity=".65"/>
+<path d="M0 565L180 490 360 535 560 445 760 525 960 425 1200 505" fill="none" stroke="#d9b45d" stroke-width="4"/>
+<g font-family="Tahoma,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="58" fill="#f0d28a" font-size="31" font-weight="bold">شبكة أبو الأنوف الإعلامية</text>
+<text x="600" y="108" fill="#fff" font-size="27">تحذير أممي بشأن القطاع الصحي في تعز</text>
+<rect x="105" y="142" width="455" height="142" rx="18" fill="#0b2c4e" stroke="#d9b45d" stroke-width="3"/>
+<rect x="640" y="142" width="455" height="142" rx="18" fill="#0b2c4e" stroke="#d9b45d" stroke-width="3"/>
+<text x="332" y="218" fill="#f3d17e" font-size="76" font-weight="bold">12</text>
+<text x="332" y="258" fill="#fff" font-size="28">مستشفى مهدد بتقليص الخدمة أو الإغلاق</text>
+<text x="868" y="218" fill="#f3d17e" font-size="76" font-weight="bold">18</text>
+<text x="868" y="258" fill="#fff" font-size="28">مركزاً صحياً يواجه الخطر</text>
+<rect x="105" y="312" width="300" height="125" rx="15" fill="#0b2c4e" stroke="#d9b45d" stroke-width="2"/>
+<rect x="450" y="312" width="300" height="125" rx="15" fill="#0b2c4e" stroke="#d9b45d" stroke-width="2"/>
+<rect x="795" y="312" width="300" height="125" rx="15" fill="#0b2c4e" stroke="#d9b45d" stroke-width="2"/>
+<text x="255" y="375" fill="#f3d17e" font-size="53" font-weight="bold">14,000</text>
+<text x="255" y="414" fill="#fff" font-size="24">مريض مزمن متأثر بنقص الدواء</text>
+<text x="600" y="375" fill="#f3d17e" font-size="53" font-weight="bold">8,000</text>
+<text x="600" y="414" fill="#fff" font-size="24">مريض سكري يواجه نقص الأنسولين</text>
+<text x="945" y="375" fill="#f3d17e" font-size="53" font-weight="bold">80,000</text>
+<text x="945" y="414" fill="#fff" font-size="24">رضيع معرض لنقص اللقاحات</text>
+<text x="600" y="505" fill="#fff" font-size="25">الأرقام من إحاطة الأمم المتحدة ومكتب تنسيق الشؤون الإنسانية</text>
+<text x="600" y="550" fill="#f2d28a" font-size="23">رسم معلوماتي توضيحي أصلي — لا يصور مستشفى أو واقعة ميدانية</text>
+<text x="600" y="612" fill="#fff" font-size="23">صوت الوعي والمسؤولية • وعي يصنع الفرق</text>
+</g></svg>
