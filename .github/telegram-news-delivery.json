@@ -498,7 +498,9 @@
   "8e98ded6cee73cd6d1d75281f699569a2a52ed341be74851608bf15e1202c344": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-aid-trucks-held-1800-20261219.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-19T14:03:10.746083+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-19T14:03:10.746083+00:00",
+    "message_id": 129,
+    "delivered_at": "2026-12-19T14:03:13.830538+00:00"
   }
 }
