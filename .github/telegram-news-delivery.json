@@ -470,5 +470,11 @@
     "attempted_at": "2026-12-18T21:06:03.302053+00:00",
     "message_id": 125,
     "delivered_at": "2026-12-18T21:06:05.565000+00:00"
+  },
+  "e3d3c23e3773ceb99e520c8721b79d6ffe149dc89826e037a0616cffc7ab213a": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-health-facilities-risk-20261219.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-19T02:03:01.006047+00:00"
   }
 }
