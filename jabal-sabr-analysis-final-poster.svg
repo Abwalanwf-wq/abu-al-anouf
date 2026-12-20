@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172f"/><stop offset="1" stop-color="#174b76"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f9e29a"/><stop offset=".5" stop-color="#d8a83c"/><stop offset="1" stop-color="#f9e29a"/></linearGradient></defs>
+<rect width="1200" height="1500" fill="url(#bg)"/><rect x="24" y="24" width="1152" height="1452" rx="30" fill="none" stroke="url(#gold)" stroke-width="10"/>
+<image x="70" y="65" width="210" height="210" preserveAspectRatio="xMidYMid meet" xlink:href="logo55.webp"/>
+<text x="1110" y="120" fill="#f5d77d" font-size="40" font-family="Arial,Tahoma,sans-serif" text-anchor="end" direction="rtl">شبكة أبو الأنوف الإعلامية</text>
+<text x="1110" y="185" fill="#ffffff" font-size="28" font-family="Arial,Tahoma,sans-serif" text-anchor="end" direction="rtl">ما وراء الخبر • 20 ديسمبر 2026</text>
+<text x="600" y="350" fill="#f6d77b" font-size="78" font-weight="bold" font-family="Arial,Tahoma,sans-serif" text-anchor="middle" direction="rtl">جبل صبر.. المدنيون</text>
+<text x="600" y="445" fill="#ffffff" font-size="82" font-weight="bold" font-family="Arial,Tahoma,sans-serif" text-anchor="middle" direction="rtl">في دائرة الخطر</text>
+<image x="90" y="500" width="1020" height="390" preserveAspectRatio="xMidYMid slice" xlink:href="https://samrl.org/img/5869uopns.jpg"/>
+<rect x="90" y="500" width="1020" height="390" rx="18" fill="none" stroke="#e5bd42" stroke-width="5"/>
+<g font-family="Arial,Tahoma,sans-serif" text-anchor="middle">
+<rect x="90" y="930" width="490" height="190" rx="22" fill="#0b2c50" stroke="#e5bd42" stroke-width="4"/>
+<text x="335" y="1010" fill="#ffdc72" font-size="78" font-weight="bold">255</text><text x="335" y="1070" fill="#fff" font-size="30" direction="rtl">منزلاً أُبلغ عن مداهمتها واقتحامها</text>
+<rect x="620" y="930" width="490" height="190" rx="22" fill="#0b2c50" stroke="#e5bd42" stroke-width="4"/>
+<text x="865" y="1010" fill="#ffdc72" font-size="78" font-weight="bold">227</text><text x="865" y="1070" fill="#fff" font-size="30" direction="rtl">منزلاً أُبلغ عن تدميره كلياً أو جزئياً</text>
+<rect x="90" y="1150" width="490" height="150" rx="22" fill="#0b2c50" stroke="#e5bd42" stroke-width="4"/>
+<text x="335" y="1225" fill="#ffdc72" font-size="64" font-weight="bold">11 أسرة</text><text x="335" y="1270" fill="#fff" font-size="25" direction="rtl">ورد بلاغ عن استهداف أفراد منها</text>
+<rect x="620" y="1150" width="490" height="150" rx="22" fill="#0b2c50" stroke="#e5bd42" stroke-width="4"/>
+<text x="865" y="1225" fill="#ffdc72" font-size="52" font-weight="bold" direction="rtl">ممرات آمنة</text><text x="865" y="1270" fill="#fff" font-size="25" direction="rtl">لإجلاء الجرحى وإيصال الإغاثة</text>
+</g>
+<text x="600" y="1360" fill="#fff" font-size="24" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" direction="rtl">الأرقام الأولية منسوبة إلى مركز تعز الحقوقي وتحتاج إلى تحقق مستقل.</text>
+<text x="600" y="1415" fill="#f6d77b" font-size="29" font-weight="bold" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" direction="rtl">أ/ عبده سالم الفقيه • المحلل السياسي والإعلامي</text>
+<text x="600" y="1460" fill="#fff" font-size="23" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" direction="rtl">صوت الوعي والمسؤولية • وعي يصنع الفرق</text>
+</svg>
