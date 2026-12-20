@@ -514,7 +514,9 @@
   "51dcfa1b5ba93dbd301152bbda43c4f098594866a0eb38765c41aa1dc91cb1d2": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-victory-20261219.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-20T02:04:40.951392+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-20T02:04:40.951392+00:00",
+    "message_id": 131,
+    "delivered_at": "2026-12-20T02:04:43.874355+00:00"
   }
 }
