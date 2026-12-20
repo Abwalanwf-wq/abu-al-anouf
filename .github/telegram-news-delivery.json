@@ -526,5 +526,11 @@
     "attempted_at": "2026-12-20T02:57:49.641742+00:00",
     "message_id": 132,
     "delivered_at": "2026-12-20T02:57:52.664880+00:00"
+  },
+  "ca975daccc7be4accb8ef46e58128d510afe7ac36971490be85b7f642884649b": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-jabal-sabr-civilians-20261220.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-20T17:51:24.730208+00:00"
   }
 }
