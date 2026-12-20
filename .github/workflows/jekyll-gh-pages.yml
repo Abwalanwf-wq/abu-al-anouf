@@ -37,6 +37,13 @@ jobs:
           destination: ./_site
       - name: Export approved Arabic social preview as JPEG
         run: |
+          # The hosted runner may include a third-party Microsoft apt source that returns 403.
+          # Disable only that ephemeral runner source before refreshing Ubuntu package indexes.
+          for source in /etc/apt/sources.list.d/* /etc/apt/sources.list; do
+            if [ -f "$source" ] && grep -q 'packages.microsoft.com' "$source"; then
+              sudo mv "$source" "$source.disabled"
+            fi
+          done
           sudo apt-get update
           sudo apt-get install -y librsvg2-bin fonts-noto-core imagemagick
           test -f "$GITHUB_WORKSPACE/_site/index.html" || { echo "Jekyll output is missing: $GITHUB_WORKSPACE/_site/index.html"; ls -la "$GITHUB_WORKSPACE"; exit 1; }
