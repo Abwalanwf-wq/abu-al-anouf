@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Merge recent source-attributed RSS discoveries into the live news.json feed.
+Editorially curated items are never replaced or deleted by this job.
+"""
+import datetime as dt
+import email.utils
+import html
+import json
+import pathlib
+import re
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+FEED = ROOT / "news.json"
+WINDOW = dt.timedelta(hours=48)
+SOURCES = {
+    "العاصمة أونلاين": "al-aseema.com",
+    "سهيل": "suhail.net",
+    "الجزيرة": "aljazeera.net",
+    "العربية": "alarabiya.net",
+    "قناة اليمن": "yementv.tv",
+    "قناة عدن": "aden-tv.com",
+    "يمن مونيتور": "yemenmonitor.com",
+    "مأرب برس": "marebpress.net",
+}
+
+class TextOnly(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+    def handle_data(self, data):
+        if data and data.strip():
+            self.parts.append(data.strip())
+
+def plain_text(value):
+    parser = TextOnly()
+    try:
+        parser.feed(value or "")
+        return re.sub(r"\\s+", " ", html.unescape(" ".join(parser.parts))).strip()
+    except Exception:
+        return re.sub(r"\\s+", " ", html.unescape(value or "")).strip()
+
+def fetch_source(label, domain, now):
+    query = urllib.parse.quote(f"site:{domain} اليمن when:2d")
+    url = f"https://news.google.com/rss/search?q={query}&hl=ar&gl=YE&ceid=YE:ar"
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"})
+    with urllib.request.urlopen(request, timeout=18) as response:
+        raw = response.read(1_500_000)
+    root = ET.fromstring(raw)
+    found = []
+    for entry in root.findall(".//channel/item")[:20]:
+        title = " ".join((entry.findtext("title") or "").split())
+        link = (entry.findtext("link") or "").strip()
+        stamp = entry.findtext("pubDate") or ""
+        if not title or not link or not stamp or not link.startswith(("https://", "http://")):
+            continue
+        published = email.utils.parsedate_to_datetime(stamp)
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=dt.timezone.utc)
+        published = published.astimezone(dt.timezone.utc)
+        if published > now + dt.timedelta(minutes=5) or now - published > WINDOW:
+            continue
+        source_node = entry.find("source")
+        publisher = (source_node.text or "").strip() if source_node is not None else ""
+        description = plain_text(entry.findtext("description") or "")
+        found.append({
+            "title": title,
+            "url": link,
+            "source_url": link,
+            "source": publisher or label,
+            "summary": description[:700],
+            "section": "newsletter",
+            "category": "مستجدات",
+            "status": "published",
+            "verification": "attributed",
+            "published_at": published.isoformat().replace("+00:00", "Z"),
+            "event_date": published.date().isoformat(),
+            "date_precision": "day",
+            "feed_origin": "google-news-rss",
+        })
+    return found
+
+def main():
+    now = dt.datetime.now(dt.timezone.utc)
+    discovered = []
+    successful = 0
+    for label, domain in SOURCES.items():
+        try:
+            batch = fetch_source(label, domain, now)
+            successful += 1
+            discovered.extend(batch)
+            print(f"{label}: {len(batch)} recent items")
+        except Exception as error:
+            print(f"{label}: feed unavailable ({error})")
+
+    if successful == 0:
+        raise SystemExit("All source feeds failed; existing news.json left unchanged.")
+
+    if FEED.exists():
+        data = json.loads(FEED.read_text(encoding="utf-8"))
+    else:
+        data = {"items": []}
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        raise SystemExit("news.json has an unexpected structure; refusing to overwrite it.")
+
+    # Keep every editorially curated record. Only expire records explicitly created by this RSS job.
+    retained = []
+    for item in data["items"]:
+        if not isinstance(item, dict):
+            retained.append(item)
+            continue
+        if item.get("feed_origin") == "google-news-rss":
+            try:
+                stamp = dt.datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))
+                if now - stamp.astimezone(dt.timezone.utc) > WINDOW:
+                    continue
+            except Exception:
+                continue
+        retained.append(item)
+
+    seen_titles = set()
+    seen_urls = set()
+    for item in retained:
+        if not isinstance(item, dict):
+            continue
+        title = re.sub(r"\\W+", "", str(item.get("title", "")).casefold())
+        url = str(item.get("url", "")).strip()
+        if title:
+            seen_titles.add(title)
+        if url:
+            seen_urls.add(url)
+
+    added = 0
+    for item in sorted(discovered, key=lambda x: x["published_at"], reverse=True):
+        title_key = re.sub(r"\\W+", "", item["title"].casefold())
+        if title_key in seen_titles or item["url"] in seen_urls:
+            continue
+        retained.append(item)
+        seen_titles.add(title_key)
+        seen_urls.add(item["url"])
+        added += 1
+
+    def timestamp(item):
+        try:
+            return dt.datetime.fromisoformat(item["published_at"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    retained.sort(key=timestamp, reverse=True)
+    data["items"] = retained
+    data["updated_at"] = now.isoformat().replace("+00:00", "Z")
+
+    temporary = FEED.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    temporary.replace(FEED)
+    print(f"Successful feeds: {successful}/{len(SOURCES)}; discovered: {len(discovered)}; added: {added}; total feed items: {len(retained)}")
+
+if __name__ == "__main__":
+    main()
