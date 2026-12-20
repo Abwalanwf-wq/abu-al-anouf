@@ -518,5 +518,11 @@
     "attempted_at": "2026-12-20T02:04:40.951392+00:00",
     "message_id": 131,
     "delivered_at": "2026-12-20T02:04:43.874355+00:00"
+  },
+  "db59f67f345fefb215d1026cbac0438f4d1363b1fc537750631c8704f467109b": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/sanaa-airstrikes-seven-killed-reported-20261220.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-20T02:57:49.641742+00:00"
   }
 }
