@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "جبل صبر.. المدنيون في دائرة الخطر",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-jabal-sabr-civilians-20261220.html",
+      "source": "شبكة أبو الأنوف الإعلامية — قراءة في بلاغات مركز تعز الحقوقي والهيئة الوطنية للأسرى والمختطفين ومنظمة سام",
+      "source_url": "https://al-hudhud.net/news/3929",
+      "sources": [
+        "https://al-hudhud.net/news/3929",
+        "https://new.belqees.net/locals/%D9%87%D9%8A%D8%A6%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D8%A8%D9%84-%D8%B5%D8%A8%D8%B1-%D9%88%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D8%B1%D9%83-%D8%AF%D9%88%D9%84%D9%8A-%D8%B9%D8%A7%D8%AC%D9%84",
+        "https://samrl.org/l?a5869",
+        "https://samrl.org/l?a5870",
+        "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191487"
+      ],
+      "summary": "قراءة في البلاغات الحقوقية بشأن اقتحام قرى شرق جبل صبر، ومزاعم القتل خارج نطاق القضاء، ومداهمة المنازل وتضررها، وصعوبة إسعاف الجرحى وإجلاء المدنيين. الأرقام والتفاصيل منسوبة إلى الجهات المبلّغة وتظل أولية وتحتاج إلى تحقق مستقل.",
+      "section": "analysis",
+      "category": "ما وراء الخبر",
+      "location": "تعز",
+      "status": "published",
+      "verification": "editorial",
+      "event_date": "2026-12-20",
+      "published_at": "2026-12-20T20:00:00+03:00",
+      "date_precision": "day",
+      "image": "https://abwalanwf-wq.github.io/abu-al-anouf/jabal-sabr-analysis-cover.svg?v=20261220-1",
+      "image_credit": "الصورة الافتتاحية الأصلية المعتمدة من المستخدم لتحليل اليوم."
+    },
+    {
       "title": "تقارير عن غارات على صنعاء والحديدة.. وحصيلة أولية منسوبة إلى إعلام الحوثيين",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/sanaa-airstrikes-seven-killed-reported-20261220.html",
       "source": "مركز South24 ووكالة فرانس برس عبر Ahram Online؛ حصيلة الضحايا منسوبة إلى وسائل إعلام حوثية",
@@ -3155,7 +3179,7 @@
       "verification_note": "المعلومات الأساسية من إحاطة الأمم المتحدة الرسمية، مع تفاصيل إضافية نقلتها عرب نيوز. الأرقام تحذيرات وبيانات منسوبة إلى الأمم المتحدة ومكتب OCHA، وليست تحققاً ميدانياً مستقلاً من الشبكة."
     }
   ],
-  "updated_at": "2026-12-19T12:03:14+03:00",
+  "updated_at": "2026-12-20T20:00:00+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
