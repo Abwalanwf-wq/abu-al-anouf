@@ -3,7 +3,9 @@
   'use strict';
   const allowed = new Set(['verified','official','attributed','editorial','attributed_primary_interview_with_secondary_context','multi_source_with_local_attribution','official_report_with_followup_attribution','attributed_official_military_statement','official_un_humanitarian_update','official_statement_cross_published','attributed_local_and_military_sources','official_report_preliminary','official_statement_with_attributed_statistics','attributed_discrepancy','satellite_imagery_analysis_attributed']);
   function read(items, base, now) {
-    const seen = new Set();
+    const seenTitles = new Set();
+    const seenInternalUrls = new Set();
+    const siteOrigin = String(base).replace(/^(https?:\/\/[^/]+).*$/, '$1');
     return (Array.isArray(items) ? items : []).map(item => {
       if (!item || item.status !== 'published' || !allowed.has(item.verification) ||
           typeof item.title !== 'string' || !item.title.trim() || !item.source ||
@@ -22,8 +24,13 @@
         url.origin === new URL(base).origin && /(?:-analysis|\/analysis)\.html$/.test(url.pathname) ? 'analysis' : 'newsletter';
       return {...item, url: url.href, section, ts};
     }).filter(Boolean).sort((a,b)=>b.ts-a.ts).filter(item => {
-      if (seen.has(item.url)) return false; seen.add(item.url); return true;
+      const title = item.title.trim().normalize('NFKC');
+      const internal = item.url.startsWith(siteOrigin + '/');
+      if (seenTitles.has(title) || (internal && seenInternalUrls.has(item.url))) return false;
+      seenTitles.add(title);
+      if (internal) seenInternalUrls.add(item.url);
+      return true;
     });
   }
-  root.AANLiveFeed = { read, limit: 7 };
+  root.AANLiveFeed = { read };
 })(window);
