@@ -39,9 +39,9 @@ def plain_text(value):
     parser = TextOnly()
     try:
         parser.feed(value or "")
-        return re.sub(r"\\s+", " ", html.unescape(" ".join(parser.parts))).strip()
+        return re.sub(r"\s+", " ", html.unescape(" ".join(parser.parts))).strip()
     except Exception:
-        return re.sub(r"\\s+", " ", html.unescape(value or "")).strip()
+        return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
 def fetch_source(label, domain, now):
     query = urllib.parse.quote(f"site:{domain} اليمن when:2d")
@@ -126,7 +126,7 @@ def main():
     for item in retained:
         if not isinstance(item, dict):
             continue
-        title = re.sub(r"\\W+", "", str(item.get("title", "")).casefold())
+        title = re.sub(r"\W+", "", str(item.get("title", "")).casefold())
         url = str(item.get("url", "")).strip()
         if title:
             seen_titles.add(title)
@@ -135,7 +135,7 @@ def main():
 
     added = 0
     for item in sorted(discovered, key=lambda x: x["published_at"], reverse=True):
-        title_key = re.sub(r"\\W+", "", item["title"].casefold())
+        title_key = re.sub(r"\W+", "", item["title"].casefold())
         if title_key in seen_titles or item["url"] in seen_urls:
             continue
         retained.append(item)
@@ -153,7 +153,7 @@ def main():
     data["updated_at"] = now.isoformat().replace("+00:00", "Z")
 
     temporary = FEED.with_suffix(".json.tmp")
-    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(FEED)
     print(f"Successful feeds: {successful}/{len(SOURCES)}; discovered: {len(discovered)}; added: {added}; total feed items: {len(retained)}")
 
