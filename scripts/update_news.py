@@ -157,6 +157,34 @@ def main():
                 continue
         retained.append(item)
 
+    # Gradually repair legacy pending RSS links that were stored before direct-link resolution existed.
+    # Never touch editorially published records; cap attempts to keep the scheduled job within its time budget.
+    resolved_seen = set()
+    for item in retained:
+        if not isinstance(item, dict):
+            continue
+        candidate = str(item.get("url", "")).strip()
+        host = (urllib.parse.urlparse(candidate).hostname or "").lower()
+        if candidate and host != "news.google.com" and not host.endswith(".google.com"):
+            resolved_seen.add(candidate)
+    legacy_attempts = 0
+    for item in retained:
+        if legacy_attempts >= 3:
+            break
+        if not isinstance(item, dict) or item.get("feed_origin") != "google-news-rss" or item.get("status") != "pending_image":
+            continue
+        candidate = str(item.get("source_url") or item.get("url") or "").strip()
+        host = (urllib.parse.urlparse(candidate).hostname or "").lower()
+        if host != "news.google.com" and not host.endswith(".google.com"):
+            continue
+        legacy_attempts += 1
+        direct_url = resolve_article_url(candidate)
+        if direct_url and direct_url not in resolved_seen:
+            item["url"] = direct_url
+            item["source_url"] = direct_url
+            resolved_seen.add(direct_url)
+            print(f"Resolved legacy pending source URL: {item.get('title', '')}")
+
     seen_titles = set()
     seen_urls = set()
     for item in retained:
