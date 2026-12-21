@@ -99,6 +99,26 @@ def fetch_source(label, domain, now):
         })
     return found
 
+def resolve_article_url(url):
+    """Resolve Google News redirect to the publisher's article URL."""
+    request = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=12) as response:
+            final_url = response.geturl()
+        parsed = urllib.parse.urlparse(final_url)
+        host = (parsed.hostname or "").lower()
+        if parsed.scheme not in ("http", "https") or not host:
+            return None
+        if host == "news.google.com" or host.endswith(".google.com"):
+            return None
+        return final_url
+    except Exception as error:
+        print(f"Article URL could not be resolved ({error}); keeping item out of the feed.")
+        return None
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     discovered = []
@@ -154,6 +174,12 @@ def main():
         title_key = re.sub(r"\W+", "", item["title"].casefold())
         if title_key in seen_titles or item["url"] in seen_urls:
             continue
+        direct_url = resolve_article_url(item["url"])
+        if not direct_url or direct_url in seen_urls:
+            print(f"Skipped item without a verified direct publisher URL: {item['title']}")
+            continue
+        item["url"] = direct_url
+        item["source_url"] = direct_url
         retained.append(item)
         seen_titles.add(title_key)
         seen_urls.add(item["url"])
