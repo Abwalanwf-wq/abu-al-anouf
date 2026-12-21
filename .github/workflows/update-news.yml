@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: live-news-feed
+  group: main-branch-writes
   cancel-in-progress: false
 jobs:
   update-live-news:

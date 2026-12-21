@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: telegram-publish
+  group: main-branch-writes
   cancel-in-progress: false
 jobs:
   publish:
