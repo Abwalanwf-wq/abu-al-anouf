@@ -2,9 +2,20 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>لقطات الأعداد اليومية | شبكة أبو الأنوف الإعلامية</title>
+<title>الأرشيف الزمني للأخبار | شبكة أبو الأنوف الإعلامية</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#102d4c;font:1rem/1.7 Tahoma,Arial,sans-serif}header{background:#092c56;color:#fff;border-bottom:4px solid #d9ac53}header>div,main{max-width:1050px;margin:auto;padding:1rem}header img{width:74px;height:74px;object-fit:contain;float:inline-start;margin-inline-end:1rem}h1,h2,p{margin-block:.3em .65em}h1{font-size:clamp(1.35rem,4vw,2rem)}a{color:#10497c}header a{color:#fff}nav{display:flex;gap:.8rem;flex-wrap:wrap}form,section{background:#fff;border:1px solid #d8e2ed;border-radius:12px;padding:1rem;margin-block:1rem}button{font:inherit;background:#092c56;color:#fff;border:0;border-radius:6px;padding:.4rem .7rem;cursor:pointer}input{font:inherit;padding:.35rem;max-width:100%}article+article{border-top:1px solid #d8e2ed;margin-top:1rem;padding-top:1rem}.meta{color:#425d77;font-size:.9rem}#status{margin-top:.8rem}h3{margin-block:.5rem}
+
+/* Continuous archive story cards */
+#recent-items>section{margin:16px 0;padding:15px;background:#f8fafc;border:1px solid #d9e1eb;border-top:4px solid #d9ac52;border-radius:13px}
+#recent-items>section>h2{color:#0b3158;border-right:5px solid #d9ac52;padding-right:10px}
+.archive-story{display:grid;grid-template-columns:minmax(220px,34%) minmax(0,1fr);gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid #dbe3eb}
+.archive-story:last-child{border-bottom:0}
+.archive-story h3{color:#0a3159;line-height:1.65}
+.archive-story-image{display:block;width:100%;max-height:260px;aspect-ratio:16/9;object-fit:contain;background:#092b50;border-radius:9px}
+.archive-story .meta{color:#61758a}
+.archive-story a{font-weight:700}
+@media(max-width:650px){.archive-story{grid-template-columns:1fr}.archive-story-image{max-height:300px}}
 </style>
 <script src="share-story.js"></script></head>
 <body><header><div><img src="logo55.webp" alt="شعار شبكة أبو الأنوف الإعلامية"><h1>أرشيف الأخبار والأعداد السابقة</h1><nav><a href="index.html">الموقع</a><a href="#recent">أرشيف الأخبار</a><a href="archive.html">الأعداد السابقة</a></nav></div></header>
@@ -60,7 +71,7 @@ async function showRecent(){
   const seen=new Set();let lastDay='',zone=recent;const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Aden',year:'numeric',month:'2-digit',day:'2-digit'});
   for(const a of archiveItems){
    const u=link(a.url);if(seen.has(u))continue;seen.add(u);
-   const dateKey=dayKey.format(new Date(a.ts));if(dateKey!==lastDay){lastDay=dateKey;zone=node('section','',recent);node('h2',formats.day.format(new Date(a.ts)),zone);}const row=node('article','',zone);node('p',now-a.ts>=172800000?'مؤرشف':'في النشرة الحية',row).className='meta';const img=link(a.image||a.image_url||'');if((a.image||a.image_url)&&img&&!/logo55\./i.test(img)){const pic=node('img','',row);pic.src=img;pic.alt=a.title;pic.loading='lazy';pic.style.cssText='width:100%;max-height:280px;object-fit:contain';if(a.image_credit)node('p',a.image_credit,row).className='meta';}node('a',a.title,node('h3','',row)).href=u;
+   const dateKey=dayKey.format(new Date(a.ts));if(dateKey!==lastDay){lastDay=dateKey;zone=node('section','',recent);node('h2',formats.day.format(new Date(a.ts)),zone);}const row=node('article','',zone);row.className='archive-story';node('p',now-a.ts>=172800000?'مؤرشف':'في النشرة الحية',row).className='meta';const img=link(a.image||a.image_url||'');const localImg=img&&new URL(img).origin===location.origin;if((a.image||a.image_url)&&localImg&&!/logo55\./i.test(img)){const pic=node('img','',row);pic.className='archive-story-image';pic.src=img;pic.alt=a.title;pic.loading='lazy';if(a.image_credit)node('p',a.image_credit,row).className='meta';}else if(a.image||a.image_url){node('p','الصورة غير معتمدة محلياً أو غير متاحة؛ لم تُحمّل من نطاق خارجي.',row).className='meta';}node('a',a.title,node('h3','',row)).href=u;
    const stamp=new Date(a.published_at);
    const meta=[a.location,a.category,a.source,Number.isFinite(stamp.valueOf())?(a.date_precision==='day'?formats.day:formats.time).format(stamp):''].filter(Boolean);
    if(meta.length)node('p',meta.join(' • '),row).className='meta';
