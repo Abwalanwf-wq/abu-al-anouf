@@ -167,23 +167,25 @@ def main():
         host = (urllib.parse.urlparse(candidate).hostname or "").lower()
         if candidate and host != "news.google.com" and not host.endswith(".google.com"):
             resolved_seen.add(candidate)
-    legacy_attempts = 0
+    legacy_candidates = []
     for item in retained:
-        if legacy_attempts >= 3:
-            break
         if not isinstance(item, dict) or item.get("feed_origin") != "google-news-rss" or item.get("status") != "pending_image":
             continue
         candidate = str(item.get("source_url") or item.get("url") or "").strip()
         host = (urllib.parse.urlparse(candidate).hostname or "").lower()
-        if host != "news.google.com" and not host.endswith(".google.com"):
-            continue
-        legacy_attempts += 1
-        direct_url = resolve_article_url(candidate)
-        if direct_url and direct_url not in resolved_seen:
-            item["url"] = direct_url
-            item["source_url"] = direct_url
-            resolved_seen.add(direct_url)
-            print(f"Resolved legacy pending source URL: {item.get('title', '')}")
+        if host == "news.google.com" or host.endswith(".google.com"):
+            legacy_candidates.append((item, candidate))
+    # Rotate the bounded batch so a temporarily failing redirect cannot block older pending items forever.
+    if legacy_candidates:
+        batch_start = int(now.timestamp() // 1800) % len(legacy_candidates)
+        ordered_candidates = legacy_candidates[batch_start:] + legacy_candidates[:batch_start]
+        for item, candidate in ordered_candidates[:3]:
+            direct_url = resolve_article_url(candidate)
+            if direct_url and direct_url not in resolved_seen:
+                item["url"] = direct_url
+                item["source_url"] = direct_url
+                resolved_seen.add(direct_url)
+                print(f"Resolved legacy pending source URL: {item.get('title', '')}")
 
     seen_titles = set()
     seen_urls = set()
