@@ -25,7 +25,15 @@ SOURCES = {
     "قناة عدن": "aden-tv.com",
     "يمن مونيتور": "yemenmonitor.com",
     "مأرب برس": "marebpress.net",
+    "وكالة الأنباء اليمنية سبأ": "sabanew.net",
 }
+
+YEMEN_RELEVANCE_TERMS = (
+    "اليمن", "يمني", "اليمنية", "تعز", "صنعاء", "عدن", "مأرب", "حضرموت",
+    "الحديدة", "إب", "شبوة", "لحج", "الضالع", "صعدة", "الجوف", "المهرة",
+    "سقطرى", "ذمار", "عمران", "البيضاء", "حجة", "ريمة", "أبين",
+    "yemen", "yemeni", "taiz", "sanaa", "aden", "marib", "hadramout", "hodeidah",
+)
 
 class TextOnly(HTMLParser):
     def __init__(self):
@@ -66,6 +74,9 @@ def fetch_source(label, domain, now):
         source_node = entry.find("source")
         publisher = (source_node.text or "").strip() if source_node is not None else ""
         description = plain_text(entry.findtext("description") or "")
+        searchable_text = f"{title} {description}".casefold()
+        if not any(term.casefold() in searchable_text for term in YEMEN_RELEVANCE_TERMS):
+            continue
         found.append({
             "title": title,
             "url": link,
