@@ -1798,38 +1798,6 @@
       "feed_origin": "google-news-rss"
     },
     {
-      "title": "اليمن - العربية",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1NDBiZk9kdUc2MnZvanp3dGg1T2FNTUgtTHdtcjFyTUFMTk1iQVpnRGJlRUJNUmo5NUdTekxTTXVZUnFtb3U1bS1YYXpyZVhuZllXQVppYlU?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1NDBiZk9kdUc2MnZvanp3dGg1T2FNTUgtTHdtcjFyTUFMTk1iQVpnRGJlRUJNUmo5NUdTekxTTXVZUnFtb3U1bS1YYXpyZVhuZllXQVppYlU?oc=5",
-      "source": "العربية",
-      "summary": "اليمن العربية",
-      "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
-      "verification": "attributed",
-      "published_at": "2026-12-19T04:09:01Z",
-      "event_date": "2026-12-19",
-      "date_precision": "day",
-      "feed_origin": "google-news-rss"
-    },
-    {
-      "title": "مأرب تنتفض تضامناً مع تعز.. «تعز ليست وحدها» ورسائل قوية لإنهاء الحصار واستعادة الدولة - مأرب برس",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GNWo2OGdXZ3pnTnpUdDg5M3cyVkxFdHNiTm1xa0NJMVotcE1kYjRFWkU2cHh5LVlzbXRXWlZNQ3lUbFhfX3U2Wm9DQVM1MnUxZ1hXV19oVDBCbHl5cDhEcWo3NlRhNjhScTJnRWJoSGk3eG4yNUE?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GNWo2OGdXZ3pnTnpUdDg5M3cyVkxFdHNiTm1xa0NJMVotcE1kYjRFWkU2cHh5LVlzbXRXWlZNQ3lUbFhfX3U2Wm9DQVM1MnUxZ1hXV19oVDBCbHl5cDhEcWo3NlRhNjhScTJnRWJoSGk3eG4yNUE?oc=5",
-      "source": "مأرب برس",
-      "summary": "مأرب تنتفض تضامناً مع تعز.. «تعز ليست وحدها» ورسائل قوية لإنهاء الحصار واستعادة الدولة مأرب برس",
-      "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
-      "verification": "attributed",
-      "published_at": "2026-12-19T04:05:20Z",
-      "event_date": "2026-12-19",
-      "date_precision": "day",
-      "feed_origin": "google-news-rss"
-    },
-    {
       "title": "الأمم المتحدة تحذر من خطر إغلاق 12 مستشفى و18 مركزاً صحياً في تعز",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/taiz-health-facilities-risk-20261219.html",
       "source": "الأمم المتحدة — إحاطة المتحدث الرسمي ستيفان دوجاريك ومكتب تنسيق الشؤون الإنسانية (OCHA)، مع تقرير تفصيلي من عرب نيوز",
@@ -4827,7 +4795,7 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-21T03:57:35.586306Z",
+  "updated_at": "2026-12-21T05:05:38.851975Z",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
