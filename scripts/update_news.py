@@ -74,8 +74,10 @@ def fetch_source(label, domain, now):
         source_node = entry.find("source")
         publisher = (source_node.text or "").strip() if source_node is not None else ""
         description = plain_text(entry.findtext("description") or "")
-        searchable_text = f"{title} {description}".casefold()
-        if not any(term.casefold() in searchable_text for term in YEMEN_RELEVANCE_TERMS):
+        # Require an explicit Yemen-related signal in the headline itself.
+        # RSS descriptions can mention Yemen incidentally in unrelated regional stories.
+        searchable_title = title.casefold()
+        if not any(term.casefold() in searchable_title for term in YEMEN_RELEVANCE_TERMS):
             continue
         found.append({
             "title": title,
