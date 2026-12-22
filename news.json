@@ -8,8 +8,8 @@
       "summary": "أفادت السلطات السعودية بمقتل عامل وإصابة اثنين إثر سقوط مقذوف على رصيف ميناء جازان، فيما نسب التحالف الهجوم إلى الحوثيين. وتعرض المادة الروايتين مع الفصل بين بيان وزارة الطاقة وموقف التحالف.",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-21T00:56:15Z",
       "event_date": "2026-12-21",
@@ -28,7 +28,12 @@
           "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQZkE3bDA3S1Y4aFZBTzhiT1kzRzdfbFZsdmVKN05kYkc2UU1ETTNIMGY3RkZHS3FaaEFlTVZFR2VIZDVNY2VGaTNfeGpldEg4cWdiUUxMQy1vc1U3azR5aThXa0RlOWZFUjdoYW93bDRUcHNEa1JSM0hXX1RnUENrbDJhRHVYNnZIeGxJOUkxTWszdzN4bnMzUlNGa2V6VGJhelNtMGNndkxTY29TZGE3emdMYnA2M1lDdzBENmI5QmlKbWNILVlEbTdYLTBQVnBOZzZDN0gzZ0FIR0JxanA4RFNZTmtKdmdkSHBhNjFURnJKUUxHLXlGQ29xdVhQV19HNUNHSUZpa0RNazNxakp3RUV1QUQ4U0kyVW1iWmhDX05XdFkxbFlRUDZENWtqSDNhd1dOaUFidjVyRHJIZDJ2WjBYYmIyLWtWdWtZM3U0ZTRBdl9EVUZudDBEdnM5RkU0R25pWDJrTUdFZHo2Ym9sYk5iR1JabWVsaVA1RXdpNk8zOGdCOHcyTUFsX2tBMlFKYS16ZVNBNmM5cFlzZmtaYUFfN1Fmczl5bmtWQVhrSjdnanZKd3JJdVNYbXc3eDA0LVk1YTdXcnpual9HUlow0gHUA0FVX3lxTE9FdjhzdlJndnJ6S3pvUWRtMVRTMUN0d1hycjBqUzdmOXJQc2RxaHViMlI0OWtRSTNqeXpkS19xLTN2ZXFHQkNVYnRsbWhITEpKenoyS2ZfUm56S0tfajNTY3BmckZhOEozMjExMkJfWkM4aXFMeTlHbzdUd2Z1VVRDTnNlVTd3VGgtQVdCclpoeUlDUGY3VWVfaGlndnlIa1k1bzNnRjRmdFJ1ZVpyS3N5d1NFMldvS0E0SmlZSUxuLXdKNjhPNlg2aU9YMW1rb0IzQS1VM2xSZXJkdjNRZ3gxcHFrb0w3bzZMZ0tSMGt1Rnk2eHBtalY2U3V3dGJFdE1YUE9YTWtmUlN2cnpsbUJlMjF2WlNGWTFvZ3R6Q3p3MndJWTZpTUx5Zmk4QzY0bFRoZ0xoQV9GekQxYWxXWnZYLXF0NERCSVpja3FiS1Z4NFZreWJXTkE1SW5PSHh1b1F6M29HV0dGQmU3UHBMWXY4MHF1dXhBdVFneV9Fd28zV0R4ZVhSZGpGSFBYR2lLdGxGWUNsa3U4Y1VlT3pKU0RxcDFIMWc2QnNmUnJ1M2JtUW9PeXF6UldOQ3J4STBVSndudU4tZlQ2NHNxMTdhVm9mSkM3dw?oc=5",
           "title": "التحالف: تعرض الرصيف البحري بميناء جازان لاعتداء حوثي - العربية"
         }
-      ]
+      ],
+      "image": "assets/news-illustrations/jazan.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي."
     },
     {
       "title": "التحالف: تعرض الرصيف البحري بميناء جازان لاعتداء حوثي - العربية",
@@ -56,13 +61,19 @@
       "summary": "الطيران لا يغادر سماء تعز.. تعرّف على خسائر الحوثيين من الغارات الجوية في أسبوع يمن مونيتور",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T22:27:37Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/taiz-air.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "\"فجر اليمن\" مستمرة.. والجيش ينفي قصف المدنيين ويتهم الحوثي بالتضليل - العربية",
@@ -72,13 +83,19 @@
       "summary": "\"فجر اليمن\" مستمرة.. والجيش ينفي قصف المدنيين ويتهم الحوثي بالتضليل العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T22:08:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/taiz-statement.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "فرنسا تفتح قنصليتها في بنغازي بعد إغلاق دام 42 عاماً - العربية",
@@ -104,13 +121,19 @@
       "summary": "مركز الملك سلمان يوزع 6,465 سلة غذائية في اليمن والسودان العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T20:49:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/ksrelief.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "حشود على حدود السودان وإثيوبيا.. هل تُفتح جبهة جديدة بين الجيش والدعم السريع؟ - الجزيرة نت",
@@ -152,13 +175,19 @@
       "summary": "سفير اليمن غير المقيم لدى جورجيا يبحث تعزيز التعاون مع وزارة الداخلية الجورجية قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T17:53:50Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/georgia.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "اليمن يشارك في المؤتمر العربي بشأن تنفيذ بيان عمّان وإعلان الدوحة للتنمية الاجتماعية",
@@ -168,8 +197,8 @@
       "summary": "أوردت وسائل إعلام يمنية مشاركة اليمن في المؤتمر العربي الدولي المعني بتنفيذ بيان عمّان وإعلان الدوحة السياسي للتنمية الاجتماعية. جُمعت الإحالات المتطابقة في خبر واحد، على أن تُستكمل التفاصيل من البيان الرسمي.",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T17:52:29Z",
       "event_date": "2026-12-20",
@@ -188,7 +217,12 @@
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRUREeGRMVUQ0YWRxYkJZY1RBTXZEVDFiVjIzcUdaNjY4eHhrN3k2M0Q2TE4tM1dwa1Y1aUptcjZ6MloyS0NZbk5ZU1VZcUxQZzFMdVBaMnNhS0VNbUxXMFZwczlqYUtqRU1NR0hKaVNnV1k1cU9OaWlNYTA1UVJsRDhWeXdOVnJkNzZSS0ZwT2huLXRiYWFwekQ3YjRtZm5PQW96dFMwMU45RzFIckJwaEFNSWRObW9wZ1o5WGY4bU1UcjBsRDJrYlk1bTJDUFN4SC1SRU85TEZJaGhEZDZXdEhNYUh0UDJZTFo3ZFFRTjJ4WVh5LUpoMEo1VEluUzdVaGVTd2lFR2txR3MyeTJ4QzFncWc0dkpuV2N1VDlxOXU4ZWJvcTdiRzdkSG9Jdkl2aVd0VVg5YV9lWWU3dkJn?oc=5",
           "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - قناة اليمن الفضائية"
         }
-      ]
+      ],
+      "image": "assets/news-illustrations/amman.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي."
     },
     {
       "title": "خلال أسبوع فقط.. الحوثيون ارتكبوا 1093 جريمة في تعز بحق المدنيين - العربية",
@@ -198,13 +232,19 @@
       "summary": "خلال أسبوع فقط.. الحوثيون ارتكبوا 1093 جريمة في تعز بحق المدنيين العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T17:35:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/taiz-rights.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - AdenTV",
@@ -232,8 +272,8 @@
       "summary": "نقلت قناتان يمنيتان إعلاناً للقوات المسلحة عن تنفيذ 1574 عملية استهداف وتحييد 298 من القيادات والعناصر الميدانية. الأرقام منسوبة إلى البيان العسكري وتحتاج إلى إسناد مباشر للبيان.",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T17:00:55Z",
       "event_date": "2026-12-20",
@@ -247,7 +287,12 @@
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPYzJvSEptQUF4a29VRm9oQUhyT21sakpIdFg3Ynl0X0xlMklPallTY1NKeGFBT0w1WW9uVVdZd1VXNFBiX0FSYTRxcDdmUnZvSmhUd191ck9pak9YWGdnaXhHN0tndEplZ21tenVGVHV0ZGFsdVFWYXdCMEdvSTdUM0ZteDdjRW1PbU9tNjJVbS1SQ3ZSMW1za3l4R3NaUWRhTG8wZkk3bXdpY1ZIcWwweEQ5dEpld0hXRVcweTM2V3BkUFZ1TF9tR05XRmszN3dtd25LV0hwR2JFS3NVVlVuLUJ6NnYxcDd1ZXRWc3F5ejhmV2l6MzZlUmd4d282OXpQdVl6cHdsdTVDcjlDTnB3UEFNWnUwWF9zbVpSLXBUTkFsZi1Ec0I2MXVmbFcxNzFpOWFxZ0tzaTFPRjdE?oc=5",
           "title": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية - قناة اليمن الفضائية"
         }
-      ]
+      ],
+      "image": "assets/news-illustrations/army-statement.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي."
     },
     {
       "title": "جبل صبر.. المدنيون في دائرة الخطر",
@@ -299,13 +344,19 @@
       "summary": "تقرير حقوقي: الحوثيون يجندون مهاجرين أفارقة ويستغلونهم في شبكات التهريب يمن مونيتور",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T16:38:55Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/migration.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون الزراعي والسمكي",
@@ -315,8 +366,8 @@
       "summary": "تناولت إحالتان إعلاميتان لقاء وزير الزراعة والري مع السفير الياباني وبحث التعاون في القطاعين الزراعي والسمكي؛ جُمعتا في خبر واحد.",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T16:11:58Z",
       "event_date": "2026-12-20",
@@ -330,7 +381,12 @@
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQTkVsRHBsbUJHVGlGeGFPenRUVjdnRnpQdEtNdkFuWWNSQU5XZTA2Qy1wLU9YZlBOdEphWmJ1aE5xYnNKSDhyZnBrR1I1dUVrRl80YWhGNEZieFRuLVVqcHlLLVZjMEVrYnZZRF9OQmdpMEpqbkRyZGprdVVSZElCVS1VT2pwSUN6TEwtLVFmWWpXTDhSNjhPUDlYcjZ1dENLb2Fsa3JRamlkRW1VS3ZQUGw5am52VUhleGswNkxsU0FBbUhGLTFZVUl1ZjZrTHliOUl4SHl2Q1dxeHdKVkVzMWNJVkEyWFFEWGJEVUJWVXE0X1pjakhfSzB5YzlHeWhvd2xhR3U2a19IU1hBT205R1VON0Y3bTJiaWJPNUpvc0RDSUwxQjdCME9LcTVISXVUanBXcFgwT28yZ3FoeTNr?oc=5",
           "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون في القطاعين الزراعي والسمكي - قناة اليمن الفضائية"
         }
-      ]
+      ],
+      "image": "assets/news-illustrations/agri.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي."
     },
     {
       "title": "تدشين مشروع تحسين إدارة المياه والري لتعزيز الاستدامة والكفاءة في اليمن - AdenTV",
@@ -340,13 +396,19 @@
       "summary": "تدشين مشروع تحسين إدارة المياه والري لتعزيز الاستدامة والكفاءة في اليمن AdenTV",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T15:57:22Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/water.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "القوات المسلحة: عملياتنا تستهدف الوسائل القتالية واللوجستية التي تمول حرب المليشيا على اليمنيين - AdenTV",
@@ -404,13 +466,19 @@
       "summary": "عدن.. تنظيم فعالية حول حماية حقوق النساء الباحثات عن المفقودين قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T14:55:53Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/missing-women.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "قبضة ترمب تتراخى.. الجمهوريون يكسرون حاجز الطاعة - الجزيرة نت",
@@ -454,13 +522,19 @@
       "summary": "\"مسام\" ينتزع 4,297 لغماً وذخيرة من اليمن خلال أسبوع العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T13:59:49Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/masam.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "وزير الصناعة يناقش ترتيبات إقامة المعارض الرمضانية في المحافظات المحررة - قناة اليمن الفضائية",
@@ -470,13 +544,19 @@
       "summary": "وزير الصناعة يناقش ترتيبات إقامة المعارض الرمضانية في المحافظات المحررة قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T13:57:41Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/industry.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "وزير التخطيط يناقش مخرجات التصنيف المرحلي المتكامل لانعدام الأمن الغذائي للفترة 2026-2027 - قناة اليمن الفضائية",
@@ -486,13 +566,19 @@
       "summary": "وزير التخطيط يناقش مخرجات التصنيف المرحلي المتكامل لانعدام الأمن الغذائي للفترة 2026-2027 قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T13:51:45Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/planning.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "منظمة رصد: أكثر من مليون حركة وصول لمهاجرين أفارقة إلى اليمن والحوثيون يستغلون بعضهم في التهريب والتجنيد العسكري - قناة اليمن الفضائية",
@@ -518,13 +604,19 @@
       "summary": "اختتام امتحانات البورد العربي في الجراحة العامة بعدن https://www.sabanew.net/",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T12:54:41Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/board.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "برنامج تدريبي يستهدف 45 امرأة لتعزيز قدراتهن القيادية والتمكين المجتمعي - www.sabanew.net",
@@ -534,13 +626,19 @@
       "summary": "برنامج تدريبي يستهدف 45 امرأة لتعزيز قدراتهن القيادية والتمكين المجتمعي www.sabanew.net",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T12:49:50Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/women-training.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
+      "editorial_status": "edited_pending_final_review"
     },
     {
       "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون في القطاعين الزراعي والسمكي - قناة اليمن الفضائية",
