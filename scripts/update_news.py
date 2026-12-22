@@ -16,6 +16,7 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FEED = ROOT / "news.json"
 WINDOW = dt.timedelta(hours=48)
+MAX_RESOLUTIONS_PER_RUN = 24
 SOURCES = {
     "العاصمة أونلاين": "al-aseema.com",
     "سهيل": "suhail.net",
@@ -26,6 +27,20 @@ SOURCES = {
     "يمن مونيتور": "yemenmonitor.com",
     "مأرب برس": "marebpress.net",
     "وكالة الأنباء اليمنية سبأ": "sabanew.net",
+    "الصحوة نت": "alsahwa-yemen.net",
+    "المصدر أونلاين": "almasdaronline.com",
+    "سوث24": "south24.net",
+    "الحدث": "alhadath.net",
+    "بلقيس": "belqees.net",
+    "يمن شباب": "yemenshabab.net",
+    "رؤية الإخبارية": "roayahnews.com",
+    "الأناضول": "aa.com.tr",
+    "رويترز": "reuters.com",
+    "أسوشيتد برس": "apnews.com",
+    "اليونيسف": "unicef.org",
+    "المنظمة الدولية للهجرة": "iom.int",
+    "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية": "unocha.org",
+    "وكالة الأنباء السعودية": "spa.gov.sa",
 }
 
 YEMEN_RELEVANCE_TERMS = (
@@ -54,10 +69,10 @@ def plain_text(value):
         return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
 def fetch_source(label, domain, now):
-    query = urllib.parse.quote(f"site:{domain} اليمن when:2d")
+    query = urllib.parse.quote(f"site:{domain} (اليمن OR Yemen) when:2d")
     url = f"https://news.google.com/rss/search?q={query}&hl=ar&gl=YE&ceid=YE:ar"
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"})
-    with urllib.request.urlopen(request, timeout=18) as response:
+    with urllib.request.urlopen(request, timeout=8) as response:
         raw = response.read(1_500_000)
     root = ET.fromstring(raw)
     found = []
@@ -87,12 +102,14 @@ def fetch_source(label, domain, now):
             "source_url": link,
             "source": publisher or label,
             "summary": description[:700],
-            "section": "newsletter",
+            "section": "discovery",
             "category": "مستجدات",
             "status": "pending_image",
             "publication_gate": "awaiting_licensed_image_and_credit",
             "verification": "attributed",
             "published_at": published.isoformat().replace("+00:00", "Z"),
+            "source_published_at": published.isoformat().replace("+00:00", "Z"),
+            "discovered_at": now.isoformat().replace("+00:00", "Z"),
             "event_date": published.date().isoformat(),
             "date_precision": "day",
             "feed_origin": "google-news-rss",
@@ -106,7 +123,7 @@ def resolve_article_url(url):
         headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"},
     )
     try:
-        with urllib.request.urlopen(request, timeout=12) as response:
+        with urllib.request.urlopen(request, timeout=8) as response:
             final_url = response.geturl()
         parsed = urllib.parse.urlparse(final_url)
         host = (parsed.hostname or "").lower()
@@ -201,6 +218,9 @@ def main():
 
     added = 0
     for item in sorted(discovered, key=lambda x: x["published_at"], reverse=True):
+        if added >= MAX_RESOLUTIONS_PER_RUN:
+            print(f"Resolution cap reached ({MAX_RESOLUTIONS_PER_RUN}); remaining candidates will be retried on the next scheduled run.")
+            break
         title_key = re.sub(r"\W+", "", item["title"].casefold())
         if title_key in seen_titles or item["url"] in seen_urls:
             continue
