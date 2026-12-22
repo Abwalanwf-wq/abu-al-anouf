@@ -4,6 +4,8 @@ on:
     - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - "scripts/update_news.py"
       - ".github/workflows/update-news.yml"
@@ -23,6 +25,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate importer syntax
+        run: python -m py_compile scripts/update_news.py
       - name: Collect and safely merge recent headlines
         run: python scripts/update_news.py
       - name: Commit live feed when changed
