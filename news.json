@@ -1,11 +1,11 @@
 {
   "items": [
     {
-      "title": "الحوثيون يهاجمون رصيفاً بحرياً في ميناء بمدينة جازان - يمن مونيتور",
+      "title": "مقذوف يستهدف رصيف ميناء جازان ويوقع قتيلاً ومصابين",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50djZmYVRyYmQ5eDNaeFZuTmFBU2pzUFRXMXZ6bzI2a3RHNW5kTVQ5dk12dFdBTTB6M2h2Y05JM3FiQ0RiVmlXV294LVZONlRiMDdfVk1WVVpMd09NLTNKZXFqV3MyVDBLclJFa1ZiYnd2QQ?oc=5",
       "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50djZmYVRyYmQ5eDNaeFZuTmFBU2pzUFRXMXZ6bzI2a3RHNW5kTVQ5dk12dFdBTTB6M2h2Y05JM3FiQ0RiVmlXV294LVZONlRiMDdfVk1WVVpMd09NLTNKZXFqV3MyVDBLclJFa1ZiYnd2QQ?oc=5",
       "source": "يمن مونيتور",
-      "summary": "الحوثيون يهاجمون رصيفاً بحرياً في ميناء بمدينة جازان يمن مونيتور",
+      "summary": "أفادت السلطات السعودية بمقتل عامل وإصابة اثنين إثر سقوط مقذوف على رصيف ميناء جازان، فيما نسب التحالف الهجوم إلى الحوثيين. وتعرض المادة الروايتين مع الفصل بين بيان وزارة الطاقة وموقف التحالف.",
       "section": "newsletter",
       "category": "مستجدات",
       "status": "pending_image",
@@ -14,7 +14,21 @@
       "published_at": "2026-12-21T00:56:15Z",
       "event_date": "2026-12-21",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "body": "قالت وكالة الأنباء السعودية، نقلاً عن مسؤول في وزارة الطاقة، إن مقذوفاً أصاب رصيفاً في ميناء جازان يوم 21 ديسمبر 2026، ما أدى إلى وفاة عامل وإصابة اثنين واندلاع حريق تمت السيطرة عليه دون تعطيل عمليات الميناء. ولم تحدد وزارة الطاقة الجهة المسؤولة، بينما أعلن التحالف أن الهجوم نُسب إلى الحوثيين. وتبقى نسبة المسؤولية منسوبة إلى التحالف، لا إلى بيان وزارة الطاقة. جُمعت إحالتا يمن مونيتور والعربية في مادة واحدة، مع إضافة تغطية رويترز.",
+      "editorial_status": "edited_pending_image",
+      "related_sources": [
+        {
+          "source": "رويترز",
+          "url": "https://www.reuters.com/world/saudi-arabia-says-one-killed-two-wounded-attack-jazan-port-2026-12-21/",
+          "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port"
+        },
+        {
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQZkE3bDA3S1Y4aFZBTzhiT1kzRzdfbFZsdmVKN05kYkc2UU1ETTNIMGY3RkZHS3FaaEFlTVZFR2VIZDVNY2VGaTNfeGpldEg4cWdiUUxMQy1vc1U3azR5aThXa0RlOWZFUjdoYW93bDRUcHNEa1JSM0hXX1RnUENrbDJhRHVYNnZIeGxJOUkxTWszdzN4bnMzUlNGa2V6VGJhelNtMGNndkxTY29TZGE3emdMYnA2M1lDdzBENmI5QmlKbWNILVlEbTdYLTBQVnBOZzZDN0gzZ0FIR0JxanA4RFNZTmtKdmdkSHBhNjFURnJKUUxHLXlGQ29xdVhQV19HNUNHSUZpa0RNazNxakp3RUV1QUQ4U0kyVW1iWmhDX05XdFkxbFlRUDZENWtqSDNhd1dOaUFidjVyRHJIZDJ2WjBYYmIyLWtWdWtZM3U0ZTRBdl9EVUZudDBEdnM5RkU0R25pWDJrTUdFZHo2Ym9sYk5iR1JabWVsaVA1RXdpNk8zOGdCOHcyTUFsX2tBMlFKYS16ZVNBNmM5cFlzZmtaYUFfN1Fmczl5bmtWQVhrSjdnanZKd3JJdVNYbXc3eDA0LVk1YTdXcnpual9HUlow0gHUA0FVX3lxTE9FdjhzdlJndnJ6S3pvUWRtMVRTMUN0d1hycjBqUzdmOXJQc2RxaHViMlI0OWtRSTNqeXpkS19xLTN2ZXFHQkNVYnRsbWhITEpKenoyS2ZfUm56S0tfajNTY3BmckZhOEozMjExMkJfWkM4aXFMeTlHbzdUd2Z1VVRDTnNlVTd3VGgtQVdCclpoeUlDUGY3VWVfaGlndnlIa1k1bzNnRjRmdFJ1ZVpyS3N5d1NFMldvS0E0SmlZSUxuLXdKNjhPNlg2aU9YMW1rb0IzQS1VM2xSZXJkdjNRZ3gxcHFrb0w3bzZMZ0tSMGt1Rnk2eHBtalY2U3V3dGJFdE1YUE9YTWtmUlN2cnpsbUJlMjF2WlNGWTFvZ3R6Q3p3MndJWTZpTUx5Zmk4QzY0bFRoZ0xoQV9GekQxYWxXWnZYLXF0NERCSVpja3FiS1Z4NFZreWJXTkE1SW5PSHh1b1F6M29HV0dGQmU3UHBMWXY4MHF1dXhBdVFneV9Fd28zV0R4ZVhSZGpGSFBYR2lLdGxGWUNsa3U4Y1VlT3pKU0RxcDFIMWc2QnNmUnJ1M2JtUW9PeXF6UldOQ3J4STBVSndudU4tZlQ2NHNxMTdhVm9mSkM3dw?oc=5",
+          "title": "التحالف: تعرض الرصيف البحري بميناء جازان لاعتداء حوثي - العربية"
+        }
+      ]
     },
     {
       "title": "التحالف: تعرض الرصيف البحري بميناء جازان لاعتداء حوثي - العربية",
@@ -24,13 +38,15 @@
       "summary": "التحالف: تعرض الرصيف البحري بميناء جازان لاعتداء حوثي العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T23:35:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMickFVX3lxTE50djZmYVRyYmQ5eDNaeFZuTmFBU2pzUFRXMXZ6bzI2a3RHNW5kTVQ5dk12dFdBTTB6M2h2Y05JM3FiQ0RiVmlXV294LVZONlRiMDdfVk1WVVpMd09NLTNKZXFqV3MyVDBLclJFa1ZiYnd2QQ?oc=5",
+      "editorial_note": "دُمجت هذه الإحالة مع الخبر الأساسي لتعدد المصادر وتطابق الحدث؛ لا تُنشر مادة مستقلة."
     },
     {
       "title": "الطيران لا يغادر سماء تعز.. تعرّف على خسائر الحوثيين من الغارات الجوية في أسبوع - يمن مونيتور",
@@ -145,11 +161,11 @@
       "feed_origin": "google-news-rss"
     },
     {
-      "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - www.sabanew.net",
+      "title": "اليمن يشارك في المؤتمر العربي بشأن تنفيذ بيان عمّان وإعلان الدوحة للتنمية الاجتماعية",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbTg1TVpDNVJxZjREQWJCWTJjZnJxTnJhdmF4bndmOGtPUHRjR1ZyakkwZThpTktNb1dDa25jNXlrczM2b2R4Z3ZuV1ROQlNk?oc=5",
       "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbTg1TVpDNVJxZjREQWJCWTJjZnJxTnJhdmF4bndmOGtPUHRjR1ZyakkwZThpTktNb1dDa25jNXlrczM2b2R4Z3ZuV1ROQlNk?oc=5",
       "source": "www.sabanew.net",
-      "summary": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية www.sabanew.net",
+      "summary": "أوردت وسائل إعلام يمنية مشاركة اليمن في المؤتمر العربي الدولي المعني بتنفيذ بيان عمّان وإعلان الدوحة السياسي للتنمية الاجتماعية. جُمعت الإحالات المتطابقة في خبر واحد، على أن تُستكمل التفاصيل من البيان الرسمي.",
       "section": "newsletter",
       "category": "مستجدات",
       "status": "pending_image",
@@ -158,7 +174,21 @@
       "published_at": "2026-12-20T17:52:29Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "body": "أفادت وكالة الأنباء اليمنية ووسائل إعلام يمنية بمشاركة اليمن في المؤتمر العربي الدولي المعني بتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية. وتُعرض المشاركة في خبر موحد بدلاً من تكرارها بحسب كل ناقل، مع اعتماد نص البيان الرسمي وتفاصيل الوفد ومحاور المؤتمر بعد مراجعة المصدر الحكومي الأصلي.",
+      "editorial_status": "edited_pending_image",
+      "related_sources": [
+        {
+          "source": "AdenTV",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNTzFRQzhYdFJxWGt0NHd0ZzduMVJZMHZqNkJ6TEd2endnRTlua2Z4eVptN2FRVnh1MmdnZF9Gd1FJY0RnYzVldlFQdjRzM1pUZ0JibWwzc3FqQm1lRkxMSW8wd3U4UEhiSThoeUFPelRhQkNGTFRuR2JwZ04zLWhKUkI2SURCcXV1YUNfbUl1U3FmZmxxZklCakFvc0YyV0hHYXJHdHZhekQ3N2hOSENVbXY3NjFpU1E5ZS0wcE1YYXF1eDY0bWhqQzVhZGFpRWRmelh6NlUzVldvbkxMTjA5NDhTdzlHZlhUTklldFhNMUdBWF93R3o4U2l4aEVLS1B0ZnBpNkRzNEwxbk9XVWk2aWpXa0psMDFNREEyRFlfcS1qX3hfTmw1UnM3b2RnTWtaM242MUZoYlNKc0E2cTdFXy0wcE5Wa3FWVTl2Szd5NA?oc=5",
+          "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - AdenTV"
+        },
+        {
+          "source": "قناة اليمن الفضائية",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRUREeGRMVUQ0YWRxYkJZY1RBTXZEVDFiVjIzcUdaNjY4eHhrN3k2M0Q2TE4tM1dwa1Y1aUptcjZ6MloyS0NZbk5ZU1VZcUxQZzFMdVBaMnNhS0VNbUxXMFZwczlqYUtqRU1NR0hKaVNnV1k1cU9OaWlNYTA1UVJsRDhWeXdOVnJkNzZSS0ZwT2huLXRiYWFwekQ3YjRtZm5PQW96dFMwMU45RzFIckJwaEFNSWRObW9wZ1o5WGY4bU1UcjBsRDJrYlk1bTJDUFN4SC1SRU85TEZJaGhEZDZXdEhNYUh0UDJZTFo3ZFFRTjJ4WVh5LUpoMEo1VEluUzdVaGVTd2lFR2txR3MyeTJ4QzFncWc0dkpuV2N1VDlxOXU4ZWJvcTdiRzdkSG9Jdkl2aVd0VVg5YV9lWWU3dkJn?oc=5",
+          "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - قناة اليمن الفضائية"
+        }
+      ]
     },
     {
       "title": "خلال أسبوع فقط.. الحوثيون ارتكبوا 1093 جريمة في تعز بحق المدنيين - العربية",
@@ -184,20 +214,22 @@
       "summary": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية AdenTV",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T17:03:32Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbTg1TVpDNVJxZjREQWJCWTJjZnJxTnJhdmF4bndmOGtPUHRjR1ZyakkwZThpTktNb1dDa25jNXlrczM2b2R4Z3ZuV1ROQlNk?oc=5",
+      "editorial_note": "دُمجت هذه الإحالة مع الخبر الأساسي لتعدد المصادر وتطابق الحدث؛ لا تُنشر مادة مستقلة."
     },
     {
-      "title": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية - AdenTV",
+      "title": "القوات المسلحة تعلن تنفيذ 1574 عملية ضد مواقع الحوثيين وتحييد 298 عنصراً",
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPR202RlJ4OXBrN2xyMHZFRE1PTnE5YVBZdjgtdzNISXAtWUxsX0RLdy15ZjVuQnhoVWxtcXIzSkdsck9Eam85Q09ZM196UlBPeUJJVjZBeUhyUkJSam0wWFRTNHhLWFFFcE4xcEhJNHhLUTREbXpleU91cU9EZDVYeHAxTnRBSU4wRXBrelc2SUsxbS1KbllxUHplbGh4UE1KNEVxZzZRSFBpeTktZGMxdlUwNjhMcXYxa3BBdnlwazVZa1BZZDZyT25RWUg1VFk2TDVhNkdFZExPLVc2blRmUnkyVXNqemo4bmtCNHBjOVFDTEpWMl9IbmJqZGx2T0EwaVNhSUVoQ09PaDNRNVJ1Um1qb250UVl3UnhYaXQtVmFhc01iZ2lfNFpXbHdMRHNFcWppUVJ0Z29NMVBXYXhMZ281TUxCNW9Hd1BfVg?oc=5",
       "source_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPR202RlJ4OXBrN2xyMHZFRE1PTnE5YVBZdjgtdzNISXAtWUxsX0RLdy15ZjVuQnhoVWxtcXIzSkdsck9Eam85Q09ZM196UlBPeUJJVjZBeUhyUkJSam0wWFRTNHhLWFFFcE4xcEhJNHhLUTREbXpleU91cU9EZDVYeHAxTnRBSU4wRXBrelc2SUsxbS1KbllxUHplbGh4UE1KNEVxZzZRSFBpeTktZGMxdlUwNjhMcXYxa3BBdnlwazVZa1BZZDZyT25RWUg1VFk2TDVhNkdFZExPLVc2blRmUnkyVXNqemo4bmtCNHBjOVFDTEpWMl9IbmJqZGx2T0EwaVNhSUVoQ09PaDNRNVJ1Um1qb250UVl3UnhYaXQtVmFhc01iZ2lfNFpXbHdMRHNFcWppUVJ0Z29NMVBXYXhMZ281TUxCNW9Hd1BfVg?oc=5",
       "source": "AdenTV",
-      "summary": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية AdenTV",
+      "summary": "نقلت قناتان يمنيتان إعلاناً للقوات المسلحة عن تنفيذ 1574 عملية استهداف وتحييد 298 من القيادات والعناصر الميدانية. الأرقام منسوبة إلى البيان العسكري وتحتاج إلى إسناد مباشر للبيان.",
       "section": "newsletter",
       "category": "مستجدات",
       "status": "pending_image",
@@ -206,7 +238,16 @@
       "published_at": "2026-12-20T17:00:55Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "body": "أعلنت القوات المسلحة، وفق ما نقلته قناتا AdenTV وقناة اليمن الفضائية، تنفيذ 1574 عملية استهداف ضد مواقع وتجمعات الحوثيين، وقالت إنها حيدت 298 من القيادات والعناصر الميدانية. وتُنسب الأرقام إلى البيان العسكري المعلن، ولا تُقدّم بوصفها حصيلة تحقق مستقل. يلزم إرفاق نص البيان الأصلي أو رابطه المباشر قبل اعتماد النشر.",
+      "editorial_status": "edited_pending_image",
+      "related_sources": [
+        {
+          "source": "قناة اليمن الفضائية",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPYzJvSEptQUF4a29VRm9oQUhyT21sakpIdFg3Ynl0X0xlMklPallTY1NKeGFBT0w1WW9uVVdZd1VXNFBiX0FSYTRxcDdmUnZvSmhUd191ck9pak9YWGdnaXhHN0tndEplZ21tenVGVHV0ZGFsdVFWYXdCMEdvSTdUM0ZteDdjRW1PbU9tNjJVbS1SQ3ZSMW1za3l4R3NaUWRhTG8wZkk3bXdpY1ZIcWwweEQ5dEpld0hXRVcweTM2V3BkUFZ1TF9tR05XRmszN3dtd25LV0hwR2JFS3NVVlVuLUJ6NnYxcDd1ZXRWc3F5ejhmV2l6MzZlUmd4d282OXpQdVl6cHdsdTVDcjlDTnB3UEFNWnUwWF9zbVpSLXBUTkFsZi1Ec0I2MXVmbFcxNzFpOWFxZ0tzaTFPRjdE?oc=5",
+          "title": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية - قناة اليمن الفضائية"
+        }
+      ]
     },
     {
       "title": "جبل صبر.. المدنيون في دائرة الخطر",
@@ -240,13 +281,15 @@
       "summary": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T16:48:21Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbTg1TVpDNVJxZjREQWJCWTJjZnJxTnJhdmF4bndmOGtPUHRjR1ZyakkwZThpTktNb1dDa25jNXlrczM2b2R4Z3ZuV1ROQlNk?oc=5",
+      "editorial_note": "دُمجت هذه الإحالة مع الخبر الأساسي لتعدد المصادر وتطابق الحدث؛ لا تُنشر مادة مستقلة."
     },
     {
       "title": "تقرير حقوقي: الحوثيون يجندون مهاجرين أفارقة ويستغلونهم في شبكات التهريب - يمن مونيتور",
@@ -265,11 +308,11 @@
       "feed_origin": "google-news-rss"
     },
     {
-      "title": "الوزير السقطري يبحث مع السفير الياباني تعزيز التعاون المشترك في القطاعين الزراعي والسمكي - AdenTV",
+      "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون الزراعي والسمكي",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRS1DQkhQcVFlYXZFY2V5dzBBcHFfTWs3R2RGakk1ZEZsdUdVVzlZYXZ0UEhWLVBtbmZ0U2h5bWVLLXFZX2dwdFF3aVE2ajhMMHR2U3c4ZTNNRXN0cFd6a2hsRG5ad2NyQk4yeDFlSzRxZ0hPYXpuelp4OXZFRXJwWDlPb3ZFOFl6RF96T0d1aENUblc5Ukl0S05UNGZ3QWtEMGZELXVfa3BOV3A5UkFqQkh3a05HTXV0T0hIQy1ZU3Z3cmV2TWtka0xQek9adFY2TkNZTVBTV0ZuRmtQbEVqQnE2Yzd5cU1QQ1pLTHdKMVZMNk5RcjZMOUVmUHpSY3BvLS1WLXA3VzhvSWtTVEFPVzRtR3FiaFlSUjE1MVAzR3cyNkhXdHF6ejJZRktJc3plTFhmVmxrX2ZPcUF3RDZEUXFWeEU0SzBuakJXM0ttSGQ?oc=5",
       "source_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRS1DQkhQcVFlYXZFY2V5dzBBcHFfTWs3R2RGakk1ZEZsdUdVVzlZYXZ0UEhWLVBtbmZ0U2h5bWVLLXFZX2dwdFF3aVE2ajhMMHR2U3c4ZTNNRXN0cFd6a2hsRG5ad2NyQk4yeDFlSzRxZ0hPYXpuelp4OXZFRXJwWDlPb3ZFOFl6RF96T0d1aENUblc5Ukl0S05UNGZ3QWtEMGZELXVfa3BOV3A5UkFqQkh3a05HTXV0T0hIQy1ZU3Z3cmV2TWtka0xQek9adFY2TkNZTVBTV0ZuRmtQbEVqQnE2Yzd5cU1QQ1pLTHdKMVZMNk5RcjZMOUVmUHpSY3BvLS1WLXA3VzhvSWtTVEFPVzRtR3FiaFlSUjE1MVAzR3cyNkhXdHF6ejJZRktJc3plTFhmVmxrX2ZPcUF3RDZEUXFWeEU0SzBuakJXM0ttSGQ?oc=5",
       "source": "AdenTV",
-      "summary": "الوزير السقطري يبحث مع السفير الياباني تعزيز التعاون المشترك في القطاعين الزراعي والسمكي AdenTV",
+      "summary": "تناولت إحالتان إعلاميتان لقاء وزير الزراعة والري مع السفير الياباني وبحث التعاون في القطاعين الزراعي والسمكي؛ جُمعتا في خبر واحد.",
       "section": "newsletter",
       "category": "مستجدات",
       "status": "pending_image",
@@ -278,7 +321,16 @@
       "published_at": "2026-12-20T16:11:58Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "body": "بحث وزير الزراعة والري مع السفير الياباني سبل تعزيز التعاون المشترك في القطاعين الزراعي والسمكي، وفق ما أوردته قناتا AdenTV وقناة اليمن الفضائية. ويُستكمل الخبر بتفاصيل اللقاء والاتفاقات أو البرامج التي تناولها البيان الرسمي، دون إضافة نتائج لم ترد في المصدر.",
+      "editorial_status": "edited_pending_image",
+      "related_sources": [
+        {
+          "source": "قناة اليمن الفضائية",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQTkVsRHBsbUJHVGlGeGFPenRUVjdnRnpQdEtNdkFuWWNSQU5XZTA2Qy1wLU9YZlBOdEphWmJ1aE5xYnNKSDhyZnBrR1I1dUVrRl80YWhGNEZieFRuLVVqcHlLLVZjMEVrYnZZRF9OQmdpMEpqbkRyZGprdVVSZElCVS1VT2pwSUN6TEwtLVFmWWpXTDhSNjhPUDlYcjZ1dENLb2Fsa3JRamlkRW1VS3ZQUGw5am52VUhleGswNkxsU0FBbUhGLTFZVUl1ZjZrTHliOUl4SHl2Q1dxeHdKVkVzMWNJVkEyWFFEWGJEVUJWVXE0X1pjakhfSzB5YzlHeWhvd2xhR3U2a19IU1hBT205R1VON0Y3bTJiaWJPNUpvc0RDSUwxQjdCME9LcTVISXVUanBXcFgwT28yZ3FoeTNr?oc=5",
+          "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون في القطاعين الزراعي والسمكي - قناة اليمن الفضائية"
+        }
+      ]
     },
     {
       "title": "تدشين مشروع تحسين إدارة المياه والري لتعزيز الاستدامة والكفاءة في اليمن - AdenTV",
@@ -384,13 +436,15 @@
       "summary": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T14:48:54Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPR202RlJ4OXBrN2xyMHZFRE1PTnE5YVBZdjgtdzNISXAtWUxsX0RLdy15ZjVuQnhoVWxtcXIzSkdsck9Eam85Q09ZM196UlBPeUJJVjZBeUhyUkJSam0wWFRTNHhLWFFFcE4xcEhJNHhLUTREbXpleU91cU9EZDVYeHAxTnRBSU4wRXBrelc2SUsxbS1KbllxUHplbGh4UE1KNEVxZzZRSFBpeTktZGMxdlUwNjhMcXYxa3BBdnlwazVZa1BZZDZyT25RWUg1VFk2TDVhNkdFZExPLVc2blRmUnkyVXNqemo4bmtCNHBjOVFDTEpWMl9IbmJqZGx2T0EwaVNhSUVoQ09PaDNRNVJ1Um1qb250UVl3UnhYaXQtVmFhc01iZ2lfNFpXbHdMRHNFcWppUVJ0Z29NMVBXYXhMZ281TUxCNW9Hd1BfVg?oc=5",
+      "editorial_note": "دُمجت هذه الإحالة مع الخبر الأساسي لتعدد المصادر وتطابق الحدث؛ لا تُنشر مادة مستقلة."
     },
     {
       "title": "\"مسام\" ينتزع 4,297 لغماً وذخيرة من اليمن خلال أسبوع - العربية",
@@ -496,13 +550,15 @@
       "summary": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون في القطاعين الزراعي والسمكي قناة اليمن الفضائية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T12:23:48Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRS1DQkhQcVFlYXZFY2V5dzBBcHFfTWs3R2RGakk1ZEZsdUdVVzlZYXZ0UEhWLVBtbmZ0U2h5bWVLLXFZX2dwdFF3aVE2ajhMMHR2U3c4ZTNNRXN0cFd6a2hsRG5ad2NyQk4yeDFlSzRxZ0hPYXpuelp4OXZFRXJwWDlPb3ZFOFl6RF96T0d1aENUblc5Ukl0S05UNGZ3QWtEMGZELXVfa3BOV3A5UkFqQkh3a05HTXV0T0hIQy1ZU3Z3cmV2TWtka0xQek9adFY2TkNZTVBTV0ZuRmtQbEVqQnE2Yzd5cU1QQ1pLTHdKMVZMNk5RcjZMOUVmUHpSY3BvLS1WLXA3VzhvSWtTVEFPVzRtR3FiaFlSUjE1MVAzR3cyNkhXdHF6ejJZRktJc3plTFhmVmxrX2ZPcUF3RDZEUXFWeEU0SzBuakJXM0ttSGQ?oc=5",
+      "editorial_note": "دُمجت هذه الإحالة مع الخبر الأساسي لتعدد المصادر وتطابق الحدث؛ لا تُنشر مادة مستقلة."
     },
     {
       "title": "تقارير عن غارات على صنعاء والحديدة.. وحصيلة أولية منسوبة إلى إعلام الحوثيين",
