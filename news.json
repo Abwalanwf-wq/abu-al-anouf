@@ -149,7 +149,8 @@
       "image_type": "editorial_illustration",
       "image_status": "illustration_ready",
       "image_note": "رسم توضيحي تحريري أصلي عن حصار تعز والدعوة الأوروبية لرفع القيود؛ لا يصور واقعة فوتوغرافية أو اجتماعاً فعلياً.",
-      "image_credit": "رسم توضيحي تحريري من إنتاج شبكة أبو الأنوف الإعلامية؛ المعلومات منسوبة إلى بيان الاتحاد الأوروبي المنشور عبر وكالة سبأ."
+      "image_credit": "رسم توضيحي تحريري من إنتاج شبكة أبو الأنوف الإعلامية؛ المعلومات منسوبة إلى بيان الاتحاد الأوروبي المنشور عبر وكالة سبأ.",
+      "social_image": "https://abwalanwf-wq.github.io/abu-al-anouf/assets/news-illustrations/eu-taiz-siege-20261223.jpg"
     },
     {
       "title": "وزيرة الخارجية اليمنية تبحث مع لافروف التصعيد وأمن الملاحة وملف حصار تعز",
@@ -3619,10 +3620,11 @@
       "image_type": "editorial_illustration",
       "image_status": "illustration_ready",
       "image_note": "رسم معلوماتي أصلي يعرض أرقام CIMP الواردة في البيان المشترك؛ لا يصور ضحايا أو وقائع ميدانية فوتوغرافياً.",
-      "image_credit": "رسم معلوماتي توضيحي من إنتاج شبكة أبو الأنوف الإعلامية اعتماداً على بيانات CIMP كما أوردها بيان 18 منظمة إنسانية."
+      "image_credit": "رسم معلوماتي توضيحي من إنتاج شبكة أبو الأنوف الإعلامية اعتماداً على بيانات CIMP كما أوردها بيان 18 منظمة إنسانية.",
+      "social_image": "https://abwalanwf-wq.github.io/abu-al-anouf/assets/news-illustrations/yemen-civilian-casualties-cimp-20261223.jpg"
     }
   ],
-  "updated_at": "2026-12-22T23:17:00Z",
+  "updated_at": "2026-12-22T23:26:17Z",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
