@@ -9,13 +9,30 @@ on:
     paths:
       - "scripts/update_news.py"
       - ".github/workflows/update-news.yml"
+  pull_request:
+    paths:
+      - "scripts/update_news.py"
+      - ".github/workflows/update-news.yml"
 permissions:
   contents: write
 concurrency:
   group: main-branch-writes
   cancel-in-progress: false
 jobs:
+  validate-importer:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate importer syntax
+        run: python -m py_compile scripts/update_news.py
   update-live-news:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
