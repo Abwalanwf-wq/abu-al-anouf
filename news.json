@@ -44,7 +44,7 @@
       "section": "newsletter",
       "category": "حقوق وحريات",
       "status": "published",
-      "publication_gate": "published_attributed_no_image",
+      "publication_gate": "published_attributed_editorial_illustration",
       "verification": "attributed",
       "published_at": "2026-12-22T13:17:00Z",
       "event_date": "2026-12-22",
@@ -57,11 +57,13 @@
           "title": "الخارجية الليبية تدين انتهاكات بحق مدنيين في تعز اليمنية"
         }
       ],
-      "image_type": "none",
-      "image_status": "not_available",
-      "image_note": "لم يُعثر ضمن المصادر المفحوصة على صورة أصلية مناسبة مرتبطة ببيان الخارجية الليبية؛ نُشرت المادة نصياً دون استخدام صورة غير موثقة.",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "رسم توضيحي تحريري عن بيان الإدانة الليبي؛ ليس صورة فوتوغرافية لقرية دُبّة أو للوقائع المبلغ عنها.",
       "editorial_status": "published_attributed",
-      "verification_note": "المؤكد هنا صدور موقف إدانة عن الخارجية الليبية كما نقلته منصتان؛ أما الوقائع الميدانية والمسؤولية عنها فتظل منسوبة إلى الجهات التي أوردتها."
+      "verification_note": "المؤكد هنا صدور موقف إدانة عن الخارجية الليبية كما نقلته منصتان؛ أما الوقائع الميدانية والمسؤولية عنها فتظل منسوبة إلى الجهات التي أوردتها.",
+      "image": "assets/news-illustrations/libya-taiz-dubba-20261222.svg",
+      "image_credit": "رسم معلوماتي تحريري من إنتاج شبكة أبو الأنوف الإعلامية؛ لا يمثل صورة ميدانية للواقعة."
     },
     {
       "title": "وزيرة الخارجية اليمنية تبحث مع لافروف التصعيد وأمن الملاحة وملف حصار تعز",
@@ -72,7 +74,7 @@
       "section": "newsletter",
       "category": "سياسة ودبلوماسية",
       "status": "published",
-      "publication_gate": "published_attributed_no_image",
+      "publication_gate": "published_attributed_editorial_illustration",
       "verification": "attributed",
       "published_at": "2026-12-22T17:54:00Z",
       "event_date": "2026-12-22",
@@ -85,11 +87,13 @@
           "title": "وزيرة الخارجية تصل موسكو للمشاركة في منتدى التعاون العربي الروسي"
         }
       ],
-      "image_type": "none",
-      "image_status": "not_available",
-      "image_note": "لم تتوفر في المصادر التي فُحصت صورة أصلية مؤكدة لاجتماع الزوبة ولافروف؛ نُشرت المادة نصياً دون استخدام صورة أرشيفية قد توهم بأنها توثيق للاجتماع.",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "رسم توضيحي تحريري يرمز إلى المباحثات اليمنية الروسية؛ ليس صورة فوتوغرافية لاجتماع الزوبة ولافروف.",
       "editorial_status": "published_attributed",
-      "verification_note": "وصول الوزيرة إلى موسكو ومشاركتها في المنتدى مؤكدان ببيان سبأ؛ تفاصيل الاجتماع والمواقف المنقولة منسوبة إلى تقرير منصة الهدهد."
+      "verification_note": "وصول الوزيرة إلى موسكو ومشاركتها في المنتدى مؤكدان ببيان سبأ؛ تفاصيل الاجتماع والمواقف المنقولة منسوبة إلى تقرير منصة الهدهد.",
+      "image": "assets/news-illustrations/yemen-russia-moscow-talks-20261222.svg",
+      "image_credit": "رسم توضيحي تحريري من إنتاج شبكة أبو الأنوف الإعلامية؛ لا يصور اجتماعاً فعلياً."
     },
     {
       "title": "مقذوف يستهدف رصيف ميناء جازان ويوقع قتيلاً ومصابين",
