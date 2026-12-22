@@ -4,6 +4,12 @@ on:
     - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_news.py"
+      - ".github/workflows/update-news.yml"
+  pull_request:
     paths:
       - "scripts/update_news.py"
       - ".github/workflows/update-news.yml"
@@ -13,9 +19,9 @@ concurrency:
   group: main-branch-writes
   cancel-in-progress: false
 jobs:
-  update-live-news:
+  validate-importer:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -23,6 +29,21 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate importer syntax
+        run: python -m py_compile scripts/update_news.py
+  update-live-news:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate importer syntax
+        run: python -m py_compile scripts/update_news.py
       - name: Collect and safely merge recent headlines
         run: python scripts/update_news.py
       - name: Commit live feed when changed

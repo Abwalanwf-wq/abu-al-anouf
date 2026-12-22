@@ -8,6 +8,7 @@ import html
 import json
 import pathlib
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -16,6 +17,7 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FEED = ROOT / "news.json"
 WINDOW = dt.timedelta(hours=48)
+MAX_RESOLUTIONS_PER_RUN = 8
 SOURCES = {
     "العاصمة أونلاين": "al-aseema.com",
     "سهيل": "suhail.net",
@@ -26,6 +28,20 @@ SOURCES = {
     "يمن مونيتور": "yemenmonitor.com",
     "مأرب برس": "marebpress.net",
     "وكالة الأنباء اليمنية سبأ": "sabanew.net",
+    "الصحوة نت": "alsahwa-yemen.net",
+    "المصدر أونلاين": "almasdaronline.com",
+    "سوث24": "south24.net",
+    "الحدث": "alhadath.net",
+    "بلقيس": "belqees.net",
+    "يمن شباب": "yemenshabab.net",
+    "رؤية الإخبارية": "roayahnews.com",
+    "الأناضول": "aa.com.tr",
+    "رويترز": "reuters.com",
+    "أسوشيتد برس": "apnews.com",
+    "اليونيسف": "unicef.org",
+    "المنظمة الدولية للهجرة": "iom.int",
+    "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية": "unocha.org",
+    "وكالة الأنباء السعودية": "spa.gov.sa",
 }
 
 YEMEN_RELEVANCE_TERMS = (
@@ -54,10 +70,10 @@ def plain_text(value):
         return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
 def fetch_source(label, domain, now):
-    query = urllib.parse.quote(f"site:{domain} اليمن when:2d")
+    query = urllib.parse.quote(f"site:{domain} (اليمن OR Yemen) when:2d")
     url = f"https://news.google.com/rss/search?q={query}&hl=ar&gl=YE&ceid=YE:ar"
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"})
-    with urllib.request.urlopen(request, timeout=18) as response:
+    with urllib.request.urlopen(request, timeout=8) as response:
         raw = response.read(1_500_000)
     root = ET.fromstring(raw)
     found = []
@@ -87,12 +103,14 @@ def fetch_source(label, domain, now):
             "source_url": link,
             "source": publisher or label,
             "summary": description[:700],
-            "section": "newsletter",
+            "section": "discovery",
             "category": "مستجدات",
             "status": "pending_image",
             "publication_gate": "awaiting_licensed_image_and_credit",
             "verification": "attributed",
             "published_at": published.isoformat().replace("+00:00", "Z"),
+            "source_published_at": published.isoformat().replace("+00:00", "Z"),
+            "discovered_at": now.isoformat().replace("+00:00", "Z"),
             "event_date": published.date().isoformat(),
             "date_precision": "day",
             "feed_origin": "google-news-rss",
@@ -100,24 +118,49 @@ def fetch_source(label, domain, now):
     return found
 
 def resolve_article_url(url):
-    """Resolve Google News redirect to the publisher's article URL."""
+    """Resolve a Google News redirect, deferring rate-limited requests safely."""
     request = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0 (compatible; AAN-NewsFeed/1.0)"},
     )
-    try:
-        with urllib.request.urlopen(request, timeout=12) as response:
-            final_url = response.geturl()
-        parsed = urllib.parse.urlparse(final_url)
-        host = (parsed.hostname or "").lower()
-        if parsed.scheme not in ("http", "https") or not host:
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=8) as response:
+                final_url = response.geturl()
+            parsed = urllib.parse.urlparse(final_url)
+            host = (parsed.hostname or "").lower()
+            if parsed.scheme not in ("http", "https") or not host:
+                return None
+            if host == "news.google.com" or host.endswith(".google.com"):
+                return None
+            return final_url
+        except urllib.error.HTTPError as error:
+            if error.code != 429:
+                print(f"Article URL could not be resolved ({error}); keeping item pending.")
+                return None
+            retry_after = error.headers.get("Retry-After", "")
+            delay = None
+            if retry_after:
+                try:
+                    delay = max(0, int(retry_after))
+                except ValueError:
+                    try:
+                        retry_at = email.utils.parsedate_to_datetime(retry_after)
+                        if retry_at.tzinfo is None:
+                            retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+                        delay = max(0, int((retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds()))
+                    except Exception:
+                        delay = None
+            if attempt == 2 or (delay is not None and delay > 8):
+                print(f"Article URL rate-limited (HTTP 429; Retry-After={retry_after or 'unspecified'}); deferred to a later run.")
+                return None
+            if delay is None:
+                delay = min(2 ** (attempt + 1), 8)
+            time.sleep(max(1, delay))
+        except Exception as error:
+            print(f"Article URL could not be resolved ({error}); keeping item pending.")
             return None
-        if host == "news.google.com" or host.endswith(".google.com"):
-            return None
-        return final_url
-    except Exception as error:
-        print(f"Article URL could not be resolved ({error}); keeping item out of the feed.")
-        return None
+    return None
 
 def main():
     now = dt.datetime.now(dt.timezone.utc)
@@ -142,23 +185,13 @@ def main():
     if not isinstance(data, dict) or not isinstance(data.get("items"), list):
         raise SystemExit("news.json has an unexpected structure; refusing to overwrite it.")
 
-    # Keep every editorially curated record. Only expire records explicitly created by this RSS job.
-    retained = []
-    for item in data["items"]:
-        if not isinstance(item, dict):
-            retained.append(item)
-            continue
-        if item.get("feed_origin") == "google-news-rss":
-            try:
-                stamp = dt.datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))
-                if now - stamp.astimezone(dt.timezone.utc) > WINDOW:
-                    continue
-            except Exception:
-                continue
-        retained.append(item)
+    # Preserve every existing record, including RSS discoveries older than 48 hours.
+    # The live/archive templates alone control the 48-hour display boundary.
+    retained = list(data["items"])
 
-    # Gradually repair legacy pending RSS links that were stored before direct-link resolution existed.
-    # Never touch editorially published records; cap attempts to keep the scheduled job within its time budget.
+    # Resolve a bounded, rotating queue. Count attempts, not successful additions.
+    # Unresolved discoveries remain pending in the feed for a later scheduled retry.
+    resolution_attempts = 0
     resolved_seen = set()
     for item in retained:
         if not isinstance(item, dict):
@@ -171,7 +204,7 @@ def main():
     for item in retained:
         if not isinstance(item, dict) or item.get("feed_origin") != "google-news-rss" or item.get("status") != "pending_image":
             continue
-        candidate = str(item.get("source_url") or item.get("url") or "").strip()
+        candidate = str(item.get("url") or item.get("source_url") or "").strip()
         host = (urllib.parse.urlparse(candidate).hostname or "").lower()
         if host == "news.google.com" or host.endswith(".google.com"):
             legacy_candidates.append((item, candidate))
@@ -179,7 +212,10 @@ def main():
     if legacy_candidates:
         batch_start = int(now.timestamp() // 1800) % len(legacy_candidates)
         ordered_candidates = legacy_candidates[batch_start:] + legacy_candidates[:batch_start]
-        for item, candidate in ordered_candidates[:3]:
+        for item, candidate in ordered_candidates:
+            if resolution_attempts >= MAX_RESOLUTIONS_PER_RUN:
+                break
+            resolution_attempts += 1
             direct_url = resolve_article_url(candidate)
             if direct_url and direct_url not in resolved_seen:
                 item["url"] = direct_url
@@ -204,12 +240,18 @@ def main():
         title_key = re.sub(r"\W+", "", item["title"].casefold())
         if title_key in seen_titles or item["url"] in seen_urls:
             continue
+        if resolution_attempts >= MAX_RESOLUTIONS_PER_RUN:
+            print(f"Resolution cap reached ({MAX_RESOLUTIONS_PER_RUN}); remaining candidates were not attempted.")
+            break
+        resolution_attempts += 1
         direct_url = resolve_article_url(item["url"])
-        if not direct_url or direct_url in seen_urls:
-            print(f"Skipped item without a verified direct publisher URL: {item['title']}")
+        if direct_url and direct_url in seen_urls:
             continue
-        item["url"] = direct_url
-        item["source_url"] = direct_url
+        if direct_url:
+            item["url"] = direct_url
+            item["source_url"] = direct_url
+        else:
+            print(f"Stored unresolved candidate as pending for a later run: {item['title']}")
         retained.append(item)
         seen_titles.add(title_key)
         seen_urls.add(item["url"])
@@ -227,7 +269,7 @@ def main():
     temporary = FEED.with_suffix(".json.tmp")
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(FEED)
-    print(f"Successful feeds: {successful}/{len(SOURCES)}; discovered: {len(discovered)}; added: {added}; total feed items: {len(retained)}")
+    print(f"Successful feeds: {successful}/{len(SOURCES)}; discovered: {len(discovered)}; resolution attempts: {resolution_attempts}; retained pending/new records: {added}; total feed items: {len(retained)}")
 
 if __name__ == "__main__":
     main()
