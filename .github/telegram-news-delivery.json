@@ -538,7 +538,9 @@
   "859432e514d842bb188a6be525f337455ced9ecf426c40ac273176a105c86292": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/eu-calls-lift-taiz-siege-20261223.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-22T23:24:36.238251+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-22T23:24:36.238251+00:00",
+    "message_id": 136,
+    "delivered_at": "2026-12-22T23:24:39.434335+00:00"
   }
 }
