@@ -104,14 +104,19 @@
       "source": "العربية",
       "summary": "فرنسا تفتح قنصليتها في بنغازي بعد إغلاق دام 42 عاماً العربية",
       "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "category": "أخبار عربية ودولية",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T21:11:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/libya-consulate.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث."
     },
     {
       "title": "مركز الملك سلمان يوزع 6,465 سلة غذائية في اليمن والسودان - العربية",
@@ -142,14 +147,19 @@
       "source": "الجزيرة نت",
       "summary": "حشود على حدود السودان وإثيوبيا.. هل تُفتح جبهة جديدة بين الجيش والدعم السريع؟ الجزيرة نت",
       "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "category": "أخبار عربية ودولية",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T19:23:47Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/sudan-border.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث."
     },
     {
       "title": "حزب الله يرفع سقف المواجهة.. هل تنجح الحكومة في احتواء التصعيد؟ - الجزيرة نت",
@@ -158,14 +168,19 @@
       "source": "الجزيرة نت",
       "summary": "حزب الله يرفع سقف المواجهة.. هل تنجح الحكومة في احتواء التصعيد؟ الجزيرة نت",
       "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "category": "أخبار عربية ودولية",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T18:00:21Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/lebanon.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث."
     },
     {
       "title": "سفير اليمن غير المقيم لدى جورجيا يبحث تعزيز التعاون مع وزارة الداخلية الجورجية - قناة اليمن الفضائية",
@@ -286,6 +301,11 @@
           "source": "قناة اليمن الفضائية",
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPYzJvSEptQUF4a29VRm9oQUhyT21sakpIdFg3Ynl0X0xlMklPallTY1NKeGFBT0w1WW9uVVdZd1VXNFBiX0FSYTRxcDdmUnZvSmhUd191ck9pak9YWGdnaXhHN0tndEplZ21tenVGVHV0ZGFsdVFWYXdCMEdvSTdUM0ZteDdjRW1PbU9tNjJVbS1SQ3ZSMW1za3l4R3NaUWRhTG8wZkk3bXdpY1ZIcWwweEQ5dEpld0hXRVcweTM2V3BkUFZ1TF9tR05XRmszN3dtd25LV0hwR2JFS3NVVlVuLUJ6NnYxcDd1ZXRWc3F5ejhmV2l6MzZlUmd4d282OXpQdVl6cHdsdTVDcjlDTnB3UEFNWnUwWF9zbVpSLXBUTkFsZi1Ec0I2MXVmbFcxNzFpOWFxZ0tzaTFPRjdE?oc=5",
           "title": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية - قناة اليمن الفضائية"
+        },
+        {
+          "source": "AdenTV",
+          "title": "القوات المسلحة: عملياتنا تستهدف الوسائل القتالية واللوجستية التي تمول حرب المليشيا على اليمنيين - AdenTV",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNMDFNdVJ6cHpQS1lkZENSc2NxOVBfZjN0dVltSzJtTWxCSTZOQjZ3Q2ExN3IzM0h2ZExXY2VHRDhhcWE0c096bkU5ZHJWWklQRFphRXZuY05aUUZtV01GX2NoOFdLTWtMQVdOY3JQNVBCVHlQQndjOXFBWk9NTlJpcUljV1lyRnVpT29taXFmdkFELUxXTHZfN2FHWU91b2xnbXF5M2ZUUEt5bV9jNzNKcUd3aHBWUGR0WHdnbXlLVGhENk1JUWZRY25UcmxaOF9ZOGg2a2gyQnVVcjljdGg2dDA5eXltcGhsZVMzbXkzdFBWZDYxS1NyMmN2YmQwNGtzZ2FxMjQtTEdfWEk4cE92emg0bDVqYkFINUZZYi1uNlAzdkowQl82WUlYUG5VWkhfNWZReURhVUFva09kMW1UZElZeHhnNUY3blFCNQ?oc=5"
         }
       ],
       "image": "assets/news-illustrations/army-statement.svg",
@@ -356,7 +376,14 @@
       "image_type": "editorial_illustration",
       "image_status": "illustration_ready",
       "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث؛ لا تُنسب إلى المصدر الأصلي.",
-      "editorial_status": "edited_pending_final_review"
+      "editorial_status": "edited_pending_final_review",
+      "related_sources": [
+        {
+          "source": "العربية",
+          "title": "منظمة حقوقية: الحوثيون يجندون أفارقة لتهريب السلاح والمخدرات - العربية",
+          "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxNYTJKVDMtZ1pPbU9WWU1FQk5VQkNob2pCQ1IxYlNNRUQzdkI3NHl4SXNCbDRXSzd6SHlaMkNjSW9BaDNjTjhWQ2tjQ1JWd0N0VTdRd3kxa0J6eXNaNG5QcUdsRjlXM2daOU9WVnlJS0oybEtjTEIxejBRZVZPNVUxWjBwbWdEV01mTi1KVnRabGJtLVBoZmpNdVZ1MldsQjljQUwyRUNIekUzVFNnV1FXVkNMSVhLUnpod01ybGJ4R3NSdTktYkl3OFc0N2JzTzgzNGk0d1VLcURCQXExbXJ6MEVxTmFwVE1Ydjk3dFpIMmlaWDJOODVtWUVubXdmX1J2TGVXMS1sN29oZXB6enZPRWVwZTFHcnhONDI1N2lPLXNvR0l6Ym56QV9WbmNsY1h3Y1oyS0puXzJJNlZRWVpoZ2tZMXU4X3loMzRpX2Q0TnFHY3dPVjVmYks1bk5ETWExbU44UHFOeFREU1ljRlloeF9hbFNDallJdi1NUk9ObEs1THB4TXRQMEZkVi1NLVlITFVCZC1TbFpYenlabzIwWjVOOVBEU0drZ1hoOUV1RUNNd2huZ1hCaExtNEd2SWYtcHlPMFN1WWlSM2dOUTZQUDJYQ2EtMXdzZWRCQnZnRlk3dS1JRmVZUDVxUE5xMEZzSnlfblRPWmU0aXpib1dFSXd1dVhMZGZvRFVqcm9WQ1dyQmlOYnJvZHhOT0EwRDRzYWdxLVRtbDdkTDdubkx0M1FuS1pmOFFiRlRTUkVfYnA4dEh4dlVQb3pZb21IRVNFOXNBV2NyU1dEbEVERHd6dk0wY1dMdjZBcTUwUi11QWt2dE9fZnU3d3VZZXd0dDUyMnYzZXB1MXVBRnRrSnFHemVpbkdseWNwYjVUdjdDWk83TlIwNll6OEgxdFB6UdIBrgVBVV95cUxNYTJKVDMtZ1pPbU9WWU1FQk5VQkNob2pCQ1IxYlNNRUQzdkI3NHl4SXNCbDRXSzd6SHlaMkNjSW9BaDNjTjhWQ2tjQ1JWd0N0VTdRd3kxa0J6eXNaNG5QcUdsRjlXM2daOU9WVnlJS0oybEtjTEIxejBRZVZPNVUxWjBwbWdEV01mTi1KVnRabGJtLVBoZmpNdVZ1MldsQjljQUwyRUNIekUzVFNnV1FXVkNMSVhLUnpod01ybGJ4R3NSdTktYkl3OFc0N2JzTzgzNGk0d1VLcURCQXExbXJ6MEVxTmFwVE1Ydjk3dFpIMmlaWDJOODVtWUVubXdmX1J2TGVXMS1sN29oZXB6enZPRWVwZTFHcnhONDI1N2lPLXNvR0l6Ym56QV9WbmNsY1h3Y1oyS0puXzJJNlZRWVpoZ2tZMXU4X3loMzRpX2Q0TnFHY3dPVjVmYks1bk5ETWExbU44UHFOeFREU1ljRlloeF9hbFNDallJdi1NUk9ObEs1THB4TXRQMEZkVi1NLVlITFVCZC1TbFpYenlabzIwWjVOOVBEU0drZ1hoOUV1RUNNd2huZ1hCaExtNEd2SWYtcHlPMFN1WWlSM2dOUTZQUDJYQ2EtMXdzZWRCQnZnRlk3dS1JRmVZUDVxUE5xMEZzSnlfblRPWmU0aXpib1dFSXd1dVhMZGZvRFVqcm9WQ1dyQmlOYnJvZHhOT0EwRDRzYWdxLVRtbDdkTDdubkx0M1FuS1pmOFFiRlRTUkVfYnA4dEh4dlVQb3pZb21IRVNFOXNBV2NyU1dEbEVERHd6dk0wY1dMdjZBcTUwUi11QWt2dE9fZnU3d3VZZXd0dDUyMnYzZXB1MXVBRnRrSnFHemVpbkdseWNwYjVUdjdDWk83TlIwNll6OEgxdFB6UQ?oc=5"
+        }
+      ]
     },
     {
       "title": "وزير الزراعة والري يبحث مع السفير الياباني تعزيز التعاون الزراعي والسمكي",
@@ -418,13 +445,15 @@
       "summary": "القوات المسلحة: عملياتنا تستهدف الوسائل القتالية واللوجستية التي تمول حرب المليشيا على اليمنيين AdenTV",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T15:49:54Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPR202RlJ4OXBrN2xyMHZFRE1PTnE5YVBZdjgtdzNISXAtWUxsX0RLdy15ZjVuQnhoVWxtcXIzSkdsck9Eam85Q09ZM196UlBPeUJJVjZBeUhyUkJSam0wWFRTNHhLWFFFcE4xcEhJNHhLUTREbXpleU91cU9EZDVYeHAxTnRBSU4wRXBrelc2SUsxbS1KbllxUHplbGh4UE1KNEVxZzZRSFBpeTktZGMxdlUwNjhMcXYxa3BBdnlwazVZa1BZZDZyT25RWUg1VFk2TDVhNkdFZExPLVc2blRmUnkyVXNqemo4bmtCNHBjOVFDTEpWMl9IbmJqZGx2T0EwaVNhSUVoQ09PaDNRNVJ1Um1qb250UVl3UnhYaXQtVmFhc01iZ2lfNFpXbHdMRHNFcWppUVJ0Z29NMVBXYXhMZ281TUxCNW9Hd1BfVg?oc=5",
+      "editorial_note": "إحالة مكررة للحدث/البيان نفسه؛ جُمعت كمصدر إضافي ولم تعد مادة مستقلة."
     },
     {
       "title": "منظمة حقوقية: الحوثيون يجندون أفارقة لتهريب السلاح والمخدرات - العربية",
@@ -434,13 +463,15 @@
       "summary": "منظمة حقوقية: الحوثيون يجندون أفارقة لتهريب السلاح والمخدرات العربية",
       "section": "newsletter",
       "category": "مستجدات",
-      "status": "pending_image",
+      "status": "merged_duplicate",
       "publication_gate": "awaiting_licensed_image_and_credit",
       "verification": "attributed",
       "published_at": "2026-12-20T15:37:00Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "merged_into": "https://news.google.com/rss/articles/CBMickFVX3lxTE40STVYSk80TkFCeWdHSG1jZ2tLV013QnVNd1oya04za2JNdE1jX19ncU9DR09nTzFfRHpJYnBZS0p1SmtJZTRNaExaQUpsczVrdVFKbHIxdTU4b0I0N3NzVDN6QnV2dVBWVTZkMVRWNzZQQQ?oc=5",
+      "editorial_note": "إحالة مكررة للحدث/البيان نفسه؛ جُمعت كمصدر إضافي ولم تعد مادة مستقلة."
     },
     {
       "title": "ماذا قال ماتيراتزي لزيدان؟ الذكاء الاصطناعي يعيد فتح ملف النطحة الشهيرة - الجزيرة نت",
@@ -449,14 +480,19 @@
       "source": "الجزيرة نت",
       "summary": "ماذا قال ماتيراتزي لزيدان؟ الذكاء الاصطناعي يعيد فتح ملف النطحة الشهيرة الجزيرة نت",
       "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "category": "رياضة عالمية",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T15:32:20Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/football.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث."
     },
     {
       "title": "عدن.. تنظيم فعالية حول حماية حقوق النساء الباحثات عن المفقودين - قناة اليمن الفضائية",
@@ -487,14 +523,19 @@
       "source": "الجزيرة نت",
       "summary": "قبضة ترمب تتراخى.. الجمهوريون يكسرون حاجز الطاعة الجزيرة نت",
       "section": "newsletter",
-      "category": "مستجدات",
-      "status": "pending_image",
-      "publication_gate": "awaiting_licensed_image_and_credit",
+      "category": "أخبار دولية",
+      "status": "pending_editorial_review",
+      "publication_gate": "editorial_review_before_publish",
       "verification": "attributed",
       "published_at": "2026-12-20T14:51:13Z",
       "event_date": "2026-12-20",
       "date_precision": "day",
-      "feed_origin": "google-news-rss"
+      "feed_origin": "google-news-rss",
+      "image": "assets/news-illustrations/us-politics.svg",
+      "image_credit": "رسم توضيحي من إعداد شبكة أبو الأنوف الإعلامية",
+      "image_type": "editorial_illustration",
+      "image_status": "illustration_ready",
+      "image_note": "هذه صورة توضيحية وليست صورة فوتوغرافية للحدث."
     },
     {
       "title": "القوات المسلحة تنفذ 1574 عملية استهداف ضد مواقع وتجمعات المليشيات الحوثية وتحيد 298 من قياداتها وعناصرها الميدانية - قناة اليمن الفضائية",
