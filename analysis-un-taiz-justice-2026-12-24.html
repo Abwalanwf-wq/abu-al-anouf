@@ -100,5 +100,40 @@ a{color:#155c91}.sources li{margin:8px 0}
 <a class="btn" href="mawaraa_ending_click_to_play.html">مشاهدة مقطع الحلقة</a>
 <p class="caption">يفتح زر المشاهدة صفحة تشغيل الفيديو. يلزم وجود ملف episode-video.mp4 في المستودع بجوار صفحة المشغل حتى يبدأ التشغيل.</p>
 </section>
+
+<section class="share-panel" id="episode-share-panel" aria-label="مشاركة حلقة ما وراء الخبر">
+<h2>شارك حلقة ما وراء الخبر</h2>
+<p>انشر الحلقة أو أرسل رابط التحليل إلى جمهورك.</p>
+<div class="share-actions">
+<a class="btn" id="share-whatsapp" href="#" target="_blank" rel="noopener">واتساب</a>
+<a class="btn" id="share-facebook" href="#" target="_blank" rel="noopener">فيسبوك</a>
+<a class="btn" id="share-x" href="#" target="_blank" rel="noopener">X / تويتر</a>
+<a class="btn" id="share-telegram" href="#" target="_blank" rel="noopener">تيليجرام</a>
+<button class="btn" type="button" id="share-native">مشاركة من الهاتف</button>
+<button class="btn" type="button" id="share-copy">نسخ رابط التحليل</button>
+</div>
+<p class="caption" id="share-status" aria-live="polite"></p>
+</section>
+<script>
+(function(){
+ const url=window.location.href.split('#')[0];
+ const title=document.title;
+ const text=title+' — شبكة أبو الأنوف الإعلامية';
+ const enc=encodeURIComponent;
+ document.getElementById('share-whatsapp').href='https://wa.me/?text='+enc(text+'\n'+url);
+ document.getElementById('share-facebook').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
+ document.getElementById('share-x').href='https://twitter.com/intent/tweet?text='+enc(text)+'&url='+enc(url);
+ document.getElementById('share-telegram').href='https://t.me/share/url?url='+enc(url)+'&text='+enc(text);
+ const status=document.getElementById('share-status');
+ async function copy(value){
+  if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);return;}
+  const t=document.createElement('textarea');t.value=value;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();
+  const ok=document.execCommand('copy');t.remove();if(!ok)throw new Error('copy failed');
+ }
+ document.getElementById('share-copy').addEventListener('click',async()=>{try{await copy(url);status.textContent='تم نسخ رابط التحليل.';}catch(e){status.textContent='تعذر النسخ تلقائياً؛ انسخ الرابط من شريط العنوان.';}});
+ document.getElementById('share-native').addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title,text,url});status.textContent='تم فتح قائمة المشاركة.';}else{await copy(url);status.textContent='تم نسخ الرابط؛ الصقه في التطبيق المطلوب.';}}catch(e){if(e.name!=='AbortError')status.textContent='تعذرت المشاركة المباشرة؛ استخدم أزرار المنصات.';}});
+})();
+</script>
+
 <footer style="color:#fff;text-align:center;padding:20px">شبكة أبو الأنوف الإعلامية | صوت الوعي والمسؤولية<br><a style="color:#f1d17d" href="analysis.html">العودة إلى ما وراء الخبر</a></footer>
 </main></body></html>
