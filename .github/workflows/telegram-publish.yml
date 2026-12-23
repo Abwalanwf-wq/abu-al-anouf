@@ -94,12 +94,7 @@ jobs:
           def fetch(url):
               parts = urlsplit(url)
               request_url = urlunsplit((parts.scheme, parts.netloc,
-                                        quote(parts.path, safe="/%:@!          def fetch(url):
-              with urlopen(Request(url,headers={'User-Agent':'AbuAlAnoufPublisher/3.0'}),timeout=20) as response:
-                  if not response.geturl().startswith(base):
-                      raise ValueError('Unexpected redirect')
-                  return response.read()
-'()*+,;=-._~"),
+                                        quote(parts.path, safe="/%:@-._~"),
                                         parts.query, parts.fragment))
               with urlopen(Request(request_url,headers={'User-Agent':'AbuAlAnoufPublisher/3.0'}),timeout=20) as response:
                   if not response.geturl().startswith(base):
