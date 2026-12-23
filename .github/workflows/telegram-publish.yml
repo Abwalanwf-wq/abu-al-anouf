@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['news.json']
+    paths: ['news.json', '.github/workflows/telegram-publish.yml']
   schedule:
     - cron: '7/10 * * * *'
   workflow_run:
@@ -37,7 +37,7 @@ jobs:
           from urllib.request import Request, urlopen
           from urllib.error import HTTPError, URLError
           from time import sleep
-          from urllib.parse import urljoin, urlsplit
+          from urllib.parse import urljoin, urlsplit, urlunsplit, quote
           base = 'https://abwalanwf-wq.github.io/abu-al-anouf/'
           token = os.environ.get('TELEGRAM_BOT_TOKEN','').strip()
           channel = os.environ['TELEGRAM_CHANNEL']
@@ -92,7 +92,16 @@ jobs:
                   ['git','push','origin','HEAD:main']]:
                   subprocess.run(cmd,check=True)
           def fetch(url):
+              parts = urlsplit(url)
+              request_url = urlunsplit((parts.scheme, parts.netloc,
+                                        quote(parts.path, safe="/%:@!          def fetch(url):
               with urlopen(Request(url,headers={'User-Agent':'AbuAlAnoufPublisher/3.0'}),timeout=20) as response:
+                  if not response.geturl().startswith(base):
+                      raise ValueError('Unexpected redirect')
+                  return response.read()
+'()*+,;=-._~"),
+                                        parts.query, parts.fragment))
+              with urlopen(Request(request_url,headers={'User-Agent':'AbuAlAnoufPublisher/3.0'}),timeout=20) as response:
                   if not response.geturl().startswith(base):
                       raise ValueError('Unexpected redirect')
                   return response.read()
