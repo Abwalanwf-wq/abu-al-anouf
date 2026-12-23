@@ -208,12 +208,14 @@ def main():
         host = (urllib.parse.urlparse(candidate).hostname or "").lower()
         if host == "news.google.com" or host.endswith(".google.com"):
             legacy_candidates.append((item, candidate))
-    # Rotate the bounded batch so a temporarily failing redirect cannot block older pending items forever.
-    if legacy_candidates:
+    # Reserve half the per-run resolution budget for newly discovered headlines.
+    # Otherwise a full legacy queue can consume all attempts and starve fresh RSS items.
+    legacy_resolution_budget = min(MAX_RESOLUTIONS_PER_RUN // 2, len(legacy_candidates))
+    if legacy_candidates and legacy_resolution_budget:
         batch_start = int(now.timestamp() // 1800) % len(legacy_candidates)
         ordered_candidates = legacy_candidates[batch_start:] + legacy_candidates[:batch_start]
         for item, candidate in ordered_candidates:
-            if resolution_attempts >= MAX_RESOLUTIONS_PER_RUN:
+            if resolution_attempts >= legacy_resolution_budget:
                 break
             resolution_attempts += 1
             direct_url = resolve_article_url(candidate)
