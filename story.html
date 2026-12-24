@@ -6,7 +6,8 @@
 const out=document.getElementById('story'), p=new URLSearchParams(location.search), id=p.get('id')||'', date=p.get('date')||'';
 function add(t,s,parent=out){const n=document.createElement(t);if(s)n.textContent=s;parent.append(n);return n;}
 function safe(value){try{const u=new URL(value,location.href);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
-async function from(path,archived){try{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)return null;const j=await r.json();return (Array.isArray(j.items)?j.items:[]).find(x=>x&&x.title&&x.source&&safe(x.url)&&(archived||x.status==='published')&&window.AANShare.key(x.url)===lookupId)||null;}catch{return null;}}
+let allItems=[];
+async function from(path,archived){try{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)return null;const j=await r.json();allItems=Array.isArray(j.items)?j.items:[];return allItems.find(x=>x&&x.title&&x.source&&safe(x.url)&&(archived||x.status==='published')&&(window.AANShare.itemKey(x,allItems)===lookupId||window.AANShare.key(x.url)===lookupId))||null;}catch{return null;}}
 // Preserve the original public permalink already shared for the Taiz editorial.
 const legacyKeys={'1q2se18-19001ht':'18yquon-5l9tm2'};
 const lookupId=Object.hasOwn(legacyKeys,id)?legacyKeys[id]:id;
@@ -28,7 +29,7 @@ add('p','المصدر: '+item.source).className='meta';
 const box=add('div');box.className='links';
 const sourceLink=safe(item.source_url||item.url);
 if(sourceLink){const original=add('a','رابط المصدر الأصلي',box);original.href=sourceLink;original.target='_blank';original.rel='noopener noreferrer';}
-const shareUrl=window.AANShare.permalink(item,{date:archiveDate})||location.href;
+const shareUrl=window.AANShare.permalink(item,{date:archiveDate,items:allItems})||location.href;
 const titleText=item.title||'خبر شبكة أبو الأنوف الإعلامية';
 const shareTargets=[
  ['واتساب','https://wa.me/?text='+encodeURIComponent(titleText+'\n\n'+shareUrl)],
