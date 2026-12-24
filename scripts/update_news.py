@@ -92,13 +92,26 @@ def fetch_source(label, domain, now):
         source_node = entry.find("source")
         publisher = (source_node.text or "").strip() if source_node is not None else ""
         description = plain_text(entry.findtext("description") or "")
-        # Require an explicit Yemen-related signal in the headline itself.
-        # RSS descriptions can mention Yemen incidentally in unrelated regional stories.
-        searchable_title = title.casefold()
+        # Google News appends the publisher to many titles (for example,
+        # "Unrelated product launch - Yemen TV"). Remove that suffix before
+        # relevance checks so a publisher name cannot make an unrelated story
+        # appear Yemen-related.
+        headline = title
+        if publisher:
+            suffix = r"\\s*[-–—|]\\s*" + re.escape(publisher) + r"\\s*$"
+            headline = re.sub(suffix, "", headline, flags=re.IGNORECASE).strip(" -–—|")
+        # A bare "Yemen" category headline is not a report and adds no useful
+        # information to the live queue.
+        normalized_headline = re.sub(r"[^\\w]+", "", headline.casefold())
+        if normalized_headline in {"اليمن", "yemen"}:
+            continue
+        # Require an explicit Yemen-related signal in the actual headline.
+        # RSS descriptions and publisher labels are not relevance evidence.
+        searchable_title = headline.casefold()
         if not any(term.casefold() in searchable_title for term in YEMEN_RELEVANCE_TERMS):
             continue
         found.append({
-            "title": title,
+            "title": headline,
             "url": link,
             "source_url": link,
             "source": publisher or label,
