@@ -53,6 +53,9 @@ jobs:
           git add news.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh live news feed for newsletter and ticker"
+            # Rebase the feed commit onto the latest main before pushing.
+            # This preserves concurrent non-feed commits and fails safely on conflicts.
+            git pull --rebase origin main
             git push
           else
             echo "No feed changes to publish."
