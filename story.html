@@ -18,12 +18,26 @@ if(!item){add('h1','تعذّر فتح هذا الخبر');add('p','قد تكون
 document.title=item.title+' | شبكة أبو الأنوف الإعلامية';add('h1',item.title);
 const t=new Date(item.published_at);const fmt={timeZone:'Asia/Aden',dateStyle:'medium'};if(item.date_precision!=='day')fmt.timeStyle='short';
 const stamp=Number.isFinite(t.valueOf())?new Intl.DateTimeFormat('ar-YE',fmt).format(t)+' بتوقيت صنعاء':'';
-add('p',[item.location||item.governorate,item.category,stamp].filter(Boolean).join(' • ')).className='meta';
-if(item.image&&safe(item.image)){const img=add('img');img.src=safe(item.image);img.alt=item.title;}
+add('p',[item.location||item.governorate,item.category,stamp,item.source_time?'وقت المصدر: '+item.source_time:''].filter(Boolean).join(' • ')).className='meta';
+const imageUrl=safe(item.image||item.image_url||'');
+if(imageUrl&&new URL(imageUrl).origin===location.origin){const img=add('img');img.src=imageUrl;img.alt=item.title;if(item.image_credit)add('p',item.image_credit).className='meta';}
+else add('p','لا تتوفر صورة مأذونة مستضافة على موقع الشبكة لهذه المادة؛ لم تُعرض صورة خارجية.').className='meta';
 if(item.summary)add('p',item.summary);
+if(item.body||item.details)add('p',item.body||item.details);
 add('p','المصدر: '+item.source).className='meta';
 const box=add('div');box.className='links';
-const link=add('a','افتح المادة الأصلية',box);link.href=safe(item.url);
-const wa=window.AANShare.button(item,{date:archiveDate});if(wa)box.append(wa);
+const sourceLink=safe(item.source_url||item.url);
+if(sourceLink){const original=add('a','رابط المصدر الأصلي',box);original.href=sourceLink;original.target='_blank';original.rel='noopener noreferrer';}
+const shareUrl=window.AANShare.permalink(item,{date:archiveDate})||location.href;
+const titleText=item.title||'خبر شبكة أبو الأنوف الإعلامية';
+const shareTargets=[
+ ['واتساب','https://wa.me/?text='+encodeURIComponent(titleText+'\n\n'+shareUrl)],
+ ['فيسبوك','https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(shareUrl)],
+ ['تيليجرام','https://t.me/share/url?url='+encodeURIComponent(shareUrl)+'&text='+encodeURIComponent(titleText)],
+ ['X','https://twitter.com/intent/tweet?url='+encodeURIComponent(shareUrl)+'&text='+encodeURIComponent(titleText)]
+];
+for(const [label,href] of shareTargets){const a=add('a',label,box);a.href=href;a.target='_blank';a.rel='noopener noreferrer';}
+const copy=add('button','نسخ رابط الخبر',box);copy.type='button';copy.onclick=()=>navigator.clipboard.writeText(shareUrl).then(()=>copy.textContent='تم النسخ').catch(()=>prompt('انسخ رابط الخبر',shareUrl));
+const native=add('button','مشاركة الهاتف',box);native.type='button';native.onclick=()=>{if(navigator.share)navigator.share({title:titleText,url:shareUrl}).catch(()=>{});else copy.click();};
 })();
 </script></body></html>
