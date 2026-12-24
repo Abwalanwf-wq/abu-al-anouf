@@ -3,6 +3,8 @@ const bar=document.getElementById('aan-global-ticker');
 if(!bar)return;
 const track=bar.querySelector('.aan-track'),label=bar.querySelector('.aan-label');
 const root=new URL('.',document.currentScript.src);
+// index.html owns its ticker through edition-feed-view.js; avoid a competing writer.
+const inlineOwnsTicker=/(?:^|\/)index\.html$/.test(location.pathname)||location.pathname.endsWith('/');
 let signature=null;
 const allowed=new Set(['official','attributed','verified','single_source_attributed','attributed_primary_interview_with_secondary_context','official_report_with_followup_attribution','multi_source_with_local_attribution','attributed_official_military_statement','official_un_humanitarian_update','official_statement_cross_published','attributed_local_and_military_sources','official_report_preliminary','official_statement_with_attributed_statistics','attributed_discrepancy','satellite_imagery_analysis_attributed']);
 const safeUrl=value=>{try{const u=new URL(value,root);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
@@ -52,7 +54,7 @@ async function refresh(){
    })
    .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at))
    .slice(0,20);
-  if(items.length)draw(items);
+  if(items.length&&!inlineOwnsTicker)draw(items);
   else if(!track.children.length)label.textContent='لا توجد أخبار حديثة معتمدة';
  }catch(error){
   // Keep the last server-rendered or successfully fetched headlines visible during a feed outage.
