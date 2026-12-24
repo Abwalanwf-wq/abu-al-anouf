@@ -98,11 +98,11 @@ def fetch_source(label, domain, now):
         # appear Yemen-related.
         headline = title
         if publisher:
-            suffix = r"\\s*[-–—|]\\s*" + re.escape(publisher) + r"\\s*$"
+            suffix = r"\s*[-–—|]\s*" + re.escape(publisher) + r"\s*$"
             headline = re.sub(suffix, "", headline, flags=re.IGNORECASE).strip(" -–—|")
         # A bare "Yemen" category headline is not a report and adds no useful
         # information to the live queue.
-        normalized_headline = re.sub(r"[^\\w]+", "", headline.casefold())
+        normalized_headline = re.sub(r"[^\w]+", "", headline.casefold())
         if normalized_headline in {"اليمن", "yemen"}:
             continue
         # Require an explicit Yemen-related signal in the actual headline.
