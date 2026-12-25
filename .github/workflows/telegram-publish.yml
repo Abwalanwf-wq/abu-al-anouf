@@ -71,8 +71,8 @@ jobs:
                   if not result.get('ok'):
                       raise ValueError()
                   return result['result']
-              except Exception:
-                  raise SystemExit('Telegram photo upload failed; reconcile pending delivery')
+              except Exception as exc:
+                  raise RuntimeError('Telegram photo upload outcome is uncertain') from exc
           bot = api('getMe', {})
           if bot.get('username','').lower() != 'abualanoufmediabot':
               raise SystemExit('Unexpected bot')
@@ -137,11 +137,15 @@ jobs:
               except (ValueError,TypeError):
                   continue
               candidates.append((published,url,item))
+          unresolved = []
           for published,url,item in sorted(candidates,key=lambda x:(x[0],x[1])):
               key = hashlib.sha256(url.encode()).hexdigest()
               if key in ledger:
-                  if ledger[key]['status'] != 'sent':
-                      print('Pending delivery requires reconciliation:',url)
+                  if ledger[key].get('status') != 'sent':
+                      record = ledger[key]
+                      unresolved.append({'url':url,'status':record.get('status','unknown'),
+                                          'attempted_at':record.get('attempted_at')})
+                      print('::error title=Telegram delivery requires reconciliation::Unresolved delivery state for '+url+'; automatic resend blocked to prevent duplicates')
                   continue
               image = urljoin(base,item['image'])
               if not image.startswith(base):
@@ -163,11 +167,28 @@ jobs:
               if len(caption.encode('utf-16-le'))//2 > 1024:
                   print('Caption too long:',url)
                   continue
-              ledger[key] = {'url':url,'platform':'telegram','status':'pending','attempted_at':datetime.now(timezone.utc).isoformat()}
+              ledger[key] = {'url':url,'platform':'telegram','status':'pending',
+                             'attempted_at':datetime.now(timezone.utc).isoformat(),
+                             'reconciliation':'required_if_no_sent_receipt'}
               save()
-              result = send_photo(chat['id'], raw, caption)
-              ledger[key].update(status='sent',message_id=result['message_id'],delivered_at=datetime.now(timezone.utc).isoformat())
+              try:
+                  result = send_photo(chat['id'], raw, caption)
+                  message_id = result.get('message_id')
+                  if not message_id:
+                      raise RuntimeError('Telegram returned no message_id')
+              except Exception as exc:
+                  ledger[key].update(status='uncertain',
+                                     last_error=type(exc).__name__,
+                                     reconciliation='manual_check_required',
+                                     last_checked_at=datetime.now(timezone.utc).isoformat())
+                  save()
+                  raise SystemExit('Telegram delivery outcome uncertain; automatic resend blocked. Reconcile channel before retry.') from exc
+              ledger[key].update(status='sent',message_id=message_id,
+                                 delivered_at=datetime.now(timezone.utc).isoformat(),
+                                 reconciliation='complete')
               save()
-              print('Verified Telegram message ID:',result['message_id'])
+              print('Verified Telegram message ID:',message_id)
           print('Independent news scan complete')
+          if unresolved:
+              raise SystemExit(str(len(unresolved))+' unresolved Telegram delivery record(s); automatic resend blocked pending reconciliation')
           PY
