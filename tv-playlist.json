@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Aden",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "rotation": "sequential",
   "items": [
     {
@@ -52,6 +52,15 @@
       "title": "تقديم خبري ومقطع مرئي عن تعز — صفحة شبكة أبو الأنوف",
       "url": "https://www.facebook.com/100071690531473/posts/1187843776948629/",
       "source": "فيسبوك — صفحة أبو الأنوف",
+      "category": "تعز — المبادرات والإسناد الإنساني",
+      "kind": "facebook",
+      "program": "تعز — المبادرات والإسناد الإنساني",
+      "program_segment": 2
+    },
+    {
+      "title": "مقطع مرئي جديد — تغطية تعز",
+      "url": "https://www.facebook.com/share/v/1CAT3X7fM2/",
+      "source": "فيسبوك — رابط مرئي مقدم من إدارة الشبكة",
       "category": "تعز — المبادرات والإسناد الإنساني",
       "kind": "facebook",
       "program": "تعز — المبادرات والإسناد الإنساني",
