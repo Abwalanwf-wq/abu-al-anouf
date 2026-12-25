@@ -118,7 +118,10 @@ jobs:
           data = json.loads(Path('news.json').read_text())
           candidates = []
           for item in data.get('items',[]):
-              url = item.get('url','')
+              raw_url = str(item.get('url','')).strip()
+              # Feed records may store a site-local article as a relative path.
+              # Canonicalize it before applying the strict official-site boundary.
+              url = urljoin(base, raw_url) if raw_url and not urlsplit(raw_url).scheme else raw_url
               if item.get('status') != 'published' or not item.get('verification') or not url.startswith(base):
                   continue
               if re.match(r'issue\d+',url[len(base):],re.I):
