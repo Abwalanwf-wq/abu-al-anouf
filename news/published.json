@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:00:00Z",
+  "updated_at": "2026-12-26T21:35:00Z",
   "items": [
     {
       "title": "الضالع.. إجراءات أمنية وعسكرية حازمة لملاحقة المتورطين في استهداف إمدادات الجبهات",
@@ -29,6 +29,58 @@
       "verification": "attributed",
       "event_date": "2026-12-23",
       "published_at": "2026-12-23T12:00:00Z"
+    },
+    {
+      "title": "تعز: سقوط ضحايا في هجوم استهدف مدرسة تؤوي نازحين",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-school-strike-2026-12-26.html",
+      "source": "رويترز ووكالة الأناضول؛ مع إسناد الاتهام إلى الحكومة اليمنية",
+      "source_url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/",
+      "summary": "قالت الحكومة اليمنية ومصادر طبية إن هجوماً بطائرة مسيّرة استهدف مدرسة تؤوي نازحين في مجمع صينة بمدينة تعز، وأسفر عن مقتل سبعة مدنيين وإصابة 60 آخرين. ولم تتمكن رويترز من التحقق بصورة مستقلة من الجهة التي نفذت الهجوم.",
+      "category": "تعز | حقوقي وإنساني",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T21:35:00Z"
+    },
+    {
+      "title": "القوات الحكومية تعلن تنفيذ 723 عملية استهداف على سبع جبهات",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-operation-fajr-yemen-723-2026-12-26.html",
+      "source": "تصريحات المتحدث العسكري للقوات الحكومية، كما نقلتها عرب نيوز",
+      "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-hit-houthi-elements-positions-in-723-targeting-operations-3017847",
+      "summary": "أعلن المتحدث العسكري للقوات الحكومية تنفيذ 723 عملية استهداف في جبهات تعز ومأرب والجوف وحجة ولحج وشبوة والضالع ضمن عملية «فجر اليمن»، وهي حصيلة معلنة من الجانب العسكري.",
+      "category": "اليمن | تطورات عسكرية",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T21:30:00Z"
+    },
+    {
+      "title": "ثمانية أحزاب في مأرب تدعو إلى تحريك الجبهات ورفع حصار تعز",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-marib-parties-taiz-siege-2026-12-26.html",
+      "source": "يمن مونيتور؛ والبيان منسوب إلى الأحزاب الموقعة",
+      "source_url": "https://yemen.binamer.org/en/e/20261226T0300Z/",
+      "summary": "دعت ثمانية أحزاب يمنية في بيان صادر عن فروعها بمحافظة مأرب مجلس القيادة الرئاسي ووزارة الدفاع وقيادة التحالف إلى اتخاذ خطوات لتحريك الجبهات، وفي مقدمتها مأرب والجوف، والعمل على إنهاء حصار تعز.",
+      "category": "مأرب وتعز | موقف سياسي",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T21:25:00Z"
+    },
+    {
+      "title": "التحالف يعلن اتخاذ إجراء بحق أربع سفن اتُّهمت بتهريب إمدادات عبر رأس عيسى",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-ras-isa-ships-2026-12-26.html",
+      "source": "رويترز",
+      "source_url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/",
+      "summary": "قال التحالف بقيادة السعودية إنه اتخذ إجراءً بحق أربع سفن اتهمها بمحاولة إدخال إمدادات إلى الحوثيين عبر ميناء رأس عيسى، ولم يوضح بيان التحالف طبيعة الإجراء المتخذ.",
+      "category": "اليمن | الملاحة والتطورات الإقليمية",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T21:20:00Z"
     }
   ]
 }
