@@ -281,11 +281,13 @@ async function readNetworkFeed(name) {
    const d=await readNetworkFeed('news.json');
    const items=window.AANLiveFeed.read(d.items,location.href,Date.now());
    const key=JSON.stringify([items,d.updated_at]);if(key===signature)return;signature=key;
+   const manualAnalysis=target.querySelector('#live-analysis');
    target.replaceChildren();
    const head=el('div',null,'live-header');
    head.append(el('h2','أحدث الأخبار المنشورة في الموقع'));
    const changed=new Date(Math.max(Date.parse(d.updated_at)||0,...items.map(x=>x.ts)));if(Number.isFinite(changed.valueOf()))head.append(el('span','آخر تحديث للمحتوى: '+dateTime.format(changed),'live-updated'));
    target.append(head);
+   if(manualAnalysis)target.append(manualAnalysis);
    const news=items.filter(x=>x.section==='newsletter'&&['official','attributed','verified','official_report_with_followup_attribution','multi_source_with_local_attribution','attributed_official_military_statement'].includes(x.verification)&&Date.now()-x.ts<172800000&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname));
    const track=document.querySelector('#aan-global-ticker .aan-track');
    if(track){
@@ -299,9 +301,7 @@ async function readNetworkFeed(name) {
      const duplicate=cycle.cloneNode(true);duplicate.setAttribute('aria-hidden','true');duplicate.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
      track.replaceChildren(cycle,duplicate);
    }
-   const analyses=items.filter(x=>x.section==='analysis'&&!/\/issue\d+[-.]/i.test(new URL(x.url).pathname)&&!new URL(x.url).hash).slice(0,1);
-   
-   const layout=[['analysis','ما وراء الخبر',analyses.slice(0,1),'live-analysis'],['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['analysis','ما وراء الخبر — قراءة وتحليل',analyses.slice(1,2),'live-analysis-middle'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more'],['analysis','ما وراء الخبر — المزيد',analyses.slice(2),'live-analysis-more']];
+   const layout=[['newsletter','النشرة الإلكترونية',news.slice(0,3),'live-newsletter'],['newsletter','تابع النشرة الإلكترونية',news.slice(3),'live-newsletter-more']];
    for(const [group,label,part,sectionId] of layout){
     if(!part.length && sectionId.endsWith('-middle') || !part.length && sectionId.endsWith('-more'))continue;
     const section=el('section');section.id=sectionId;section.append(el('h3',label));
