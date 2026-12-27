@@ -1,19 +1,68 @@
 {
   "items": [
-    {"title":"الفندم عبد الكريم العواضي: إفادة عن توجه القوات المشتركة عبر الراهدة وحيفان والمقاطرة باتجاه جهة العبد لفك الحصار عن تعز","url":"https://www.facebook.com/share/r/1ACT9zArwx/"},
-    {"title":"آخر الأخبار والمستجدات من مدينة تعز","url":"https://www.facebook.com/share/v/19uFbbEoeg/"},
-    {"title":"مشاركة فيديو من فيسبوك — 25 ديسمبر 2026","url":"https://www.facebook.com/share/p/18jSn2Vn5C/"},
-    {"title":"مقطع مرئي جديد — YouTube Shorts","url":"https://youtube.com/shorts/n4NFna0y7vI"},
-    {"title":"جولة في المسجد المظفر التاريخي بمدينة تعز — الجزيرة","url":"https://youtu.be/MCNGjYv7Bjo"},
-    {"title":"تعرف على تاريخ مبنى العاصمة اليمنية الثقافية تعز — يمن شباب","url":"https://youtu.be/VEqltoI6Yrw"},
-    {"title":"أسرار التاريخ | المدينة القديمة تعز — قناة سبأ","url":"https://youtu.be/RXvdHZBUebg"},
-    {"title":"رحلة اليمن | في تعز — قناة المهرية","url":"https://youtu.be/oGbHXSJ6fFg"},
-    {"title":"حكايات يمنية | مدينة تعز تنافس على حجمها سلاطين — قناة الشرق","url":"https://youtu.be/cnLcbvlxVl4"},
-    {"title":"اليمن في المشهد | حديث الصحافة","url":"https://abwalanwf-wq.github.io/abu-al-anouf/video_fixed_720p.mp4"},
-    {"title":"استغاثات نساء اليمن.. نداء عاجل لكسر الحصار ونصرة المتضررين","url":"https://abwalanwf-wq.github.io/abu-al-anouf/YouCut_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A1%D9%A5_%D9%A2%D9%A0%D9%A4%D9%A4%D9%A4%D9%A4%D9%A7%D9%A1%D9%A3.mp4"},
-    {"title":"الفيلم التعريفي بالشبكة","url":"https://www.youtube.com/watch?v=iy9m2iwE1W0"},
-    {"title":"الإعلام رسالة ومسؤولية","url":"https://www.youtube.com/watch?v=2UQzsLSsa_I"},
-    {"title":"شاهد المقطع حتى النهاية — تعز","url":"https://www.youtube.com/watch?v=_Doqc068wCI"},
-    {"title":"من قلب اليمن — شبكة أبو الأنوف الإعلامية","url":"https://www.youtube.com/watch?v=5yfY5SbFZI8"}
+    {
+      "title": "المنشور الأصلي للفندم عبد الكريم العواضي — مصدر إضافي لإفادة فك الحصار عن تعز",
+      "url": "https://www.facebook.com/100028769724017/posts/1981628746139430/?mibextid=rS40aB7S9Ucbxw6v"
+    },
+    {
+      "title": "إفادة الفندم عبد الكريم العواضي بشأن التحركات المرتبطة بفك الحصار عن تعز — قيد التحقق",
+      "url": "https://www.facebook.com/share/r/1ACT9zArwx/"
+    },
+    {
+      "title": "آخر الأخبار والمستجدات من مدينة تعز",
+      "url": "https://www.facebook.com/share/v/19uFbbEoeg/"
+    },
+    {
+      "title": "مشاركة فيديو من فيسبوك — 25 ديسمبر 2026",
+      "url": "https://www.facebook.com/share/p/18jSn2Vn5C/"
+    },
+    {
+      "title": "مقطع مرئي جديد — YouTube Shorts",
+      "url": "https://youtube.com/shorts/n4NFna0y7vI"
+    },
+    {
+      "title": "جولة في المسجد المظفر التاريخي بمدينة تعز — الجزيرة",
+      "url": "https://youtu.be/MCNGjYv7Bjo"
+    },
+    {
+      "title": "تعرف على تاريخ مبنى العاصمة اليمنية الثقافية تعز — يمن شباب",
+      "url": "https://youtu.be/VEqltoI6Yrw"
+    },
+    {
+      "title": "أسرار التاريخ | المدينة القديمة تعز — قناة سبأ",
+      "url": "https://youtu.be/RXvdHZBUebg"
+    },
+    {
+      "title": "رحلة اليمن | في تعز — قناة المهرية",
+      "url": "https://youtu.be/oGbHXSJ6fFg"
+    },
+    {
+      "title": "حكايات يمنية | مدينة تعز تنافس على حجمها سلاطين — قناة الشرق",
+      "url": "https://youtu.be/cnLcbvlxVl4"
+    },
+    {
+      "title": "اليمن في المشهد | حديث الصحافة",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/video_fixed_720p.mp4"
+    },
+    {
+      "title": "استغاثات نساء اليمن.. نداء عاجل لكسر الحصار ونصرة المتضررين",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/YouCut_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A1%D9%A5_%D9%A2%D9%A0%D9%A4%D9%A4%D9%A4%D9%A4%D9%A7%D9%A1%D9%A3.mp4"
+    },
+    {
+      "title": "الفيلم التعريفي بالشبكة",
+      "url": "https://www.youtube.com/watch?v=iy9m2iwE1W0"
+    },
+    {
+      "title": "الإعلام رسالة ومسؤولية",
+      "url": "https://www.youtube.com/watch?v=2UQzsLSsa_I"
+    },
+    {
+      "title": "شاهد المقطع حتى النهاية — تعز",
+      "url": "https://www.youtube.com/watch?v=_Doqc068wCI"
+    },
+    {
+      "title": "من قلب اليمن — شبكة أبو الأنوف الإعلامية",
+      "url": "https://www.youtube.com/watch?v=5yfY5SbFZI8"
+    }
   ]
 }
