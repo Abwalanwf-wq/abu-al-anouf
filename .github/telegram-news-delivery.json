@@ -558,5 +558,11 @@
     "attempted_at": "2026-12-23T18:06:21.367338+00:00",
     "message_id": 140,
     "delivered_at": "2026-12-23T18:06:24.461232+00:00"
+  },
+  "8d519a9d8649533670bd43ac74dde72d72ec4d1603465381d540c35f167ae3b7": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-aden-solidarity-2026-12-28.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-28T23:11:43.035922+00:00"
   }
 }
