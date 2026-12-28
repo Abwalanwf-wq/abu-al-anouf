@@ -21,7 +21,7 @@ main{max-width:950px;margin:24px auto;padding:0 15px}.intro,.occasion{background
 <nav aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="news.html">النشرة الإلكترونية</a><a href="analysis.html">ما وراء الخبر</a><a href="occasions.html" aria-current="page">المناسبات والتهاني</a><a href="archive.html">الأرشيف</a></nav>
 <main>
 <section class="intro"><h2>أفراحكم ومناسباتكم</h2><p>نشارك أهلنا ومتابعينا مناسباتهم السعيدة، وننشر التهاني الاجتماعية والعائلية في إطار من المحبة والتواصل.</p></section>
-<article class="occasion">
+<article class="occasion" id="occasions-list">
 <div class="date">الأحد 20 ديسمبر 2026</div>
 <h2>تهنئة بمناسبة قدوم الحفيد كهلان</h2>
 <img class="occasion-poster" src="kahlan-poster.jpg" alt="بوستر تهنئة بمناسبة قدوم الحفيد كهلان" loading="lazy" decoding="async">
@@ -38,6 +38,32 @@ main{max-width:950px;margin:24px auto;padding:0 15px}.intro,.occasion{background
 <button type="button" onclick="navigator.clipboard.writeText(location.href).then(()=>this.textContent='تم نسخ الرابط')">نسخ الرابط</button>
 </div>
 </article>
+
+<section class="intro" aria-label="فروع نافذة المناسبات" style="border-right:5px solid var(--gold)">
+<h2>فروع نافذة المناسبات</h2>
+<p><a href="#occasions-list">المناسبات والتهاني الاجتماعية</a> · <a href="#friday">رسالة الجمعة الأسبوعية</a></p>
+</section>
+<section class="intro" id="friday" aria-label="رسالة الجمعة">
+<h2>🌙 رسالة الجمعة</h2>
+<p>فرع أسبوعي تابع لنافذة المناسبات، ويضم الرسالة التفاعلية وأرشيف الرسائل السابقة وأدوات المشاركة.</p>
+<iframe id="friday-window" title="رسالة الجمعة التفاعلية" src="friday-taiz-interactive.html" loading="lazy" style="display:block;width:100%;height:1050px;border:1px solid #d9ac52;border-radius:12px;background:#061326;overflow:hidden"></iframe>
+</section>
+
 </main>
 <footer><strong>شبكة أبو الأنوف الإعلامية</strong><p><a href="index.html">العودة إلى الواجهة الرئيسية</a></p></footer>
+
+<script>
+(function(){
+  const frame=document.getElementById('friday-window');
+  if(!frame) return;
+  window.addEventListener('message',function(event){
+    if(event.origin!==window.location.origin || event.source!==frame.contentWindow) return;
+    const data=event.data||{};
+    if(data.type==='abu-al-anouf-friday-resize' && Number.isFinite(data.height)){
+      frame.style.height=Math.max(650,Math.min(5000,data.height+12))+'px';
+    }
+  });
+})();
+</script>
+
 </body></html>
