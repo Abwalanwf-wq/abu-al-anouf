@@ -562,7 +562,9 @@
   "8d519a9d8649533670bd43ac74dde72d72ec4d1603465381d540c35f167ae3b7": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-aden-solidarity-2026-12-28.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-28T23:11:43.035922+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-28T23:11:43.035922+00:00",
+    "message_id": 145,
+    "delivered_at": "2026-12-28T23:11:46.544081+00:00"
   }
 }
