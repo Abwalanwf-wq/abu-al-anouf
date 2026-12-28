@@ -1,43 +1,51 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07182e">
-<title>الفصل الثالث: الإيمان واليوم الآخر | قراءة تفاعلية</title>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07182e"><title>الفصل الثالث: مطاعن الحوثيين في اليوم الآخر | قراءة تفاعلية</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#07182e;color:#fff;font:17px/1.9 Tahoma,Arial}
-main{max-width:950px;margin:auto;padding:14px}header,article{background:#102942;border:1px solid #cba65c;border-radius:14px;padding:18px;margin:14px 0}
-h1,h2{color:#edcb83;text-align:center}a{color:#edcb83}nav{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;align-items:center;margin:14px 0}
-button,.action{background:#183957;color:#fff;border:1px solid #cba65c;border-radius:9px;padding:9px 14px;font:inherit;text-decoration:none;cursor:pointer}
-button:disabled{opacity:.4}#page{display:block;width:100%;height:auto;background:#fff;border-radius:8px;margin:12px auto}
-#status{text-align:center;color:#edcb83;min-height:2em}.muted{text-align:center;color:#d5e0eb}
+*{box-sizing:border-box}body{margin:0;background:#07182e;color:#fff;font:17px/1.95 Tahoma,Arial}main{max-width:980px;margin:auto;padding:13px}a{color:#edca7e}
+header,.panel{background:#12324e;border:1px solid #c5a35f;border-radius:15px;padding:17px;margin:14px 0}header{text-align:center;background:linear-gradient(145deg,#183d5d,#091d32)}h1,h2{color:#f0d18e;text-align:center}h3{color:#f5dda8}
+.actions,.tabs,.pager{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:13px 0}
+button,.btn{background:#183e5d;color:white;border:1px solid #c5a35f;border-radius:10px;padding:9px 13px;font:inherit;text-decoration:none;cursor:pointer}button.active{background:#94743d}button:disabled{opacity:.4}
+.tab{flex:1 1 190px}.section{display:none}.section.active{display:block}.claim,.proof,.summary{padding:13px 15px;border-radius:10px;margin:12px 0}.claim{background:#3d2930;border-right:4px solid #d59b75}.proof{background:#0c3a45;border-right:4px solid #d5b66f}.summary{background:#14283a;border-right:4px solid #83a7bc}
+.note{color:#f0d18e}.muted{color:#cbd7e2}.tile{background:#0a2238;border:1px solid #45627b;border-radius:12px;padding:13px;margin:10px 0}label{display:block;padding:8px;border-bottom:1px solid #344f65}.feedback{min-height:2em;color:#f0d18e}progress{width:100%;accent-color:#d7b56c}
+@media(max-width:520px){main{padding:8px}header,.panel{padding:12px}body{font-size:16px}}
 </style></head><body><main>
-<a href="intellectual-library.html">العودة إلى فهرس المكتبة الفكرية</a>
-<header><h1>الفصل الثالث: الإيمان واليوم الآخر</h1><p class="muted">قراءة تفاعلية للملف الأصلي — 13 صفحة</p>
-<nav><a class="action" href="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf" target="_blank" rel="noopener">فتح PDF</a><a class="action" href="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf" download>تنزيل PDF</a></nav></header>
-<article><h2>قارئ الفصل التفاعلي</h2>
-<nav><button id="prev" disabled>السابق</button><span id="count">الصفحة 1 من 13</span><button id="next">التالي</button></nav>
-<p id="status" role="status" aria-live="polite">جارٍ تحميل الفصل…</p><canvas id="page" aria-label="صفحة الفصل"></canvas>
-<nav><button id="first">الأولى</button><button id="last">الأخيرة</button><a class="action" href="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf" target="_blank" rel="noopener">فتح / تنزيل الملف الأصلي</a></nav>
-<div style="border-top:1px solid #cba65c;padding-top:12px"><h2>مشاركة الفصل</h2><nav>
-<a class="action" id="wa" target="_blank" rel="noopener">واتساب</a><a class="action" id="tg" target="_blank" rel="noopener">تيليجرام</a><a class="action" id="fb" target="_blank" rel="noopener">فيسبوك</a><button id="copy">نسخ رابط الفصل</button></nav><p id="shareStatus" class="muted" aria-live="polite"></p></div>
-</article></main>
-<script type="module">
-const file="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf",status=document.getElementById('status'),canvas=document.getElementById('page'),ctx=canvas.getContext('2d');
-let pdf=null,current=1,renderTask=null,serial=0;const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
-async function draw(){if(!pdf)return;const token=++serial;if(renderTask){try{renderTask.cancel()}catch(e){}}
-status.textContent='جارٍ عرض الصفحة '+current+'…';try{const page=await pdf.getPage(current);if(token!==serial)return;
-const base=page.getViewport({scale:1}),width=Math.min(1100,Math.max(320,document.querySelector('article').clientWidth-36)),viewport=page.getViewport({scale:width/base.width}),ratio=window.devicePixelRatio||1;
-canvas.width=Math.floor(viewport.width*ratio);canvas.height=Math.floor(viewport.height*ratio);canvas.style.width=viewport.width+'px';canvas.style.height=viewport.height+'px';
-renderTask=page.render({canvasContext:ctx,viewport,transform:ratio!==1?[ratio,0,0,ratio,0,0]:null});await renderTask.promise;if(token!==serial)return;
-count.textContent='الصفحة '+current+' من '+pdf.numPages;prev.disabled=current===1;next.disabled=current===pdf.numPages;status.textContent='تم تحميل الصفحة بنجاح.';
-}catch(e){if(token===serial)status.textContent='تعذر عرض الصفحة داخل القارئ. استخدم زر فتح PDF أعلاه.';}}
-prev.onclick=()=>{if(current>1){current--;draw()}};next.onclick=()=>{if(pdf&&current<pdf.numPages){current++;draw()}};
-document.getElementById('first').onclick=()=>{current=1;draw()};document.getElementById('last').onclick=()=>{if(pdf){current=pdf.numPages;draw()}};
-window.addEventListener('resize',()=>{if(pdf)draw()});document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')next.click();if(e.key==='ArrowRight')prev.click()});
-const title="الفصل الثالث: الإيمان واليوم الآخر | المكتبة الفكرية",url=location.href;
-document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+url);
-document.getElementById('tg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(title);
-document.getElementById('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
-document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);document.getElementById('shareStatus').textContent='تم نسخ الرابط.'}catch(e){document.getElementById('shareStatus').textContent='انسخ الرابط من شريط العنوان.'}};
-try{const lib=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';pdf=await lib.getDocument(file).promise;current=1;await draw();if(pdf.numPages!==13)status.textContent='تم تحميل الملف وعدد صفحاته '+pdf.numPages+' (المتوقع 13).';}
-catch(e){status.textContent='تعذر تحميل القارئ التفاعلي؛ يمكن فتح أو تنزيل PDF مباشرة من الأزرار أعلاه.';}
-</script></body></html>
+<a href="intellectual-library.html">← العودة إلى فهرس المكتبة الفكرية</a>
+<header><p class="note">شبكة أبو الأنوف الإعلامية | المكتبة الفكرية والعقدية</p><h1>الفصل الثالث: مطاعن الحوثيين في اليوم الآخر</h1><p>دراسة عقدية تفكيكية في أصولهم وانحرافاتهم والردود المنهجية من الكتاب والسنة</p><p class="muted">قراءة تفاعلية في المحاور الأربعة — 13 صفحة</p>
+<div class="actions"><a class="btn" href="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf" target="_blank" rel="noopener">فتح PDF الأصلي</a><a class="btn" href="%D9%85%D8%B7%D8%A7%D8%B9%D9%86_%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%A2%D8%AE%D8%B1.pdf" download>تنزيل PDF</a></div></header>
+<section class="panel"><h2>خريطة المحاور الأربعة</h2><div class="tabs" id="tabs"></div><progress id="progress" max="4" value="1"></progress><p id="counter" class="note" style="text-align:center"></p><p class="muted">تتبع الدراسة أربعة ملفات عقدية: رؤية الله، وحياة البرزخ، والشفاعة، والإيمان بمرتكب الكبيرة وفقه الخوارج.</p></section>
+<div id="content"></div>
+<section class="panel"><h2>اختبر فهمك</h2><p class="muted">اختر إجابة واحدة لكل سؤال، ثم اضغط «تصحيح الإجابات» لعرض النتيجة والتفسير.</p><div id="quiz"></div><div class="actions"><button id="grade">تصحيح الإجابات</button><button id="reset">إعادة الاختبار</button></div><p id="result" class="feedback" aria-live="polite"></p></section>
+<section class="panel"><h2>الخلاصة الجامعة</h2><p>تختم الدراسة بالتأكيد على التسليم لما صح من نصوص الوحي، دون تحريف لظواهر النصوص أو تكذيب للمتواتر منها، وتربط ذلك بأصول الإيمان والعدل والرجاء والرحمة.</p><p class="note">الصفحات المصورة في PDF هي المرجع الكامل، وهذه القراءة تنظّم محاورها للتعلّم والمراجعة.</p></section>
+<section class="panel"><h2>مشاركة الفصل</h2><div class="actions"><a class="btn" id="wa" target="_blank" rel="noopener">واتساب</a><a class="btn" id="tg" target="_blank" rel="noopener">تيليجرام</a><a class="btn" id="fb" target="_blank" rel="noopener">فيسبوك</a><button id="copy">نسخ رابط الفصل</button></div><p id="shareStatus" class="feedback"></p></section>
+<footer class="muted" style="text-align:center">المكتبة الفكرية — شبكة أبو الأنوف الإعلامية</footer></main>
+<script>
+const sections=[
+{t:"المحور الأول: إنكار النعمة الأعظم — رؤية الله عز وجل",pages:"4–5",claim:"تعرض الدراسة إنكار رؤية المؤمنين لربهم في الآخرة، وتنقل في الصفحة الرابعة ما تنسبه إلى بعض الخطاب الحوثي من تأويلات تنفي الرؤية أو تقيدها.",body:"تقابل الدراسة ذلك بما تقرره من إجماع أهل السنة والجماعة على رؤية الله في الآخرة، وتعرض أدلة من القرآن والسنة وأقوال السلف. وتذكر من الأدلة القرآنية قوله تعالى: «وجوه يومئذ ناضرة * إلى ربها ناظرة» (القيامة: 22–23)، وقوله: «للذين أحسنوا الحسنى وزيادة» (يونس: 26)، وتفسر الزيادة برؤية الله الكريم.",proof:"في الصفحة الخامسة تجمع الدراسة ثلاثة مسارات للاستدلال: القرآن الكريم بآيتي القيامة ويونس؛ والسنة النبوية بحديث جرير بن عبد الله في رؤية القمر ليلة البدر، وحديث كشف الحجاب؛ وأقوال السلف، وتورد عبارة «السيف السَّف» في سياق النقل عن الإمام مالك كما تظهر في الرسم الأصلي.",summary:"محور الرد كما تصوغه الدراسة: إثبات الرؤية بالكتاب والسنة وأقوال السلف، وعدم صرف النصوص عن ظاهرها بلا حجة."},
+{t:"المحور الثاني: إنكار البرزخ والاستهزاء بالغيب",pages:"6–7",claim:"تعرض الدراسة إنكار عذاب القبر أو التشكيك فيه، وتصوير القبر على أنه حفرة لا يقع فيها نعيم أو عذاب، مع السخرية من أحوال البرزخ.",body:"توضح خريطة الصفحة السادسة أن البرزخ مرحلة فاصلة بين الدنيا والآخرة: الدنيا دار العمل، ثم الموت، فالبرزخ، ثم البعث، فالآخرة دار الجزاء الأكبر. وتقرر أن حياة البرزخ من أمور الغيب التي لا يعلم كيفيتها إلا الله، وأن فيها سؤال الملكين ونعيم القبر وعذابه.",proof:"في الصفحة السابعة تستدل الدراسة بآية آل فرعون: «النار يعرضون عليها غدواً وعشياً ويوم تقوم الساعة أدخلوا آل فرعون أشد العذاب» (غافر: 46)، وتذكر آية قوم نوح (نوح: 25)، ثم تعرض حديث المرور على القبرين: «إنهما ليعذبان وما يعذبان في كبير…»، ودعاء النبي ﷺ بالاستعاذة من عذاب القبر.",summary:"تتعامل الدراسة مع البرزخ بوصفه غيباً ثابتاً بالنصوص، وتفرّق بين ثبوت الخبر الشرعي وبين عدم إدراك كيفية الحياة البرزخية."},
+{t:"المحور الثالث: إنكار الشفاعة للعصاة وتضييق رحمة الله",pages:"8",claim:"تعرض الدراسة إنكار الشفاعة للعصاة، وتذكر أن الخطاب محل النقد يثبت بعض أنواع الشفاعة ثم ينكر الشفاعة في عصاة المؤمنين.",body:"ترسم الصفحة الثامنة أنواع الشفاعة يوم القيامة: الشفاعة العظمى، والشفاعة في استفتاح باب الجنة، والشفاعة في تخفيف العذاب عن أبي طالب كما ورد في الرسم، والشفاعة في عصاة المؤمنين. وتنتقد الدراسة التناقض في إثبات بعض الأنواع وإنكار شفاعة عصاة الموحدين.",proof:"المحور الذي تبرزه الدراسة هو أن الشفاعة لا تكون استقلالاً عن الله، بل بإذنه ورضاه، وأن إنكار ما ثبت من شفاعة عصاة المؤمنين يضيّق ما دلت عليه النصوص من رحمة الله.",summary:"خلاصة المحور: إثبات الشفاعة على وفق النصوص، مع الإيمان بأنها لا تقع إلا بإذن الله ورضاه."},
+{t:"المحور الرابع: نفي الإيمان عن مرتكب الكبيرة — فقه الخوارج",pages:"9–12",claim:"تعرض الدراسة تكفير مرتكب الكبيرة وإخراجه من الإسلام والحكم بخلوده في النار، وتربط هذا المسلك بأصل الخوارج والمعتزلة في باب الأسماء والأحكام.",body:"تعرض الصفحة التاسعة نقداً منهجياً لهذا المسلك: مساواة عصاة الموحدين بالكفار الجاحدين في الخلود، وتعارض ذلك مع العدل الإلهي وحكمة الميزان. وتذكر أن الرد النقلي يقوم على ثبوت النصوص في الشفاعة، والدعوة المستحقة، وخروج الموحدين من النار برحمة الله. وفي الصفحة العاشرة تشرح الدراسة أن مرتكب الكبيرة لا يخرج من الإسلام بمجرد الكبيرة ولا يصبح كافراً مخلداً، وتعرض جدول مقارنة بين مذهب الحوثي ومذهب أهل السنة والجماعة.",proof:"وفق جدول الصفحة العاشرة: مرتكب الكبيرة عند أهل السنة مؤمن بإيمانه فاسق بكبيرته، وهو تحت المشيئة؛ إن شاء الله عذبه وإن شاء غفر له. أما تصوير الخلود الأبدي في النار ونفي الشفاعة عنه فيناقض ما تعرضه الدراسة من نصوص الرحمة والشفاعة. وتناقش الصفحة الحادية عشرة الاستدلال بالقتال بين المؤمنين وبآية القصاص، وتقرر أن النصوص لا تسوّي بين وقوع الذنب والخروج من الملة. وتلخص الصفحة الثانية عشرة جذور الانحراف في تبديع الإجماع، وتجريد الرجاء، وتكذيب الوحي.",summary:"النتيجة التي تنتهي إليها الدراسة: الكبيرة لا تجعل صاحبها كافراً خارجاً من الملة، بل يبقى تحت مشيئة الله، ويجمع منهج أهل السنة بين العدل والرجاء والرحمة."}
+];
+const questions=[
+{q:"ما الأدلة التي جمعتها الدراسة لإثبات رؤية الله في الآخرة؟",o:["القرآن والسنة وأقوال السلف","القياس وحده","الروايات التاريخية فقط"],a:0,e:"الصفحة الخامسة تعرض مسارات الاستدلال الثلاثة: القرآن والسنة وأقوال السلف."},
+{q:"ما المقصود بالبرزخ في خريطة الصفحة السادسة؟",o:["دار العمل قبل الموت","مرحلة فاصلة بين الدنيا والآخرة","اسم آخر ليوم الحساب"],a:1,e:"الرسم يوضح التسلسل: الدنيا، الموت، البرزخ، البعث، الآخرة."},
+{q:"أي دليل من السنة أوردته الدراسة في باب عذاب القبر؟",o:["حديث المرور على القبرين","حديث الأذان","حديث تحويل القبلة"],a:0,e:"الصفحة السابعة تورد حديث القبرين ودعاء الاستعاذة من عذاب القبر."},
+{q:"ما الضابط الذي تؤكد عليه الدراسة في باب الشفاعة؟",o:["تقع استقلالاً دون إذن الله","لا تقع إلا بإذن الله ورضاه","تختص بالدنيا فقط"],a:1,e:"الشفاعة في الاعتقاد الإسلامي مرتبطة بإذن الله ورضاه، وهذا ما يؤكده المحور."},
+{q:"كيف تصف الدراسة مرتكب الكبيرة عند أهل السنة والجماعة؟",o:["كافر مخلد في النار","مؤمن بإيمانه فاسق بكبيرته وتحت المشيئة","خارج من الإسلام حكماً"],a:1,e:"جدول المقارنة في الصفحة العاشرة يعرض هذا التفصيل في مذهب أهل السنة."},
+{q:"ما النتيجة التي ترفضها الدراسة في شأن مرتكب الكبيرة؟",o:["أنه قد يعاقب","أنه تحت مشيئة الله","الحكم بكفره وخلوده الأبدي لمجرد الكبيرة"],a:2,e:"الدراسة ترفض مساواة مرتكب الكبيرة بالكافر الجاحد في الخلود."},
+{q:"ما الجذور المنهجية التي تلخصها الصفحة الثانية عشرة؟",o:["تبديع الإجماع وتجريد الرجاء وتكذيب الوحي","تعظيم الإجماع والرجاء","الاقتصار على مسائل اللغة"],a:0,e:"هذه هي الأصول الثلاثة المعروضة في التشخيص العقدي."},
+{q:"ما العبارة الجامعة في خاتمة الدراسة؟",o:["تقديم الرأي على النص","التسليم لما صح من الله ورسوله دون تحريف أو تكذيب للمتواتر","رد جميع نصوص الغيب"],a:1,e:"الصفحة الثالثة عشرة تجعل التسليم للوحي الصحيح أساس النجاة في باب الغيب."}
+];
+let current=0;
+function render(){document.getElementById('tabs').innerHTML=sections.map((s,i)=>'<button class="tab '+(i===current?'active':'')+'" data-tab="'+i+'">'+(i+1)+'. '+s.t.replace(/^المحور [^:]+: /,'')+'</button>').join('');
+document.getElementById('content').innerHTML=sections.map((s,i)=>'<article class="panel section '+(i===current?'active':'')+'"><p class="note">مواضع هذا المحور في الدراسة الأصلية: الصفحات '+s.pages+'</p><h2>'+s.t+'</h2><div class="claim"><b>الدعوى التي تناقشها الدراسة</b><br>'+s.claim+'</div><p>'+s.body+'</p><div class="proof"><b>الأدلة ومحاور التفنيد</b><br>'+s.proof+'</div><div class="summary"><b>خلاصة المحور</b><br>'+s.summary+'</div><nav><button data-prev="'+i+'" '+(i===0?'disabled':'')+'>المحور السابق</button><button data-next="'+i+'" '+(i===3?'disabled':'')+'>المحور التالي</button></nav></article>').join('');
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{current=+b.dataset.tab;render();document.getElementById('content').scrollIntoView({behavior:'smooth'})});
+document.querySelectorAll('[data-prev]').forEach(b=>b.onclick=()=>{current=Math.max(0,current-1);render()});document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{current=Math.min(3,current+1);render()});
+document.getElementById('progress').value=current+1;document.getElementById('counter').textContent='المحور '+(current+1)+' من 4';}
+function buildQuiz(){document.getElementById('quiz').innerHTML=questions.map((q,i)=>'<article class="tile"><b>'+(i+1)+'. '+q.q+'</b>'+q.o.map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="f'+i+'"></p></article>').join('');document.getElementById('result').textContent='';}
+document.getElementById('grade').onclick=()=>{let score=0,answered=0;questions.forEach((q,i)=>{const v=document.querySelector('input[name="q'+i+'"]:checked'),f=document.getElementById('f'+i);if(v){answered++;if(+v.value===q.a){score++;f.textContent='إجابة صحيحة. '+q.e}else f.textContent='إجابة غير صحيحة. '+q.e}else f.textContent='لم تجب عن السؤال. '+q.e});document.getElementById('result').textContent='نتيجتك: '+score+' من '+questions.length+' — أجبت عن '+answered+' أسئلة.';};
+document.getElementById('reset').onclick=buildQuiz;
+const url=location.href,title='الفصل الثالث: مطاعن الحوثيين في اليوم الآخر | المكتبة الفكرية';
+document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+url);document.getElementById('tg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(title);document.getElementById('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);document.getElementById('shareStatus').textContent='تم نسخ رابط الفصل.'}catch(e){document.getElementById('shareStatus').textContent='انسخ الرابط من شريط العنوان.'}};
+render();buildQuiz();
+</script></main></body></html>
