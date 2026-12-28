@@ -32,6 +32,15 @@ footer{text-align:center;background:var(--blue);color:white}@media(max-width:600
 
 <section class="card"><h2>اختصاص فرع الحقوق والشأن الإنساني</h2><p>يتابع هذا الفرع قضايا حقوق الإنسان والشأن الإنساني، ويرصد أوضاع المدنيين والنازحين والمتضررين، والحريات والحقوق الأساسية، وحماية الأطفال والفئات الأشد ضعفًا، والاحتياجات الإغاثية والخدمات الأساسية؛ مع الالتزام بالدقة واحترام الكرامة والخصوصية والتحقق من المعلومات.</p></section><section class="card"><h2>مبادئ التوثيق</h2><ul><li>التمييز بين الشهادة المباشرة والمعلومة المنقولة.</li><li>عدم نشر معلومات شخصية قد تعرّض أشخاصًا للخطر دون مبرر.</li><li>إتاحة حق الرد وتصحيح المعلومات عند ظهور أدلة موثوقة.</li><li>نسبة الأرقام والتقارير إلى الجهة وتاريخ النشر.</li></ul></section>
 
+<section class="card" id="taiz-waste-crisis">
+<h2>تعز: تراكم نحو 37 ألف طن من النفايات يفاقم المخاطر الصحية والبيئية</h2>
+<p class="small">28 ديسمبر 2026 | ملف الحصار والخدمات الأساسية</p>
+<p>أفاد تقرير صحفي نقلًا عن مكتب شؤون الحصار في محافظة تعز بأن منع شاحنات النظافة من الوصول إلى المقلب المخصص للنفايات في منطقة الضباب أدى إلى تراكم نحو 37 ألف طن من القمامة في شوارع المدينة وأحيائها السكنية. وحذّر المكتب من تفاقم التلوث البيئي ومخاطر انتشار الأمراض والأوبئة، بما يهدد صحة السكان، ولا سيما الأطفال وكبار السن.</p>
+<p><strong>البعد الحقوقي والإنساني:</strong> تعطل خدمات جمع النفايات والتخلص الآمن منها يمس الحق في الصحة والبيئة السليمة، ويضاعف الأعباء على السكان في ظل تدهور الخدمات الأساسية واستمرار القيود على حركة الإمدادات.</p>
+<p><strong>المصدر:</strong> <a href="https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192341" target="_blank" rel="noopener">يمن مونيتور – حصار الحوثيين يراكم 37 ألف طن من النفايات في شوارع تعز</a>، 28 ديسمبر 2026.</p>
+<p class="note">تنبيه توثيقي: رقم 37 ألف طن والتحذيرات الصحية منسوبة إلى مكتب شؤون الحصار كما نقلها المصدر الصحفي؛ ولم تُعرض هنا باعتبارها قياسًا مستقلًا تحققت منه الشبكة ميدانيًا.</p>
+</section>
+
 <section class="share-panel" aria-label="مشاركة الصحيفة والمادة">
   <h2>شارك شبكة أبو الأنوف الإعلامية</h2>
   <p>شارك الموقع كاملًا أو أرسل رابط هذه الصفحة/المادة التي تقرؤها.</p>
@@ -52,7 +61,7 @@ footer{text-align:center;background:var(--blue);color:white}@media(max-width:600
   const siteUrl = 'https://abwalanwf-wq.github.io/Yemen-news-2026-10-02/';
   const pageUrl = window.location.href.split('#')[0];
   const pageTitle = document.title || 'شبكة أبو الأنوف الإعلامية';
-  const fullText = pageTitle + ' — شبكة أبو الأنوف الإعلامية\n' + pageUrl;
+  const fullText = pageTitle + ' — شبكة أبو الأنوف الإعلامية\\n' + pageUrl;
   const enc = encodeURIComponent;
   document.querySelectorAll('.share-panel').forEach(function(panel){
     const status = panel.querySelector('.share-status');
@@ -61,7 +70,7 @@ footer{text-align:center;background:var(--blue);color:white}@media(max-width:600
     const title = document.title || 'شبكة أبو الأنوف الإعلامية';
     const text = title + ' — شبكة أبو الأنوف الإعلامية';
     panel.querySelector('[data-share-whatsapp]').href =
-      'https://wa.me/?text=' + enc(text + '\n' + current);
+      'https://wa.me/?text=' + enc(text + '\\n' + current);
     panel.querySelector('[data-share-facebook]').href =
       'https://www.facebook.com/sharer/sharer.php?u=' + enc(current);
     panel.querySelector('[data-share-x]').href =
