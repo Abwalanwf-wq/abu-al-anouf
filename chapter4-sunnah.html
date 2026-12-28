@@ -1,62 +1,59 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>الفصل الرابع: مطاعن الحوثي في السنة النبوية | المكتبة الفكرية</title>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07182e"><title>الفصل الرابع: مطاعن الحوثي في السنة النبوية | قراءة تفاعلية</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#07182e;color:#fff;font:17px/1.9 Tahoma,Arial}
-main{max-width:950px;margin:auto;padding:14px}header,article{background:#102942;border:1px solid #cba65c;border-radius:14px;padding:18px;margin:14px 0}
-h1,h2{color:#edcb83;text-align:center}a{color:#edcb83}nav{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;align-items:center;margin:14px 0}
-button,.action{background:#183957;color:#fff;border:1px solid #cba65c;border-radius:9px;padding:9px 14px;font:inherit;text-decoration:none}
-button:disabled{opacity:.4}#page{display:block;width:100%;height:auto;background:#fff;border-radius:8px;margin:12px auto}
-#status{text-align:center;color:#edcb83;min-height:2em}.muted{text-align:center;color:#d5e0eb}
-</style>
-</head>
-<body><main>
-<a href="intellectual-library.html">العودة إلى فهرس المكتبة الفكرية</a><nav><a class="action" href="intellectual-library.html#chapter-4">فتح وضع المحاضر والعرض التفاعلي</a></nav>
-<header><h1>الفصل الرابع: مطاعن الحوثي في السنة النبوية</h1><p class="muted">قراءة تفاعلية للملف الأصلي — أربع صفحات</p>
-<nav><a class="action" href="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf" target="_blank" rel="noopener">فتح PDF</a><a class="action" href="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf" download>تحميل PDF</a></nav></header>
-<article><h2>قارئ الفصل التفاعلي</h2>
-<nav><button id="prev" disabled>السابق</button><span id="count">الصفحة 1 من 4</span><button id="next">التالي</button></nav>
-<p id="status" role="status" aria-live="polite">جارٍ تحميل الفصل…</p><canvas id="page" aria-label="صفحة الفصل"></canvas>
-<nav><button id="first">الأولى</button><button id="last">الأخيرة</button><a class="action" href="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf" target="_blank" rel="noopener">فتح / تنزيل الملف الأصلي</a></nav>
-<div style="border-top:1px solid #cba65c;padding-top:12px"><h2>مشاركة الفصل</h2><nav>
-<a class="action" id="wa" target="_blank" rel="noopener">واتساب</a>
-<a class="action" id="tg" target="_blank" rel="noopener">تيليجرام</a>
-<a class="action" id="fb" target="_blank" rel="noopener">فيسبوك</a>
-<button id="copy">نسخ رابط الفصل</button></nav><p id="shareStatus" class="muted"></p></div>
-</article></main>
-<script type="module">
-const file="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf";
-const status=document.getElementById('status'),canvas=document.getElementById('page'),ctx=canvas.getContext('2d');
-let pdf=null,current=1,renderTask=null,serial=0;
-const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
-async function draw(){
- if(!pdf)return;const token=++serial;if(renderTask){try{renderTask.cancel()}catch(e){}}
- status.textContent='جارٍ عرض الصفحة '+current+'…';
- try{const page=await pdf.getPage(current);if(token!==serial)return;
- const base=page.getViewport({scale:1});const width=Math.min(1100,Math.max(320,document.querySelector('article').clientWidth-36));
- const viewport=page.getViewport({scale:width/base.width});const ratio=window.devicePixelRatio||1;
- canvas.width=Math.floor(viewport.width*ratio);canvas.height=Math.floor(viewport.height*ratio);
- canvas.style.width=viewport.width+'px';canvas.style.height=viewport.height+'px';
- renderTask=page.render({canvasContext:ctx,viewport,transform:ratio!==1?[ratio,0,0,ratio,0,0]:null});
- await renderTask.promise;if(token!==serial)return;
- count.textContent='الصفحة '+current+' من '+pdf.numPages;prev.disabled=current===1;next.disabled=current===pdf.numPages;
- status.textContent='تم تحميل الصفحة بنجاح.';
- }catch(e){if(token===serial)status.textContent='تعذر عرض الصفحة داخل القارئ. استخدم زر فتح PDF أعلاه.';}
-}
-prev.onclick=()=>{if(current>1){current--;draw()}};
-next.onclick=()=>{if(pdf&&current<pdf.numPages){current++;draw()}};
-document.getElementById('first').onclick=()=>{current=1;draw()};
-document.getElementById('last').onclick=()=>{if(pdf){current=pdf.numPages;draw()}};
-window.addEventListener('resize',()=>{if(pdf)draw()});
-document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')next.click();if(e.key==='ArrowRight')prev.click()});
-const title='الفصل الرابع: مطاعن الحوثي في السنة النبوية | المكتبة الفكرية';
-const url=location.href;
-document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+url);
-document.getElementById('tg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(title);
-document.getElementById('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
-document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);document.getElementById('shareStatus').textContent='تم نسخ الرابط.'}catch(e){document.getElementById('shareStatus').textContent='انسخ الرابط من شريط العنوان.'}};
-try{const lib=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';pdf=await lib.getDocument(file).promise;current=1;await draw();}
-catch(e){status.textContent='تعذر تحميل القارئ التفاعلي؛ يمكن فتح أو تنزيل PDF مباشرة من الأزرار أعلاه.';}
+:root{--navy:#07182e;--panel:#102b46;--gold:#d8b66b;--cream:#fff7e5;--muted:#c8d4df}
+*{box-sizing:border-box}body{margin:0;background:var(--navy);color:#fff;font:17px/1.9 Tahoma,Arial}main{max-width:980px;margin:auto;padding:14px}a{color:var(--gold)}
+header,.panel{border:1px solid #9f824a;border-radius:16px;background:linear-gradient(145deg,#173d60,#0c2037);padding:18px;margin:14px 0}header{text-align:center;padding:24px 16px}h1,h2{color:#f1d18a;line-height:1.5}h3{color:#ffe3a9}
+.actions,.tabs,.pager{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:13px 0}
+button,.btn{background:#173e60;color:white;border:1px solid var(--gold);border-radius:10px;padding:9px 13px;font:inherit;text-decoration:none;cursor:pointer}
+button.active,button[aria-current=true]{background:#98763c}.tab{flex:1 1 150px}.section{display:none}.section.active{display:block}
+.claim{background:#3b2630;border-right:4px solid #d59a73;padding:12px 15px;border-radius:10px;margin:12px 0}
+.proof{background:#102f3d;border-right:4px solid var(--gold);padding:12px 15px;border-radius:10px;margin:12px 0}
+.note{color:#f3d99e;font-size:.94em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.tile{background:#0b2138;border:1px solid #45627b;border-radius:12px;padding:13px}label{display:block;padding:8px;border-bottom:1px solid #39536a}
+.feedback{min-height:2em;color:#f4d68c}progress{width:100%;height:9px;accent-color:var(--gold)}
+@media(max-width:520px){main{padding:9px}header,.panel{padding:13px}body{font-size:16px}}
+</style></head><body><main>
+<a href="intellectual-library.html">← العودة إلى المكتبة الفكرية</a>
+<header><p class="note">شبكة أبو الأنوف الإعلامية | المكتبة الفكرية والعقدية</p><h1>الفصل الرابع: مطاعن الحوثي في السنة النبوية</h1>
+<p>قراءة تفاعلية بالمباحث والأدلة وأسئلة المراجعة</p><p class="note">المحتوى منظم وفق مباحث الدراسة الأصلية ذات الصفحات الأربع. ملف PDF هو المرجع الكامل للنص.</p>
+<div class="actions"><a class="btn" href="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf" target="_blank" rel="noopener">فتح PDF الأصلي</a><a class="btn" href="%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%20%D9%85%D8%B7%D8%A7%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9.pdf" download>تنزيل PDF</a></div></header>
+<section class="panel"><h2>فهرس المباحث</h2><div class="tabs" id="tabs"></div><progress id="progress" max="9" value="1"></progress><p id="counter" class="note" style="text-align:center"></p></section>
+<div id="content"></div>
+<section class="panel"><h2>اختبر فهمك</h2><p class="note">اختر إجابة واحدة لكل سؤال، ثم اضغط «تصحيح الإجابات» لعرض النتيجة والتفسير.</p><div id="quiz"></div><div class="actions"><button id="grade">تصحيح الإجابات</button><button id="reset">إعادة الاختبار</button></div><p id="result" class="feedback" aria-live="polite"></p></section>
+<section class="panel"><h2>مشاركة الفصل</h2><div class="actions"><a class="btn" id="wa" target="_blank" rel="noopener">واتساب</a><a class="btn" id="tg" target="_blank" rel="noopener">تيليجرام</a><a class="btn" id="fb" target="_blank" rel="noopener">فيسبوك</a><button id="copy">نسخ رابط الفصل</button></div><p id="shareStatus" class="feedback"></p></section>
+<footer class="note" style="text-align:center">المكتبة الفكرية — شبكة أبو الأنوف الإعلامية</footer>
+</main><script>
+const sections=[
+{t:"المبحث الأول: مكانة السنة النبوية وحجيتها",claim:"السنة هي المصدر الثاني للتشريع بعد القرآن الكريم، وتشمل القولية والفعلية والتقريرية.",body:"تعرض الدراسة علاقة السنة بالقرآن في ثلاثة أوجه: موافقة مؤكدة، وبيان وتفصيل للمجمل، واستقلال بتشريع بعض الأحكام. وتقرر حجيتها بالقرآن والسنة وإجماع الصحابة والأمة والأدلة العقلية.",proof:"تستدل الدراسة بأن إقامة فرائض الإسلام، كالصلاة والزكاة والحج، لا تستقل بها تفاصيل القرآن المجملة دون البيان النبوي.",key:"محور المبحث: بيان منزلة السنة بوصفها المصدر الثاني للتشريع وبياناً للقرآن."},
+{t:"المبحث الثاني: دعوى كفاية القرآن الكريم",claim:"تنسب الدراسة إلى الخطاب الحوثي القول بكفاية القرآن وحده، والتشكيك في السنة وكتب الفقه والأصول، وحصر التشريع والبيان في أهل البيت.",body:"ترد الدراسة بأن القرآن نفسه أوجب طاعة الرسول وجعل له وظيفة البيان. كما تناقش قصور حصر المرويات في رواة معينين عن بيان تفاصيل الفرائض، وتشير إلى الانتقائية في قبول ما يوافق الموقف ورد ما يخالفه.",proof:"الوجه المركزي في الرد كما تعرضه الدراسة: الاحتجاج بالقرآن لإقصاء السنة يتعارض مع الأمر القرآني بطاعة الرسول واتباع بيانه.",key:"محور المبحث: لا تعارض بين الاحتجاج بالقرآن واتباع السنة؛ فالقرآن يأمر باتباع الرسول."},
+{t:"المبحث الثالث: اشتراط عرض السنة على القرآن",claim:"تعرض الدراسة اشتراط عرض الأحاديث على القرآن قبل قبولها، والاستدلال بحديث «فما أتاكم عني فاعرضوه على كتاب الله».",body:"تذكر الدراسة أن حديث العرض موضوع عند أئمة الحديث، وأن جعل هذا الشرط قاعدة عامة يفتح باب رد ما استقلت السنة ببيانه من الأحكام، ويضعف أدوات نقد الرواية كعلم الرجال والجرح والتعديل.",proof:"تستشهد الدراسة بقوله تعالى: «من يطع الرسول فقد أطاع الله» (النساء: 80)، وتقرر أن طاعة الرسول مطلوبة ولا يصح إبطال السنة بقاعدة لا تثبت عندها.",key:"محور المبحث: لا يُجعل حديث لا يصح دليلاً لإهدار السنة أو تعطيل علوم الحديث."},
+{t:"المبحث الرابع: شبهة تأخر تدوين السنة",claim:"تنسب الدراسة إلى المعترضين القول إن النبي ﷺ نهى عن كتابة الحديث، وإن تدوين السنة تأخر إلى القرن الثاني الهجري، بما أتاح دخول الكذب والدس.",body:"ترد الدراسة بوجود كتابة مبكرة في العهد النبوي، وتذكر صحيفة عبد الله بن عمرو، وما نُقل عن علي، وأمر النبي ﷺ بالكتابة لأبي شاة. كما تذكر أن النهي عن الكتابة كان مؤقتاً خشية التباس الحديث بالقرآن ثم جاء الإذن.",proof:"تورد الدراسة إحصاءً يفيد أن 52 صحابياً و152 تابعياً كتبوا الحديث، وتفرق بين بداية الكتابة وبين جمع السنة لاحقاً في مصنفات مستقلة.",key:"محور المبحث: تأخر التصنيف في كتب جامعة لا يعني غياب الكتابة أو الحفظ في العهد الأول."},
+{t:"المبحث الخامس: دعوى حفظ القرآن دون السنة",claim:"تعرض الدراسة حصر وعد الحفظ الإلهي في القرآن وحده، دون السنة النبوية.",body:"تستدل الدراسة بعموم لفظ الذكر وبكون السنة وحياً مبيناً، وتقرر أن فهم كثير من أحكام القرآن والعمل بها مرتبطان بالبيان النبوي. كما تبرز دور علوم الإسناد والجرح والتعديل والرحلة في طلب الحديث في صيانة السنة.",proof:"تستشهد الدراسة بآيتي الحجر: 9، والنجم: 3–4، وتعرضهما ضمن حجتها على تلازم حفظ النص والبيان.",key:"محور المبحث: حفظ السنة في تصور الدراسة تحقق عبر الوحي والوسائل العلمية التي أقامها العلماء."},
+{t:"المبحث السادس: الطعن في أبي هريرة رضي الله عنه",claim:"تعرض الدراسة اتهام أبي هريرة رضي الله عنه بالكذب والوضع وخدمة معاوية، والاستدلال بكثرة مروياته مع قصر مدة صحبته.",body:"ترد الدراسة ببيان ملازمته للنبي ﷺ وتفرغه للرواية، وطول حياته بعد وفاة النبي ﷺ، وتورد شهادات عدد من الصحابة والعلماء له بالحفظ والأمانة. كما تناقش عدد مروياته بعد حذف المكرر ومشاركة غيره له في الرواية.",proof:"تذكر الدراسة دعاء النبي ﷺ له بالحفظ، وشهادات طلحة وابن عمر وأُبيّ والشافعي والبخاري، وتورد أرقاماً تفصيلية في عدد المرويات.",key:"محور المبحث: مناقشة كثرة الرواية تكون بفحص طرق الحديث ومشاركة الرواة، لا بمجرد الاستغراب من العدد."},
+{t:"المبحث السابع: الطعن في كتب السنة والصحيحين",claim:"تعرض الدراسة رفض صحيح البخاري ومسلم، واتهام البخاري بالتدليس، والطعن في أئمة الحديث بسبب أصولهم غير العربية.",body:"تورد الدراسة تلقي أهل الاختصاص للصحيحين بالقبول، وتناقش اعتماد فقهاء من المدرسة الهادوية على كتب الحديث في الفقه، وترفض تحويل الانتماء العرقي إلى معيار للحكم على العلم والرواية.",proof:"تؤكد الدراسة أن العلم الشرعي لا يحتكر في عرق أو سلالة، وأن معيار الرواية هو قواعد العلم والتحقيق.",key:"محور المبحث: تقويم كتب الحديث علميّاً لا عرقيّاً، مع فحص دعوى التناقض في التعامل معها."},
+{t:"المبحث الثامن: السنة العملية والسنة القولية",claim:"تعرض الدراسة تعريف السنة بأنها الحركة العملية فقط، بما يؤدي إلى إهدار السنة القولية المدونة في كتب الحديث.",body:"تقرر الدراسة أن السنة القولية أصل في بيان الأحكام، وأن الفعل المجرد قد لا يدل وحده على الوجوب إلا بقرينة أو قول يبينه. وتذكر مثال «صلوا كما رأيتموني أصلي».",proof:"بحسب الدراسة، حصر السنة في المتواتر العملي وحده يوقع في اللبس ويعطل أحكاماً في العبادات والمعاملات.",key:"محور المبحث: السنة القولية والعملية متكاملتان، ولا يصح إسقاط أحد القسمين."},
+{t:"المبحث التاسع: حجية خبر الآحاد",claim:"تعرض الدراسة رد أخبار الآحاد بحجة أنها لا تبلغ التواتر وقد تكون مظنة للكذب أو الوضع.",body:"تستدل الدراسة بعمل النبي ﷺ في إرسال أفراد لتبليغ الدين، وبعمل الصحابة في قبول خبر الواحد العدل الضابط، وتقرر أن رد أخبار الآحاد يفضي إلى إسقاط عدد كبير من الأحكام العملية.",proof:"تذكر الدراسة آية التثبت من خبر الفاسق (الحجرات: 6)، وتفرق بين خبر الفاسق الذي يحتاج إلى تبين وخبر العدل الضابط الذي تقرر حجية العمل به.",key:"محور المبحث: خبر الواحد العدل الضابط حجة في منهج الدراسة، وليس كل خبر آحاد مردوداً لمجرد كونه آحاداً."}
+];
+const questions=[
+{q:"ما المنزلة التي تقررها الدراسة للسنة النبوية؟",o:["المصدر الثاني للتشريع وبيان للقرآن","مصدر تاريخي غير تشريعي","بديل عن القرآن"],a:0,e:"المبحث الأول يقرر أنها المصدر الثاني، وأنها توافق القرآن وتبين مجمله وقد تستقل ببعض الأحكام."},
+{q:"ما الرد الرئيس على دعوى كفاية القرآن مع إقصاء السنة؟",o:["إلغاء علوم اللغة","أن القرآن نفسه يأمر بطاعة الرسول واتباع بيانه","حصر البيان في رواية شخص واحد"],a:1,e:"تربط الدراسة بين الأمر القرآني بطاعة الرسول وبين حجية السنة وبيانها."},
+{q:"كيف تفسر الدراسة النهي عن كتابة الحديث؟",o:["منع دائم لكل كتابة","نهي مؤقت خشية التباس الحديث بالقرآن ثم جاء الإذن","دليل على عدم حجية السنة"],a:1,e:"هذا هو التفسير الذي تعرضه الدراسة، مع ذكر أمثلة للكتابة المبكرة."},
+{q:"ما العلوم التي تذكرها الدراسة في حفظ السنة؟",o:["علم الإسناد والجرح والتعديل","علم الحساب وحده","التاريخ الشفهي فقط"],a:0,e:"تذكر الدراسة الإسناد والجرح والتعديل والرحلة في طلب الحديث."},
+{q:"ما المعيار الذي ترفض الدراسة استبداله بالطعن العرقي في رواة الحديث؟",o:["النسب والسلالة","الشهرة السياسية","التحقيق العلمي وقواعد الرواية"],a:2,e:"تؤكد الدراسة أن العلم والرواية يقوّمان بقواعد الاختصاص لا بالانتماء العرقي."},
+{q:"ما الذي تقرره الدراسة بشأن خبر الآحاد؟",o:["يرد كله دون فحص","يقبل خبر العدل الضابط وفق قواعده","لا يعمل به في أي حكم"],a:1,e:"تعرض الدراسة حجية خبر الواحد العدل الضابط وتستدل بعمل النبي والصحابة."}
+];
+let current=0;
+function render(){document.getElementById('tabs').innerHTML=sections.map((s,i)=>'<button class="tab '+(i===current?'active':'')+'" data-tab="'+i+'">'+(i+1)+'. '+s.t.replace(/^المبحث [^:]+: /,'')+'</button>').join('');
+document.getElementById('content').innerHTML=sections.map((s,i)=>'<article class="panel section '+(i===current?'active':'')+'"><h2>'+s.t+'</h2><div class="claim"><b>الفكرة أو الدعوى المعروضة في الدراسة</b><br>'+s.claim+'</div><p>'+s.body+'</p><div class="proof"><b>الأدلة ومحاور التفنيد كما أوردتها الدراسة</b><br>'+s.proof+'</div><p class="note"><b>خلاصة المبحث:</b> '+s.key+'</p><div class="pager"><button data-prev="'+i+'" '+(i===0?'disabled':'')+'>المبحث السابق</button><button data-next="'+i+'" '+(i===8?'disabled':'')+'>المبحث التالي</button></div></article>').join('');
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{current=+b.dataset.tab;render();document.getElementById('content').scrollIntoView({behavior:'smooth'})});
+document.querySelectorAll('[data-prev]').forEach(b=>b.onclick=()=>{current=Math.max(0,current-1);render()});document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{current=Math.min(8,current+1);render()});
+document.getElementById('progress').value=current+1;document.getElementById('counter').textContent='المبحث '+(current+1)+' من '+sections.length;}
+function buildQuiz(){document.getElementById('quiz').innerHTML=questions.map((q,i)=>'<article class="tile"><b>'+(i+1)+'. '+q.q+'</b>'+q.o.map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="f'+i+'"></p></article>').join('');document.getElementById('result').textContent='';}
+document.getElementById('grade').onclick=()=>{let score=0,answered=0;questions.forEach((q,i)=>{const v=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(v){answered++;if(+v.value===q.a){score++;f.textContent='إجابة صحيحة. '+q.e}else f.textContent='إجابة غير صحيحة. '+q.e}else f.textContent='لم تجب عن السؤال. '+q.e});document.getElementById('result').textContent='نتيجتك: '+score+' من '+questions.length+' — أجبت عن '+answered+' أسئلة.';};
+document.getElementById('reset').onclick=buildQuiz;
+const url=location.href,title='الفصل الرابع: مطاعن الحوثي في السنة النبوية | المكتبة الفكرية';
+document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+url);document.getElementById('tg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(title);document.getElementById('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);document.getElementById('shareStatus').textContent='تم نسخ رابط الفصل.'}catch(e){document.getElementById('shareStatus').textContent='تعذر النسخ التلقائي؛ انسخ الرابط من شريط العنوان.'}};
+render();buildQuiz();
 </script></body></html>
