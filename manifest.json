@@ -1,0 +1,62 @@
+[
+  {
+    "title": "تعز على حافة الانهيار الصحي.. لوموند تحذر من توقف العمليات الجراحية",
+    "date": "27–28 ديسمبر 2026",
+    "page": "pages/01-taiz-health.html",
+    "poster": "assets/poster-01-taiz-health.png",
+    "sources": [
+      {
+        "name": "صحيفة لوموند الفرنسية",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/28/yemen-s-besieged-city-of-taiz-teeters-on-the-brink-of-health-system-collapse-within-10-days-operating-rooms-will-have-to-close-for-lack-of-anesthesia_6814514_4.html"
+      }
+    ]
+  },
+  {
+    "title": "الرئاسة اليمنية تنعى اللواء حمدي شكري وتؤكد استمرار العمليات في جبهات تعز",
+    "date": "28 ديسمبر 2026",
+    "page": "pages/02-hamdi-shukri.html",
+    "poster": "assets/poster-02-hamdi-shukri.jpg",
+    "sources": [
+      {
+        "name": "رئاسة الجمهورية اليمنية",
+        "url": "https://www.presidentalalimi.net/en/news2179.html"
+      },
+      {
+        "name": "الجزيرة",
+        "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+      }
+    ]
+  },
+  {
+    "title": "ضحايا في استهداف سوق بمفرق شرعب.. وروايتان متعارضتان بشأن المسؤولية",
+    "date": "27 ديسمبر 2026",
+    "page": "pages/03-taiz-market.html",
+    "poster": "assets/poster-03-market-strike.jpg",
+    "sources": [
+      {
+        "name": "رويترز",
+        "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+      },
+      {
+        "name": "مركز South24",
+        "url": "https://south24.net/news/newse.php?nid=5966&tags=dead-and-injured-in-taiz-market-strike-amid-conflicting-accounts"
+      }
+    ]
+  },
+  {
+    "title": "قتلى وجرحى في ضربة طالت مدرسة تؤوي نازحين في تعز",
+    "date": "26 ديسمبر 2026",
+    "page": "pages/04-taiz-displaced-school.html",
+    "poster": "assets/poster-04-displaced-school.jpg",
+    "sources": [
+      {
+        "name": "رويترز",
+        "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+      },
+      {
+        "name": "تغطية رويترز",
+        "url": "https://www.streetinsider.com/Reuters/Seven%2Bkilled%2Bin%2Bstrike%2Bon%2Bschool%2Bin%2BYemens%2BTaiz%2C%2Bmedical%2Bsources%2Bsay/27514833.html"
+      }
+    ]
+  }
+]
