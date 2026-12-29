@@ -570,7 +570,9 @@
   "6f3549ddc2634e9d9cf3c4e292d0f90d4682e957178f278c22b68a7a00dbb6be": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-hamdi-shukri-2026-12-29.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-29T18:01:38.204615+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-29T18:01:38.204615+00:00",
+    "message_id": 146,
+    "delivered_at": "2026-12-29T18:01:40.868523+00:00"
   }
 }
