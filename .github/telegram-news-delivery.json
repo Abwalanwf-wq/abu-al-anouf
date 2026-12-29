@@ -578,7 +578,9 @@
   "24842750d42cd157160bf80bef5ba1c0d4512a58b04a1021f1c3c54f5a7e911b": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-frontlines-siege-2026-12-29.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-29T18:01:43.056570+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-29T18:01:43.056570+00:00",
+    "message_id": 147,
+    "delivered_at": "2026-12-29T18:01:45.315726+00:00"
   }
 }
