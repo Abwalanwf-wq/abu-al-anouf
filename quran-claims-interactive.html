@@ -69,7 +69,7 @@ footer{text-align:center;color:#b9c7d4;padding:24px}
 <section class="panel"><h2>مشاركة مستقلة</h2><p>رابط هذه القراءة التفاعلية مناسب للمشاركة المباشرة، مع بقاء PDF الأصلي مرجعاً كاملاً.</p><div class="actions"><a class="btn" id="wa" target="_blank" rel="noopener">واتساب</a><a class="btn" id="tg" target="_blank" rel="noopener">تيليجرام</a><a class="btn" id="fb" target="_blank" rel="noopener">فيسبوك</a></div></section>
 <footer>المكتبة الفكرية والعقدية — شبكة أبو الأنوف الإعلامية</footer>
 </main>
-<script>
+<nav aria-label="العودة إلى المكتبة" style="display:flex;justify-content:center;margin:28px auto 18px;padding:14px"><a href="intellectual-library.html" style="display:inline-block;background:#183e60;color:#f0d18e;border:1px solid #c5a35f;border-radius:12px;padding:12px 22px;text-decoration:none;font:inherit">← العودة إلى المكتبة الفكرية — من نهاية الفصل</a></nav><script>
 const sections=[...document.querySelectorAll('.section')],tabs=document.getElementById('tabs');let current=0;
 sections.forEach((s,i)=>{const b=document.createElement('button');b.textContent='المبحث '+['الأول','الثاني','الثالث','الرابع','الخامس','السادس'][i];b.onclick=()=>show(i);tabs.append(b)});
 function show(i){current=Math.max(0,Math.min(sections.length-1,i));sections.forEach((s,n)=>s.classList.toggle('active',n===current));[...tabs.children].forEach((b,n)=>{b.classList.toggle('active',n===current);b.setAttribute('aria-current',n===current?'true':'false')});document.getElementById('progress').value=current+1;document.getElementById('counter').textContent='المبحث '+(current+1)+' من '+sections.length;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===sections.length-1}
