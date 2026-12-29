@@ -1,0 +1,46 @@
+[
+  {
+    "id": "mawia_advance_2026-12-28",
+    "filename": "mawia_barranpress_2026-12-28.jpg",
+    "story": "قوات الجيش والمقاومة تتقدم شرقي تعز وتحرر أولى مناطق مديرية ماوية",
+    "publisher": "بران برس",
+    "published": "2026-12-28",
+    "article_url": "https://barran.press/news/12546",
+    "image_url": "",
+    "status": "image_url_to_resolve_from_article",
+    "notes": "الصورة الأصلية تُستخرج من صورة الخبر داخل صفحة المصدر؛ لا تستخدم صورة الشاشة."
+  },
+  {
+    "id": "hamdi_shukri_2026-12-28",
+    "filename": "hamdi_shukri_presidency_2026-12-28.jpg",
+    "story": "نعي اللواء حمدي شكري",
+    "publisher": "رئاسة الجمهورية اليمنية",
+    "published": "2026-12-28",
+    "article_url": "https://presidentalalimi.net/en/news2179.html",
+    "image_url": "",
+    "status": "image_url_to_resolve_from_article",
+    "notes": "صفحة رسمية مرجعية؛ تُستخدم الصورة التي تحملها الصفحة إن كانت متاحة."
+  },
+  {
+    "id": "displaced_school_2026-12-26",
+    "filename": "taiz_displaced_school_alsumaria_2026-12-26.jpg",
+    "story": "استهداف مدرسة تؤوي نازحين في تعز",
+    "publisher": "السومرية",
+    "published": "2026-12-26",
+    "article_url": "https://www.alsumaria.tv/news/international/584776/",
+    "image_url": "https://www.alsumaria.tv/uploadImages/DocumentImages/Doc-P-584776-639339020154996902.jpg",
+    "status": "direct_image_url_found",
+    "notes": "صورة المصدر الصحفي؛ تحقق من مطابقتها للواقعة قبل النشر."
+  },
+  {
+    "id": "taiz_health_crisis_2026-12-27",
+    "filename": "taiz_althawra_hospital_lemonde_2026-12-27.jpg",
+    "story": "أزمة القطاع الصحي في تعز ومستشفى الثورة",
+    "publisher": "Le Monde",
+    "published": "2026-12-27",
+    "article_url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html",
+    "image_url": "",
+    "status": "image_url_to_resolve_from_article",
+    "notes": "الصورة الرئيسية تُستخرج من صفحة Le Monde إن كانت متاحة."
+  }
+]

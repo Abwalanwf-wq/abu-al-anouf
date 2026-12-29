@@ -1,0 +1,11 @@
+{
+  "package_type": "single_article_media_bundle",
+  "article_slug": "news-taiz-frontlines-siege-2026-12-29",
+  "scope": "خاص بخبر مستجدات جبهات تعز فقط؛ ليس قالباً عاماً",
+  "files": [
+    "assets/posters/taiz-frontlines-siege-2026-12-29.png",
+    "news-taiz-frontlines-siege-2026-12-29.html",
+    "metadata/news-item-patch.json",
+    "README-AR.md"
+  ]
+}

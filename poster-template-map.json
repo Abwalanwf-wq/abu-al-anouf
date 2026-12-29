@@ -1,0 +1,69 @@
+{
+  "template_id": "abu-al-anouf-editorial-poster-v1",
+  "reference_image": "assets/posters/poster-template-reference.png",
+  "logo": "assets/branding/logo-network.webp",
+  "target_news_file": "news.json",
+  "fallback_rule": "Use the generated editorial poster only when the story has no verified original image. If an original image exists, keep it and retain its source credit.",
+  "required_fields": [
+    "title",
+    "summary",
+    "event_date",
+    "category_or_location",
+    "source",
+    "source_url"
+  ],
+  "visible_disclaimer": "تصميم تحريري توضيحي — ليس صورة أصلية للواقعة",
+  "style": {
+    "primary": "#071d49",
+    "secondary": "#082b62",
+    "gold": "#f2c23d",
+    "red": "#b51624",
+    "text": "#ffffff",
+    "ratio": "16:9"
+  },
+  "matching_keys": [
+    "url",
+    "title"
+  ],
+  "known_records": [
+    {
+      "match_title_contains": "تطورات ماوية شرقي تعز",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-mawiyah-hawamra-2026-12-29.html",
+      "image_policy": "use_original_if_verified_else_generate_poster",
+      "place": "ماوية – تعز",
+      "event_date": "2026-12-28"
+    },
+    {
+      "match_title_contains": "حمدي شكري",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-hamdi-shukri-2026-12-29.html",
+      "image_policy": "use_original_if_verified_else_generate_poster",
+      "place": "تعز",
+      "event_date": "2026-12-29"
+    },
+    {
+      "match_title_contains": "مستجدات كرش ولحج",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-frontlines-siege-2026-12-29.html",
+      "image_policy": "keep_existing_image_if_verified_else_generate_poster",
+      "place": "تعز – لحج",
+      "event_date": "2026-12-29"
+    },
+    {
+      "match_title_contains": "الأزمة الصحية في تعز",
+      "image_policy": "use_original_source_image_if_licensed_else_generate_poster",
+      "place": "تعز",
+      "event_date": "2026-12-27"
+    },
+    {
+      "match_title_contains": "مدرسة تؤوي نازحين",
+      "image_policy": "use_original_source_image_if_licensed_else_generate_poster",
+      "place": "تعز",
+      "event_date": "2026-12-26"
+    },
+    {
+      "match_title_contains": "سوق مفرق شرعب",
+      "image_policy": "use_original_source_image_if_licensed_else_generate_poster",
+      "place": "مفرق شرعب – تعز",
+      "event_date": "2026-12-27"
+    }
+  ]
+}
