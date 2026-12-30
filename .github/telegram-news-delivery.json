@@ -610,7 +610,9 @@
   "3f766bf771213fec82076b698e2aa1350227ccfb99498da57e6e7928b9758c88": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-military-briefing-2026-12-29.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-30T01:50:48.614354+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-30T01:50:48.614354+00:00",
+    "message_id": 151,
+    "delivered_at": "2026-12-30T01:50:52.525319+00:00"
   }
 }
