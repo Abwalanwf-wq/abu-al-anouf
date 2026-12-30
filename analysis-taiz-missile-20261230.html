@@ -16,6 +16,15 @@ blockquote{margin:12px 0;padding:10px 14px;border-right:4px solid var(--gold);ba
 table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccd3da;padding:8px;text-align:right;vertical-align:top}th{background:#e8edf2}
 footer{text-align:center;background:var(--blue);color:#fff}
 @media(max-width:600px){main{padding:6px}.hero,.card{padding:12px}table{font-size:.9rem}}
+.analyst-profile{display:flex;align-items:center;gap:18px;background:#0b2b4a;color:#fff;border:2px solid var(--gold);border-radius:14px;padding:16px;margin:14px 0}
+.analyst-profile img{width:132px;height:168px;object-fit:cover;object-position:center 22%;border:3px solid var(--gold);border-radius:10px;background:#fff}
+.analyst-profile h2{color:var(--gold);margin:0 0 5px}.analyst-profile p{margin:4px 0}
+.closing-poster{background:linear-gradient(145deg,#061a35,#123d70);color:#fff;border:3px solid var(--gold);border-radius:16px;padding:14px;margin:18px 0;text-align:center}
+.closing-poster>img{width:100%;height:auto;display:block;border-radius:10px}
+.closing-headlines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}
+.closing-headlines div{background:#102b4d;border:1px solid var(--gold);border-radius:9px;padding:11px;color:#fff;font-weight:700}
+.closing-poster h2{color:var(--gold);margin:12px 0 4px}
+@media(max-width:600px){.analyst-profile{align-items:flex-start;gap:12px}.analyst-profile img{width:104px;height:138px;flex:0 0 104px}.closing-headlines{grid-template-columns:1fr}}
 </style></head><body><main>
 <header class="hero">
 <h1>تعز تحت الصاروخ: أطفال في الشوارع، جرحى في المستشفيات، وأسئلة لا يجوز إسكاتها</h1>
@@ -24,6 +33,10 @@ footer{text-align:center;background:var(--blue);color:#fff}
 <img src="ma-waraa-alkhabar.png" alt="الصورة الأصلية المعتمدة لزاوية ما وراء الخبر">
 <p>شبكة أبو الأنوف الإعلامية | إعداد وتحرير: أبو الأنوف الفقيه</p>
 </header>
+<section class="analyst-profile" id="analyst-profile-20261230" aria-label="المسؤول السياسي والإعلامي">
+<img src="analyst-portrait-3.jpg" alt="صورة عبده سالم الفقيه" loading="eager">
+<div><h2>عبده سالم الفقيه</h2><p><strong>المسؤول السياسي والإعلامي</strong></p><p>شبكة أبو الأنوف الإعلامية</p><p class="small" style="color:#e5bd42">إعداد وتقديم القراءة التحليلية</p></div>
+</section>
 <article class="card">
 <h2>مدخل: من الخبر العاجل إلى سؤال المسؤولية</h2>
 <p>لم تكن صور الدمار ومشاهد التغطية التلفزيونية التي وصلت إلى غرفة تحرير شبكة أبو الأنوف الإعلامية مجرد مادة عاجلة عابرة. فقد وردت إفادات عن سقوط صاروخ باليستي في حي أم القرى بمنطقة وادي القاضي في مدينة تعز، وإصابة مدنيين بينهم أطفال ونساء وكبار سن، وتضرر منازل ومركبات. وترافقت التغطية مع شهادات من مسؤولين محليين ومراسلين ومناشدات طبية.</p>
@@ -179,5 +192,16 @@ footer{text-align:center;background:var(--blue);color:#fff}
 })();
 </script>
 
+<section class="closing-poster" id="closing-poster-20261230" aria-label="البوستر الختامي المعتمد لما وراء الخبر">
+<h2>ما وراء الخبر | خلاصة ملف تعز</h2>
+<img src="ma-waraa-alkhabar.png" alt="البوستر المعتمد لهوية ما وراء الخبر وشبكة أبو الأنوف الإعلامية" loading="lazy">
+<div class="closing-headlines">
+<div>تعز تحت الصاروخ: شهادات المدنيين وأسئلة المسؤولية</div>
+<div>الحصائل الأولية وتطورات الإصابات وحدود التحقق</div>
+<div>الروايات المتقابلة ومسؤولية التحقيق الفني المستقل</div>
+<div>حماية المدنيين والمساءلة وحق تعز في الأمان</div>
+</div>
+<p>الصور والعناوين المنشورة في متن التحليل ومراجعه تبقى منسوبة إلى مصادرها؛ هذا البوستر ختامي تحريري لهوية الشبكة وليس صورة أصلية للحادثة.</p>
+</section>
 <footer>شبكة أبو الأنوف الإعلامية<br>ما وراء الخبر | الخبر من مصدره… والتحقق قبل النشر<br><a href="./analysis.html" style="color:#f3cb54">العودة إلى أرشيف ما وراء الخبر</a> · <a href="./index.html" style="color:#f3cb54">الرئيسية</a></footer>
 </main></body></html>
