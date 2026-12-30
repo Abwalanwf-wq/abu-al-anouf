@@ -158,8 +158,11 @@
       "event_date": "2026-12-29",
       "date_precision": "day",
       "published_at": "2026-12-29T17:10:00Z",
-      "image": "",
-      "image_credit": "الصورة المرفقة من المنشور السابق موسومة بأنها تعبيرية؛ لا تمثل توثيقاً مصوراً أصلياً للواقعة."
+      "image": "assets/news-illustrations/taiz-donkeys-report-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "تطورات ماوية شرقي تعز: استعادة حوامرة والتقدم نحو الأساودة وترحيب شعبي في سوق السويداء",
@@ -173,7 +176,12 @@
       "verification": "attributed_official_military_statement",
       "event_date": "2026-12-28",
       "date_precision": "day",
-      "published_at": "2026-12-29T20:00:00+03:00"
+      "published_at": "2026-12-29T20:00:00+03:00",
+      "image": "assets/news-illustrations/taiz-dawn-yemen-operations-20261230.svg",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "تعز والجبهات: مستجدات كرش ولحج والمواجهات ومحاور فك الحصار",
@@ -280,8 +288,11 @@
       "date_precision": "day",
       "published_at": "2026-12-29T04:40:00Z",
       "source_published_at": "2026-12-28",
-      "image": "",
-      "image_credit": "لا تتوفر صورة ميدانية أصلية موثقة؛ لم تُستخدم صورة بديلة على أنها صورة للحدث."
+      "image": "assets/news-illustrations/taiz-teacher-rights-report-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "تعز: تقرير حقوقي يتهم قناصاً حوثياً بقتل معلم داخل منزله",
@@ -298,8 +309,11 @@
       "date_precision": "day",
       "published_at": "2026-12-29T04:40:00Z",
       "source_published_at": "2026-12-28",
-      "image": "",
-      "image_credit": "لا تتوفر صورة ميدانية أصلية موثقة؛ لم تُستخدم صورة بديلة على أنها صورة للحدث."
+      "image": "assets/news-illustrations/yemen-health-facilities-red-cross-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "الصليب الأحمر يحذر من تداعيات استهداف المرافق الصحية في اليمن",
@@ -316,8 +330,11 @@
       "date_precision": "day",
       "published_at": "2026-12-29T04:28:00Z",
       "source_published_at": "2026-12-29",
-      "image": "",
-      "image_credit": "لا تتوفر صورة ميدانية أصلية موثقة لهذه المادة؛ لم تُستخدم صورة بديلة على أنها صورة للحدث."
+      "image": "assets/news-illustrations/taiz-waste-health-crisis-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "تعز تواجه أزمة بيئية وصحية مع تراكم النفايات ونقص إمدادات المستشفيات",
@@ -334,8 +351,11 @@
       "date_precision": "day",
       "published_at": "2026-12-29T04:28:00Z",
       "source_published_at": "2026-12-29",
-      "image": "",
-      "image_credit": "لا تتوفر صورة ميدانية أصلية موثقة لهذه المادة؛ لم تُستخدم صورة بديلة على أنها صورة للحدث."
+      "image": "assets/news-illustrations/taiz-al-rahdah-military-update-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "مصادر عسكرية ليمن مونيتور: تقدم للقوات الحكومية باتجاه مدينة الراهدة",
@@ -352,8 +372,11 @@
       "date_precision": "day",
       "published_at": "2026-12-29T04:28:00Z",
       "source_published_at": "2026-12-29",
-      "image": "",
-      "image_credit": "لا تتوفر صورة ميدانية أصلية موثقة لهذه المادة؛ لم تُستخدم صورة بديلة على أنها صورة للحدث."
+      "image": "assets/news-illustrations/yemen-news-illustration-7-20261230.svg",
+      "image_credit": "شبكة أبو الأنوف الإعلامية — تصميم تحريري توضيحي خاص بهذا الخبر، لا يمثل صورة فوتوغرافية للواقعة.",
+      "image_alt": "تصميم تحريري توضيحي خاص بالخبر، وليس صورة أصلية للواقعة",
+      "image_type": "editorial_illustration",
+      "image_original": false
     },
     {
       "title": "الرئاسة اليمنية تنعى اللواء حمدي شكري وتؤكد مواصلة معركة فك حصار تعز",
