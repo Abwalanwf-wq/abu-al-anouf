@@ -598,5 +598,11 @@
     "attempted_at": "2026-12-30T01:50:39.952665+00:00",
     "message_id": 149,
     "delivered_at": "2026-12-30T01:50:42.325828+00:00"
+  },
+  "2265dc42c7864216124d4518123f548908cc4ad697351beeb211cc3a94903925": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-waste-health-crisis-2026-12-29.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-30T01:50:44.267622+00:00"
   }
 }
