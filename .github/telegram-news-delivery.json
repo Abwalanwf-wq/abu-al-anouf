@@ -590,5 +590,11 @@
     "attempted_at": "2026-12-30T01:50:34.364541+00:00",
     "message_id": 148,
     "delivered_at": "2026-12-30T01:50:37.880173+00:00"
+  },
+  "bbd0346cb22c1841b133103b3cd304d7e47576cecfea7a82912d99dc937085ff": {
+    "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-icrc-health-facilities-yemen-2026-12-29.html",
+    "platform": "telegram",
+    "status": "pending",
+    "attempted_at": "2026-12-30T01:50:39.952665+00:00"
   }
 }
