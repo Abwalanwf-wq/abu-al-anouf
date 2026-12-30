@@ -586,7 +586,9 @@
   "15677f18a7d9db269c5bfa033449f21b381563fb312471ea247345dbabee2b83": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-al-rahidah-advance-2026-12-29.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-30T01:50:34.364541+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-30T01:50:34.364541+00:00",
+    "message_id": 148,
+    "delivered_at": "2026-12-30T01:50:37.880173+00:00"
   }
 }
