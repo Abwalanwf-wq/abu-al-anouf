@@ -128,15 +128,30 @@ footer{text-align:center;background:var(--blue);color:#fff}
 <section class="recorded-videos" id="analysis-recordings" aria-label="التسجيلات المرئية">
   <h2>مقاطع الفيديو والتسجيلات المرئية</h2>
   <div class="recording-card">
-    <div class="recording-preview">
-      <img src="ma-waraa-alkhabar.png" alt="معاينة قسم تسجيلات ما وراء الخبر" loading="lazy">
-      <span class="recording-mark" aria-hidden="true">▶</span>
+    <div class="video-evidence-grid">
+      <article class="video-evidence">
+        <h3>يمن شباب | كاميرا القناة توثق ضحايا القصف في تعز</h3>
+        <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/6buxQA03874" title="كاميرا يمن شباب توثق مجزرة بحق المدنيين في تعز — تقرير أيمن قائد" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p>تقرير قناة يمن شباب المنشور في 30 ديسمبر 2026.</p>
+        <a href="https://www.youtube.com/watch?v=6buxQA03874" target="_blank" rel="noopener">مشاهدة الفيديو على قناة يمن شباب</a>
+      </article>
+      <article class="video-evidence">
+        <h3>العربية | مشاهد آثار القصف والدمار في تعز</h3>
+        <div class="video-link-panel"><span aria-hidden="true">▶</span><p>الفيديو المنشور عبر حساب قناة العربية في 30 ديسمبر 2026، ويعرض حجم الدمار في الحي السكني.</p><a href="https://t.co/O6Hm82n5lf" target="_blank" rel="noopener">فتح فيديو العربية الأصلي</a></div>
+        <p class="small">رابط الفيديو الأصلي المنشور من حساب العربية؛ لم يُستبدل بمقطع من مصدر آخر.</p>
+      </article>
+      <article class="video-evidence">
+        <h3>الجزيرة | إصابة طفلين جراء القصف في تعز</h3>
+        <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/5o1fsbjMXW0" title="إصابة طفلين جراء قصف استهدف حي السجن المركزي في مدينة تعز — الجزيرة" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p>تسجيل قناة الجزيرة عن إصابة طفلين ونقلهما للعلاج، منشور في 13 ديسمبر 2026.</p>
+        <a href="https://www.youtube.com/watch?v=5o1fsbjMXW0" target="_blank" rel="noopener">مشاهدة الفيديو على قناة الجزيرة</a>
+      </article>
+      <figure class="recording-children">
+        <img src="taiz-injured-children.jpg" alt="صورة الأطفال الجرحى في المستشفى — الصورة المرفقة بالمادة" loading="lazy">
+        <figcaption>صورة الأطفال الجرحى في المستشفى — مرفقة إلى جوار التسجيلات المرئية.</figcaption>
+      </figure>
     </div>
-    <figure class="recording-children"><img src="taiz-injured-children.jpg" alt="أطفال ومصابون يتلقون الرعاية في المستشفى — صورة توضيحية مرفقة بالمادة" loading="lazy"><figcaption>صورة الأطفال الجرحى في المستشفى — مرفقة إلى جوار معاينة التسجيل المرئي.</figcaption></figure><div class="recording-info">
-      <h3>التسجيل المرئي المرتبط بتحليل: تعز تحت نيران الصواريخ البالستية الحوثية</h3>
-      <p>يُدرج هنا التسجيل الكامل أو المقاطع المسجلة ذات الصلة بهذه الحلقة، مع عنوان كل تسجيل ورابط تشغيله المباشر.</p>
-      <p class="recording-pending" role="status">لم يُضف رابط تسجيل محدد لهذه الحلقة بعد؛ لم نضع رابطاً تخمينياً أو مقطعاً من حلقة أخرى.</p>
-    </div>
+    <p class="video-editorial-note">هذه تسجيلات منشورة من القنوات المذكورة لدعم التوثيق البصري. تُنسب كل مادة إلى مصدرها، ولا تُعامل المشاهد وحدها بوصفها بديلاً عن التحقيق الفني المستقل أو إثبات المسؤولية.</p>
   </div>
 </section>
 
@@ -172,6 +187,18 @@ footer{text-align:center;background:var(--blue);color:#fff}
 .closing-poster>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border:2px solid #d9b45c;border-radius:12px;background:#06172f}
 .closing-caption{text-align:center;color:#e9edf3;margin:12px 0 0}
 .recording-card{max-width:780px;margin:16px auto;border:1px solid #d9b45c;border-radius:13px;overflow:hidden;background:#06172f}
+.video-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:14px;background:#0b2038}
+.video-evidence{min-width:0;background:#071a29;border:1px solid #d9b45c;border-radius:11px;padding:12px;color:#f4f6fa}
+.video-evidence h3{color:#f0cf7a;margin:0 0 10px;font-size:1.05rem}
+.video-evidence p{color:#eef3f8;margin:9px 0;font-size:.92rem}
+.video-evidence a,.video-link-panel a{display:inline-block;color:#071a29;background:#e5bd42;border-radius:7px;padding:7px 12px;font-weight:700;text-decoration:none}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-link-panel{min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;background:linear-gradient(135deg,#102d4d,#06172f);border-radius:8px}
+.video-link-panel>span{font-size:42px;color:#e5bd42}
+.video-editorial-note{margin:0;padding:12px 15px;color:#f2d98e;background:#102b46;border-top:1px solid #d9b45c;font-size:.9rem}
+@media(max-width:650px){.video-evidence-grid{grid-template-columns:1fr;padding:10px}}
+
 .recording-preview{position:relative;background:#020912;text-align:center}
 .recording-preview img{display:block;width:100%;max-height:360px;object-fit:contain;opacity:.86}
 .recording-mark{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:#d71935;color:white;font-size:30px;border:3px solid #fff}
