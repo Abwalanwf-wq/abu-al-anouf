@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "القوات الحكومية تعلن أكثر من 1300 عملية استهداف وتقول إن 914 من الحوثيين قُتلوا أو أُصيبوا",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/updates-2026-12-31.html#story-military-operations",
+      "source": "عرب نيوز، نقلاً عن القوات المسلحة اليمنية",
+      "source_url": "https://www.arabnews.com/middle-east/yemeni-government-forces-say-914-houthi-fighters-killed-or-wounded-in-new-offensive-3018278",
+      "summary": "نقلت عرب نيوز عن القوات المسلحة اليمنية إعلان تنفيذ أكثر من 1300 عملية استهداف في جبهات متعددة، بينها 210 غارات جوية وأكثر من ألف عملية مدفعية، مع ادعاء سقوط 914 قتيلاً وجريحاً من الحوثيين وتدمير أو إعطاب 91 آلية ومعدة. هذه أرقام عسكرية معلنة من طرف مشارك وليست حصيلة مستقلة متحققة.",
+      "category": "اليمن | بيانات عسكرية",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T21:35:00Z",
+      "source_published_at": "2026-12-30",
+      "date_precision": "day"
+    },
+    {
+      "title": "الصليب الأحمر يوصل إمدادات طبية إلى ثلاثة مستشفيات وتسعة مرافق صحية في تعز",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/updates-2026-12-31.html#story-red-cross-taiz",
+      "source": "رويترز، نقلاً عن اللجنة الدولية للصليب الأحمر",
+      "source_url": "https://www.reuters.com/world/middle-east/red-cross-delivers-medical-supplies-yemens-besieged-taiz-2026-12-29/",
+      "summary": "أفادت اللجنة الدولية للصليب الأحمر بوصول شحنة طبية إلى تعز لدعم ثلاثة مستشفيات وتسعة مرافق صحية أخرى، وهي ثاني شحنة تصل المدينة منذ نوفمبر. تشمل الإمدادات مواد جراحية، وحذرت اللجنة من أن تعطل سلاسل الإمداد قد يحرم السكان من الرعاية والاحتياجات الأساسية.",
+      "category": "تعز | صحة وإغاثة",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-30T21:35:00Z",
+      "source_published_at": "2026-12-29",
+      "date_precision": "day"
+    },
+    {
+      "title": "الضالع: رويترز تنقل إعلاناً عن مقتل 12 شخصاً في غارة وفق وزارة الصحة التابعة للحوثيين",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/updates-2026-12-31.html#story-dhalea-strike",
+      "source": "رويترز",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
+      "summary": "نقلت رويترز عن متحدث باسم وزارة الصحة التابعة للحوثيين أن غارة جوية على مركبة في محافظة الضالع أدت إلى مقتل 12 شخصاً. ولم يصدر تعليق سعودي فوري وقت نشر التقرير؛ لذا تبقى الحصيلة منسوبة إلى المصدر الذي أعلنها ولم يرد في التقرير تحقق مستقل منها.",
+      "category": "الضالع | تطور أمني",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T21:35:00Z",
+      "source_published_at": "2026-12-30",
+      "date_precision": "day"
+    },
+    {
+      "title": "تعز: الحكومة تقول إن هجوماً صاروخياً أوقع قتيلين وأكثر من 50 مصاباً والحوثيون ينفون",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/updates-2026-12-31.html#story-taiz-casualties",
+      "source": "أسوشيتد برس (AP)",
+      "source_url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+      "summary": "قالت الحكومة اليمنية إن صواريخ أُطلقت على تعز أوقعت قتيلين وأكثر من 50 مصاباً. ونفى الحوثيون مسؤوليتهم، وأشارت أسوشيتد برس إلى أنها لم تتمكن من التحقق المستقل من الادعاءات. تُنسب الحصيلة والاتهامات إلى الجهات التي أعلنتها ولا تُعرض كوقائع مستقلة محسومة.",
+      "category": "تعز | مدنيون وأمن",
+      "section": "news",
+      "status": "published",
+      "verification": "attributed",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T21:35:00Z",
+      "source_published_at": "2026-12-30",
+      "date_precision": "day"
+    },
+    {
       "title": "غوتيريش يجدد دعوته الحوثيين لإطلاق سراح موظفين أمميين باليمن",
       "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNTHJ3RUFZdFJfR0JhQl9ELXpSS3FyN2ltcjROTUY1SzhDRFExWU41emlVeFR4clZSMjVCSnU4LWtLU3Y2LUxPaXZHS0lXdkhCQVJEVDFFczlrMXNzSTlxSEtQSU5JVXctOGlUaDdvWEF4WXU0SVNHRU10NngzQVlqR3NoYWFtZ0lCQ09wUlNveEY1OElabnZlUEtQTFlpcGltTjJvSVpHNjc0dmJJQUFTemNDSmxsYWRrOU9IbUtPaFF5eVdEbGdzYkYtNGtXMUwxUkdkSFBrV21hWDlFVWVaOFJrSjY1bmo1b3VVTW53dlhyRWRpbF9WWi1yMnBPNHpIU0lSc0hfN3hTLVN3b3FnUjRMWEljamVvbktzek5iRldYbWlGVTNkcXJiOWVzQXJ6SjN4WksyQjA3U0lMMDNlaE1WcDJYUUFUd3ktdXhoTlhtUmJTQWxWYWtDbTlZVE5sTlM2eUJGT0pBTEIyYlZfcU5CRFZZSUp5SWd4V0lwYkZCZGZSRWlzekFmRF9mTWdhb2hFQXVTejc3ODc0aDJ1UjRUd0pzaHBDeUJFWGFBYUVVaklQd3dVYXhVZnRWTksydDlCdU9CVmV1NUhFa0Z2VDVSUlRKUDBuTFVzZllSSTRPZmRhSjVvRlgyTERKeW1nRXo2VEY5ODBaX0w5UUx6Ti1DSXNObE1vZ2RKUXhkSDk?oc=5",
       "source_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNTHJ3RUFZdFJfR0JhQl9ELXpSS3FyN2ltcjROTUY1SzhDRFExWU41emlVeFR4clZSMjVCSnU4LWtLU3Y2LUxPaXZHS0lXdkhCQVJEVDFFczlrMXNzSTlxSEtQSU5JVXctOGlUaDdvWEF4WXU0SVNHRU10NngzQVlqR3NoYWFtZ0lCQ09wUlNveEY1OElabnZlUEtQTFlpcGltTjJvSVpHNjc0dmJJQUFTemNDSmxsYWRrOU9IbUtPaFF5eVdEbGdzYkYtNGtXMUwxUkdkSFBrV21hWDlFVWVaOFJrSjY1bmo1b3VVTW53dlhyRWRpbF9WWi1yMnBPNHpIU0lSc0hfN3hTLVN3b3FnUjRMWEljamVvbktzek5iRldYbWlGVTNkcXJiOWVzQXJ6SjN4WksyQjA3U0lMMDNlaE1WcDJYUUFUd3ktdXhoTlhtUmJTQWxWYWtDbTlZVE5sTlM2eUJGT0pBTEIyYlZfcU5CRFZZSUp5SWd4V0lwYkZCZGZSRWlzekFmRF9mTWdhb2hFQXVTejc3ODc0aDJ1UjRUd0pzaHBDeUJFWGFBYUVVaklQd3dVYXhVZnRWTksydDlCdU9CVmV1NUhFa0Z2VDVSUlRKUDBuTFVzZllSSTRPZmRhSjVvRlgyTERKeW1nRXo2VEY5ODBaX0w5UUx6Ti1DSXNObE1vZ2RKUXhkSDk?oc=5",
@@ -6464,7 +6524,7 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-30T16:33:20.719820Z",
+  "updated_at": "2026-12-30T21:35:00Z",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
