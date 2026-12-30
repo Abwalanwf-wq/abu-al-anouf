@@ -618,7 +618,9 @@
   "a13cfc9ea1bac391985ec6bf655183f544f26cd5e20cb22a08aadf02326ea1a0": {
     "url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-teacher-sniper-2026-12-29.html",
     "platform": "telegram",
-    "status": "pending",
-    "attempted_at": "2026-12-30T01:50:54.944818+00:00"
+    "status": "sent",
+    "attempted_at": "2026-12-30T01:50:54.944818+00:00",
+    "message_id": 152,
+    "delivered_at": "2026-12-30T01:50:57.213885+00:00"
   }
 }
