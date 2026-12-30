@@ -105,5 +105,79 @@ footer{text-align:center;background:var(--blue);color:#fff}
 </ul>
 <p class="small">تنبيه حقوقي: تُنسب الصور واللقطات إلى الجهات التي بثتها أو التقطتها. لا تُستخدم صور توضيحية على أنها صور أصلية للحادثة، ولا تُنسب تصريحات إلى شهود دون تسجيل أو توثيق.</p>
 </article>
+
+<section class="closing-poster" id="analysis-final-poster" aria-label="البوستر النهائي للحلقة">
+  <h2>الصورة الختامية للحلقة</h2>
+  <p>شبكة أبو الأنوف الإعلامية — ما وراء الخبر</p>
+  <img src="ma-waraa-alkhabar.png" alt="البوستر المعتمد لزاوية ما وراء الخبر — شبكة أبو الأنوف الإعلامية" loading="lazy">
+  <p class="closing-caption">الصورة الختامية للحلقة — شبكة أبو الأنوف الإعلامية</p>
+</section>
+
+<section class="recorded-videos" id="analysis-recordings" aria-label="التسجيلات المرئية">
+  <h2>مقاطع الفيديو والتسجيلات المرئية</h2>
+  <div class="recording-card">
+    <div class="recording-preview">
+      <img src="ma-waraa-alkhabar.png" alt="معاينة قسم تسجيلات ما وراء الخبر" loading="lazy">
+      <span class="recording-mark" aria-hidden="true">▶</span>
+    </div>
+    <div class="recording-info">
+      <h3>التسجيل المرئي المرتبط بتحليل: تعز تحت الصاروخ</h3>
+      <p>يُدرج هنا التسجيل الكامل أو المقاطع المسجلة ذات الصلة بهذه الحلقة، مع عنوان كل تسجيل ورابط تشغيله المباشر.</p>
+      <p class="recording-pending" role="status">لم يُضف رابط تسجيل محدد لهذه الحلقة بعد؛ لم نضع رابطاً تخمينياً أو مقطعاً من حلقة أخرى.</p>
+    </div>
+  </div>
+</section>
+
+<section class="final-share" id="analysis-final-share" aria-label="شارك حلقة ما وراء الخبر">
+  <h2>شارك حلقة ما وراء الخبر</h2>
+  <p>انشر رابط التحليل الكامل عبر منصات التواصل.</p>
+  <div class="final-share-actions">
+    <a class="share-whatsapp" id="final-share-whatsapp" target="_blank" rel="noopener noreferrer">واتساب</a>
+    <a class="share-facebook" id="final-share-facebook" target="_blank" rel="noopener noreferrer">فيسبوك</a>
+    <a class="share-x" id="final-share-x" target="_blank" rel="noopener noreferrer">X / تويتر</a>
+    <a class="share-telegram" id="final-share-telegram" target="_blank" rel="noopener noreferrer">تيليجرام</a>
+    <button type="button" id="final-share-native">مشاركة من الهاتف</button>
+    <button type="button" id="final-share-copy">نسخ رابط التحليل</button>
+  </div>
+  <p class="final-share-status" id="final-share-status" role="status" aria-live="polite"></p>
+</section>
+
+<style>
+.closing-poster,.recorded-videos,.final-share{margin:22px 0;padding:20px;border:2px solid var(--gold);border-radius:15px;background:linear-gradient(145deg,#071a29,#123b60);color:#fff;box-shadow:0 6px 20px #0003}
+.closing-poster{text-align:center}.closing-poster h2,.recorded-videos h2,.final-share h2{color:#f0cf7a;text-align:right;border-right:5px solid var(--gold);padding-right:13px}
+.closing-poster>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border:2px solid #d9b45c;border-radius:12px;background:#06172f}
+.closing-caption{text-align:center;color:#e9edf3;margin:12px 0 0}
+.recording-card{max-width:780px;margin:16px auto;border:1px solid #d9b45c;border-radius:13px;overflow:hidden;background:#06172f}
+.recording-preview{position:relative;background:#020912;text-align:center}
+.recording-preview img{display:block;width:100%;max-height:360px;object-fit:contain;opacity:.86}
+.recording-mark{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:#d71935;color:white;font-size:30px;border:3px solid #fff}
+.recording-info{padding:16px}.recording-info h3{color:#f0cf7a;margin:0 0 8px}.recording-info p{color:#f4f6fa;margin:8px 0}
+.recording-pending{padding:10px 12px;border-right:4px solid #e5bd42;background:#102b46;border-radius:7px;font-size:.9rem}
+.final-share>p{color:#eef3f8}.final-share-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0}
+.final-share-actions a,.final-share-actions button{display:inline-block;min-width:125px;text-align:center;text-decoration:none;border:1px solid #e7cc85;border-radius:9px;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer;background:#e3bd62;color:#071a29}
+.final-share-actions .share-whatsapp{background:#16864a;color:#fff;border-color:#42bd7a}
+.final-share-actions .share-facebook{background:#1769aa;color:#fff;border-color:#5aa4e2}
+.final-share-actions .share-x{background:#17212b;color:#fff}
+.final-share-actions .share-telegram{background:#1688b9;color:#fff;border-color:#6cc4e8}
+.final-share-status{min-height:1.5em;color:#f5d98f;text-align:center}
+@media(max-width:600px){.closing-poster,.recorded-videos,.final-share{padding:13px}.final-share-actions a,.final-share-actions button{flex:1 1 42%;min-width:0;padding:10px 7px;font-size:.9rem}.recording-mark{width:58px;height:58px}}
+</style>
+<script>
+(function(){
+ const url='https://abwalanwf-wq.github.io/abu-al-anouf/analysis-taiz-missile-20261230.html';
+ const title='تعز تحت الصاروخ: أطفال في الشوارع، جرحى في المستشفيات، وأسئلة لا يجوز إسكاتها | ما وراء الخبر';
+ const text=title+' — شبكة أبو الأنوف الإعلامية';
+ const enc=encodeURIComponent;
+ document.getElementById('final-share-whatsapp').href='https://wa.me/?text='+enc(text+'\n'+url);
+ document.getElementById('final-share-facebook').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
+ document.getElementById('final-share-x').href='https://twitter.com/intent/tweet?text='+enc(text)+'&url='+enc(url);
+ document.getElementById('final-share-telegram').href='https://t.me/share/url?url='+enc(url)+'&text='+enc(text);
+ const status=document.getElementById('final-share-status');
+ async function copy(){if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);return;}const t=document.createElement('textarea');t.value=url;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw new Error('copy failed');}
+ document.getElementById('final-share-copy').addEventListener('click',async()=>{try{await copy();status.textContent='تم نسخ رابط التحليل.';}catch(e){status.textContent='تعذر النسخ التلقائي؛ انسخ الرابط من شريط العنوان.';}});
+ document.getElementById('final-share-native').addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title,text,url});status.textContent='تم فتح قائمة المشاركة في الهاتف.';}else{await copy();status.textContent='تم نسخ الرابط؛ الصقه في التطبيق المطلوب.';}}catch(e){if(e&&e.name!=='AbortError')status.textContent='تعذرت المشاركة المباشرة؛ استخدم زر نسخ الرابط.';}});
+})();
+</script>
+
 <footer>شبكة أبو الأنوف الإعلامية<br>ما وراء الخبر | الخبر من مصدره… والتحقق قبل النشر<br><a href="./analysis.html" style="color:#f3cb54">العودة إلى أرشيف ما وراء الخبر</a> · <a href="./index.html" style="color:#f3cb54">الرئيسية</a></footer>
 </main></body></html>
