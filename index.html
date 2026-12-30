@@ -312,13 +312,13 @@ async function readNetworkFeed(name) {
      const link=el('a',group==='analysis'?'قراءة التحليل الكامل':'فتح المادة المستقلة','live-news-link');link.href=storyUrl;link.target='_blank';link.rel='noopener noreferrer';a.append(link);const originalSource=safeLink(item.source_url||(!independent?item.url:''));if(originalSource){const sourceLink=el('a','المصدر الأصلي','live-source');sourceLink.href=originalSource;sourceLink.target='_blank';sourceLink.rel='noopener noreferrer';a.append(sourceLink);}
      const articleId='story-'+Array.from(item.url).reduce((n,c)=>Math.imul(31,n)+c.charCodeAt(0)|0,0).toString(36).replace('-','n');
      a.id=articleId;
-     const direct=new URL(item.url,location.href);const independent=direct.origin===location.origin&&/\\.html$/i.test(direct.pathname)&&!/(?:^|\\/)(?:index|news|archive|daily-archive|issue\\d+[^/]*)\\.html$/i.test(direct.pathname);const storyUrl=independent?direct.href:(window.AANShare?.permalink(item,{items:d.items})||direct.href);
+     const direct=new URL(item.url,location.href);const independent=direct.origin===location.origin&&/\.html$/i.test(direct.pathname)&&!/(?:^|\/)(?:index|news|archive|daily-archive|issue\\d+[^/]*)\.html$/i.test(direct.pathname);const storyUrl=independent?direct.href:(window.AANShare?.permalink(item,{items:d.items})||direct.href);
      const channel='https://whatsapp.com/channel/0029VaiSgc9EAKW8zgRiKr02';
-     const message=[item.title,item.summary,'المصدر: '+item.source,'رابط الخبر: '+direct.href,'تابع شبكة أبو الأنوف الإعلامية: '+channel].filter(Boolean).join('\n\n');
+     const message=[item.title,item.summary,'المصدر: '+item.source,'رابط الخبر: '+storyUrl,'تابع شبكة أبو الأنوف الإعلامية: '+channel].filter(Boolean).join('\n\n');
      const share=el('div',null,'aan-story-share');
      const links=[['مشاركة الخبر على واتساب','https://wa.me/?text='+encodeURIComponent(message)],['تيليجرام','https://t.me/share/url?url='+encodeURIComponent(storyUrl)+'&text='+encodeURIComponent([item.title,item.summary,'المصدر: '+item.source,'تابعنا: '+channel].filter(Boolean).join('\n'))],['فيسبوك','https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(storyUrl)],['X','https://twitter.com/intent/tweet?url='+encodeURIComponent(storyUrl)+'&text='+encodeURIComponent(item.title)]];
      for(const [label,url] of links){const b=el('a',label);b.href=url;b.target='_blank';b.rel='noopener noreferrer';if(label==='مشاركة الخبر على واتساب'){b.classList.add('aan-whatsapp-story');b.setAttribute('aria-label',label+': '+item.title);}share.append(b);}
-     const copy=el('button','نسخ رابط المادة');copy.type='button';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(direct.href);copy.textContent='تم النسخ';}catch{window.prompt('انسخ رابط المادة',direct.href);}});share.append(copy);
+     const copy=el('button','نسخ رابط المادة');copy.type='button';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(storyUrl);copy.textContent='تم النسخ';}catch{window.prompt('انسخ رابط المادة',storyUrl);}});share.append(copy);
      const follow=el('a','تابعنا على واتساب');follow.href=channel;follow.target='_blank';follow.rel='noopener noreferrer';follow.className='aan-story-follow';a.append(share,follow);grid.append(a);
     }
     section.append(grid);target.append(section);
