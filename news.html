@@ -123,16 +123,16 @@ function render(items){
    poster.appendChild(node('div','تصميم تحريري توضيحي — ليس صورة أصلية للواقعة','poster-note'));
    return poster;
   }
-  var image=safeUrl(x.image)||safeUrl(x.image_url);
+  var image=safeUrl(x.image)||safeUrl(x.image_url),imageFailed=false;
   if(image){
    var img=node('img');img.src=image;img.alt=x.image_alt||x.image_credit||('صورة من المصدر: '+x.title);img.loading='lazy';img.className='live-story-photo';
-   img.onerror=function(){img.onerror=null;var poster=makeEditorialPoster();if(img.parentNode)img.parentNode.replaceChild(poster,img);};
+   img.onerror=function(){img.onerror=null;imageFailed=true;var poster=makeEditorialPoster();if(img.parentNode)img.parentNode.replaceChild(poster,img);var duplicateTitle=card.querySelector('h3');if(duplicateTitle)duplicateTitle.remove();};
    card.appendChild(img);
    if(x.image_credit)card.appendChild(node('small',x.image_credit,'live-story-credit'));
   }else{
    card.appendChild(makeEditorialPoster());
   }
-  if(image)card.appendChild(node('h3',x.title));
+  if(image&&!imageFailed)card.appendChild(node('h3',x.title));
   if(x.summary)card.appendChild(node('p',x.summary));
   card.appendChild(node('p','المصدر: '+x.source,'live-story-meta'));
   var date=new Date(x.published_at);
