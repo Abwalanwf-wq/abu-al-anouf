@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">صورة تحريرية بديلة</title>
+<desc id="desc">خلفية تحريرية عامة توضح أن الصورة الأصلية غير متاحة، ولا تمثل الواقعة.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071a35"/><stop offset="1" stop-color="#123d67"/></linearGradient><pattern id="lines" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V34" stroke="#ffffff" stroke-opacity=".045" stroke-width="3"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#lines)"/>
+<path d="M0 545Q260 485 520 555T1200 525V675H0Z" fill="#6c2948" opacity=".78"/>
+<path d="M95 105H1105" stroke="#d9ae4d" stroke-width="7"/>
+<g fill="none" stroke="#d9ae4d" stroke-width="10" opacity=".9"><circle cx="600" cy="285" r="72"/><path d="M600 230v75m-38-38h76"/></g>
+<text x="600" y="430" fill="#ffffff" font-family="Arial,sans-serif" font-size="54" text-anchor="middle" direction="rtl">صورة تحريرية بديلة</text>
+<text x="600" y="492" fill="#e8c875" font-family="Arial,sans-serif" font-size="29" text-anchor="middle" direction="rtl">الصورة الأصلية غير متاحة</text>
+<text x="600" y="610" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" direction="rtl">شبكة أبو الأنوف الإعلامية — لا تمثل هذه الصورة الواقعة</text>
+</svg>
