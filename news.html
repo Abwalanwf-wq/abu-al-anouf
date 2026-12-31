@@ -350,7 +350,32 @@ var d=await res.json();
 if(!Array.isArray(d.items))throw Error();
 
 feedItems=d.items;
-var seen=new Set();
+function normalizeStoryTitle(value){
+return String(value||'')
+.normalize('NFKC')
+.toLowerCase()
+.replace(/[\\u064B-\\u065F\\u0670\\u0640]/g,'')
+.replace(/[إأآ]/g,'ا')
+.replace(/ى/g,'ي')
+.replace(/[ؤئ]/g,function(c){return c==='ؤ'?'و':'ي';})
+.replace(/[^\\p{L}\\p{N}]+/gu,' ')
+.trim()
+.replace(/\\s+/g,' ');
+}
+
+function canonicalStoryUrl(value){
+var u=safe(value||'');
+if(!u)return '';
+try{
+var p=new URL(u);
+p.hash='';
+p.search='';
+return p.href.replace(/\\/$/,'');
+}catch(e){return '';}
+}
+
+var seenTitles=new Set();
+var seenArticleUrls=new Set();
 
 var rows=d.items.filter(function(x){
 return x&&x.title&&x.source&&safe(x.url)
@@ -380,9 +405,18 @@ return x&&x.title&&x.source&&safe(x.url)
 return Date.parse(b.published_at)-Date.parse(a.published_at);
 })
 .filter(function(x){
-var title=String(x.title||'').trim().normalize('NFKC');
-if(seen.has(title))return false;
-seen.add(title);
+var titleKey=normalizeStoryTitle(x.title);
+var articleKey=canonicalStoryUrl(x.source_url||'');
+if(!titleKey||seenTitles.has(titleKey))return false;
+if(articleKey){
+try{
+var p=new URL(articleKey);
+var genericListing=/\\/(?:news|latest|home|index)\\/?$/i.test(p.pathname);
+if(!genericListing&&seenArticleUrls.has(articleKey))return false;
+if(!genericListing)seenArticleUrls.add(articleKey);
+}catch(e){}
+}
+seenTitles.add(titleKey);
 return true;
 });
 
