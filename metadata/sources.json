@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "title": "حزمة توثيق الصور الأصلية لأخبار اليمن وتعز 26–28 ديسمبر 2026",
+  "note": "لا تُنزّل الأداة أي صورة قبل ضبط approved_for_republication=true بعد التحقق من حقوق إعادة النشر. الروابط أدناه مرجع للمراجعة وليست إذناً تلقائياً.",
+  "items": [
+    {
+      "id": "taiz-school-strike-2026-12-26",
+      "title": "تعز: هجوم استهدف مدرسة تؤوي نازحين",
+      "event_date": "2026-12-26",
+      "article_url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-taiz-school-strike-2026-12-26.html",
+      "source": "رويترز",
+      "source_url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/",
+      "filename": "taiz-school-strike-2026-12-26.jpg",
+      "image_url": "",
+      "image_status": "no_direct_image_verified",
+      "image_credit": "لا توجد صورة أصلية مباشرة موثقة في صفحة الخبر الحالية.",
+      "approved_for_republication": false
+    },
+    {
+      "id": "fajr-yemen-operations-2026-12-26",
+      "title": "القوات الحكومية تعلن 723 عملية استهداف على سبع جبهات",
+      "event_date": "2026-12-26",
+      "article_url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-operation-fajr-yemen-723-2026-12-26.html",
+      "source": "عرب نيوز",
+      "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-hit-houthi-elements-positions-in-723-targeting-operations-3017847",
+      "filename": "fajr-yemen-operations-2026-12-26.webp",
+      "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/8dbc47d3-9ec9-4738-a3f9-ba328c998875.webp",
+      "image_status": "source_image_found_rights_review_required",
+      "image_credit": "الصورة المنشورة مع تقرير عرب نيوز؛ يلزم التحقق من شروط إعادة النشر.",
+      "approved_for_republication": false
+    },
+    {
+      "id": "marib-parties-taiz-siege-2026-12-26",
+      "title": "ثمانية أحزاب في مأرب تدعو إلى تحريك الجبهات ورفع حصار تعز",
+      "event_date": "2026-12-26",
+      "article_url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-marib-parties-taiz-siege-2026-12-26.html",
+      "source": "يمن مونيتور",
+      "source_url": "https://yemen.binamer.org/en/e/20261226T0300Z/",
+      "filename": "marib-parties-taiz-siege-2026-12-26.jpg",
+      "image_url": "",
+      "image_status": "no_direct_image_verified",
+      "image_credit": "لا توجد صورة أصلية مباشرة موثقة في صفحة الخبر الحالية.",
+      "approved_for_republication": false
+    },
+    {
+      "id": "ras-isa-ships-2026-12-26",
+      "title": "التحالف يعلن اتخاذ إجراء بحق أربع سفن اتُّهمت بتهريب إمدادات عبر رأس عيسى",
+      "event_date": "2026-12-26",
+      "article_url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-ras-isa-ships-2026-12-26.html",
+      "source": "رويترز؛ الصورة المنشورة من الشرق الأوسط",
+      "source_url": "https://english.aawsat.com/gulf/5357154-coalition-action-taken-against-4-vessels-smuggling-vital-resources-ras-isa-port",
+      "filename": "ras-isa-ships-2026-12-26.webp",
+      "image_url": "https://static.srpcdigital.com/styles/1037xauto/public/2026-12/1926022.jpeg.webp?VersionId=ztgAH3rILp7ZAuyXWcT8Uk6GY5d_IQ99",
+      "image_status": "source_image_found_rights_review_required",
+      "image_credit": "الصورة: الشرق الأوسط، وفق التسمية المنشورة في صفحة الخبر؛ يلزم التحقق من حقوق إعادة النشر.",
+      "approved_for_republication": false
+    },
+    {
+      "id": "aden-solidarity-2026-12-28",
+      "title": "عدن تحتشد تضامناً مع تعز والصبيحة وتطالب برفع الحصار",
+      "event_date": "2026-12-28",
+      "article_url": "https://abwalanwf-wq.github.io/abu-al-anouf/news-aden-solidarity-2026-12-28.html",
+      "source": "يمن مونيتور",
+      "source_url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192314",
+      "filename": "news-1-aden-solidarity.jpg",
+      "image_url": "",
+      "image_status": "local_image_already_referenced",
+      "image_credit": "الصورة المرفقة مع المادة؛ تُحفظ علامة المصدر الظاهرة عليها.",
+      "approved_for_republication": false
+    }
+  ]
+}
