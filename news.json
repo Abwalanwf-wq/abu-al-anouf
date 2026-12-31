@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "أرشيف المحادثة: الأخبار اليمنية وتعز ومأرب والتحركات الدبلوماسية",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/conversation-archive-yemen-taiz-2026-12-31.html",
+      "source": "أرشيف شبكة أبو الأنوف الإعلامية – رابط المحادثة الأصلية",
+      "source_url": "https://chatgpt.com/share/6b357b99-e970-83eb-a892-1fbb640843bf",
+      "summary": "فهرس للمحادثة الأصلية ومرفقاتها، ومحاور الرصد اليمني والاستجابة الإنسانية في تعز والتحليل الدبلوماسي بشأن لقاء العليمي والصين. يتيح رابط المصدر الأصلي الرجوع إلى الرسائل والصور كما وردت.",
+      "category": "أرشيف المحادثات | توثيق",
+      "section": "archive",
+      "status": "published",
+      "verification": "source_conversation_linked",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T21:15:00+03:00",
+      "date_precision": "day"
+    },
+    {
       "title": "العليمي والصين: دعم مؤسسات الدولة ورفع حصار تعز أمام اختبار الدبلوماسية الدولية",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/analysis-china-taiz-2026-12-30.html",
       "source": "شبكة أبو الأنوف الإعلامية، استناداً إلى الموقع الرسمي لرئيس مجلس القيادة الرئاسي ووكالة سبأ ووزارة الخارجية",
@@ -6762,7 +6776,7 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2026-12-31T18:00:00+03:00",
+  "updated_at": "2026-12-31T21:15:00+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
