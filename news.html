@@ -170,8 +170,10 @@ im.onerror=function(){
 if(imageIndex<photoCandidates.length){
 im.src=photoCandidates[imageIndex++];
 }else{
-im.remove();
-credit.textContent='تعذّر تحميل الصور المرتبطة بالمادة؛ لم يتم استبدالها بصورة غير موثقة.';
+im.onerror=null;
+im.src='assets/news-illustrations/news-image-placeholder.svg';
+im.alt='صورة تحريرية بديلة — لا تمثل الواقعة';
+credit.textContent='صورة تحريرية بديلة من الشبكة؛ لا تمثل الواقعة ولا تُعد صورة أصلية للخبر.';
 credit.classList.add('image-unavailable');
 }
 };
@@ -181,8 +183,14 @@ card.appendChild(credit);
 im.src=photoCandidates[imageIndex++];
 
 }else{
-card.appendChild(el('p',
-'لا تتوفر صورة مرخصة مرتبطة بالمادة؛ شعار الشبكة ليس صورة خبر.',
+var placeholder=el('img');
+placeholder.src='assets/news-illustrations/news-image-placeholder.svg';
+placeholder.alt='صورة تحريرية بديلة — لا تمثل الواقعة';
+placeholder.loading='lazy';
+placeholder.className='live-story-photo';
+card.appendChild(placeholder);
+card.appendChild(el('small',
+'صورة تحريرية بديلة من الشبكة؛ لا تمثل الواقعة ولا تُعد صورة أصلية للخبر.',
 'image-unavailable'
 ));
 }
