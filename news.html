@@ -33,6 +33,14 @@ small{display:block;color:#526174}
 .live-story p{padding-inline:16px;color:#e3eaf2}
 .live-story .live-story-meta{font-size:13px;color:#c3d2e2}
 .live-story .image-unavailable{margin:14px;padding:12px;background:#102e53;border:1px dashed #d9ac52;border-radius:9px;color:#f3d38a}
+.live-story-poster{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:250px;aspect-ratio:16/9;margin:12px 14px 0;padding:24px 22px;text-align:center;overflow:hidden;border:1px solid #d9ac52;border-radius:10px;background:radial-gradient(circle at 50% 35%,#174879 0,#0b2b50 48%,#06172f 100%);color:#fff}
+.live-story-poster:before,.live-story-poster:after{content:"";position:absolute;left:8%;right:8%;height:2px;background:#d9ac52;opacity:.9}
+.live-story-poster:before{top:18px}.live-story-poster:after{bottom:18px}
+.live-story-poster img{width:64px;height:64px;object-fit:contain;border-radius:9px;border:1px solid #d9ac52;background:#fff}
+.live-story-poster .poster-brand{color:#f3d38a;font-weight:800;font-size:14px}
+.live-story-poster h3{position:relative;z-index:1;margin:0;padding:0 5px;color:#fff;font-size:clamp(19px,3.4vw,27px);line-height:1.65}
+.live-story-poster .poster-note{color:#f3d38a;font-size:11px;line-height:1.5}
+@media(max-width:600px){.live-story-poster{aspect-ratio:4/3;min-height:230px;margin:10px 10px 0;padding:22px 14px}.live-story-poster img{width:54px;height:54px}.live-story-poster h3{font-size:20px}}
 .live-story details{margin:12px 16px 16px;padding:12px;background:#102e53;border:1px solid #34516d;border-radius:10px;color:#f3f6fa}
 .live-story details summary{cursor:pointer;color:#f3d38a;font-weight:800}
 .live-story details a,.live-story>a{display:inline-block;margin:8px 16px;color:#f3d38a;font-weight:700}
@@ -107,9 +115,24 @@ function render(items){
  rows.forEach(function(x){
   var card=node('article',null,'live-story');
   card.appendChild(node('div','شبكة أبو الأنوف الإعلامية | وعي يصنع الفرق','live-story-brand'));
+  function makeEditorialPoster(){
+   var poster=node('div',null,'live-story-poster');
+   var logo=node('img');logo.src=new URL('logo-abu-al-anouf-upload.jpg',root).href;logo.alt='شعار شبكة أبو الأنوف الإعلامية';logo.loading='lazy';poster.appendChild(logo);
+   poster.appendChild(node('div','شبكة أبو الأنوف الإعلامية','poster-brand'));
+   poster.appendChild(node('h3',x.title));
+   poster.appendChild(node('div','تصميم تحريري توضيحي — ليس صورة أصلية للواقعة','poster-note'));
+   return poster;
+  }
   var image=safeUrl(x.image)||safeUrl(x.image_url);
-  if(image){var img=node('img');img.src=image;img.alt=x.image_credit||('صورة توضيحية: '+x.title);img.loading='lazy';img.className='live-story-photo';img.onerror=function(){img.onerror=null;img.remove();card.insertBefore(node('small','لا تتوفر صورة صالحة لهذه المادة؛ لم نستبدلها بصورة مضللة.','image-unavailable'),card.children[1]||null);};card.appendChild(img);if(x.image_credit)card.appendChild(node('small',x.image_credit,'live-story-credit'));}
-  card.appendChild(node('h3',x.title));
+  if(image){
+   var img=node('img');img.src=image;img.alt=x.image_alt||x.image_credit||('صورة من المصدر: '+x.title);img.loading='lazy';img.className='live-story-photo';
+   img.onerror=function(){img.onerror=null;var poster=makeEditorialPoster();if(img.parentNode)img.parentNode.replaceChild(poster,img);};
+   card.appendChild(img);
+   if(x.image_credit)card.appendChild(node('small',x.image_credit,'live-story-credit'));
+  }else{
+   card.appendChild(makeEditorialPoster());
+  }
+  if(image)card.appendChild(node('h3',x.title));
   if(x.summary)card.appendChild(node('p',x.summary));
   card.appendChild(node('p','المصدر: '+x.source,'live-story-meta'));
   var date=new Date(x.published_at);
