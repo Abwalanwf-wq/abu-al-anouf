@@ -1,66 +1,72 @@
 #!/usr/bin/env python3
+"""Download explicitly identified source images after editorial rights approval.
+
+The script deliberately does not scrape arbitrary page images: that can select
+logos, avatars, or unrelated archive photographs.
+"""
 import json
-import re
-from pathlib import Path
-from urllib.parse import urljoin
-import requests
-from bs4 import BeautifulSoup
+import mimetypes
+import os
+import pathlib
+import tempfile
+import urllib.error
+import urllib.request
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = pathlib.Path(__file__).resolve().parent
 MANIFEST = ROOT / "metadata" / "sources.json"
-OUT = ROOT / "images" / "originals"
-OUT.mkdir(parents=True, exist_ok=True)
-
+OUT = ROOT / "assets" / "images" / "originals"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AbuAlAnoufMedia/1.0)"}
+MAX_BYTES = 20 * 1024 * 1024
 
-def get_image_url(article_url):
-    response = requests.get(article_url, headers=HEADERS, timeout=30)
-    response.raise_for_status()
-    soup = BeautifulSoup(response.text, "html.parser")
-    candidates = [
-        ("property", "og:image"),
-        ("name", "twitter:image"),
-        ("name", "twitter:image:src"),
-    ]
-    for attr, value in candidates:
-        tag = soup.find("meta", attrs={attr: value})
-        if tag and tag.get("content"):
-            return urljoin(article_url, tag["content"])
-    # fallback: first substantial image in article page
-    for img in soup.find_all("img"):
-        src = img.get("src") or img.get("data-src")
-        if src and not re.search(r"logo|avatar|icon|banner", src, re.I):
-            return urljoin(article_url, src)
-    raise RuntimeError("لم يُعثر على صورة في صفحة المصدر")
+
+def download(item):
+    if item.get("approved_for_republication") is not True:
+        return "معلّق: لم تُعتمد حقوق إعادة النشر"
+    url = (item.get("image_url") or "").strip()
+    filename = pathlib.Path(item.get("filename", "")).name
+    if not url.startswith(("https://", "http://")) or not filename:
+        return "معلّق: رابط الصورة أو اسم الملف غير صالح"
+
+    request = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(request, timeout=40) as response:
+            content_type = response.headers.get("Content-Type", "").split(";", 1)[0].lower()
+            if not content_type.startswith("image/"):
+                return f"تجاوز: نوع المحتوى ليس صورة ({content_type or 'غير معروف'})"
+            data = response.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            return "تجاوز: حجم الصورة أكبر من 20 ميغابايت"
+        if len(data) < 1024:
+            return "تجاوز: ملف الصورة صغير أو غير مكتمل"
+
+        OUT.mkdir(parents=True, exist_ok=True)
+        target = OUT / filename
+        fd, temp_name = tempfile.mkstemp(prefix=filename + ".", dir=str(OUT))
+        try:
+            with os.fdopen(fd, "wb") as handle:
+                handle.write(data)
+            os.replace(temp_name, target)
+        finally:
+            if os.path.exists(temp_name):
+                os.unlink(temp_name)
+        return f"تم التنزيل: {target.relative_to(ROOT)} ({len(data)} bytes)"
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        return f"فشل التنزيل: {exc}"
+
 
 def main():
-    items = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    if not MANIFEST.is_file():
+        raise SystemExit(f"ملف البيانات غير موجود: {MANIFEST}")
+    data = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    items = data.get("items") if isinstance(data, dict) else None
+    if not isinstance(items, list):
+        raise SystemExit("بنية metadata/sources.json غير صحيحة: items يجب أن تكون قائمة")
+
     for item in items:
-        target = OUT / item["filename"]
-        if target.exists() and target.stat().st_size > 10_000:
-            print(f"موجود مسبقاً: {target.name}")
+        if not isinstance(item, dict):
             continue
-        url = item.get("image_url") or ""
-        if not url:
-            try:
-                url = get_image_url(item["article_url"])
-            except Exception as exc:
-                print(f"تعذر استخراج صورة {item['id']}: {exc}")
-                continue
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=45, stream=True)
-            r.raise_for_status()
-            content_type = r.headers.get("Content-Type", "")
-            if not content_type.startswith("image/"):
-                print(f"تجاوز رابطاً ليس صورة: {item['id']} ({content_type})")
-                continue
-            with target.open("wb") as f:
-                for chunk in r.iter_content(1024 * 64):
-                    if chunk:
-                        f.write(chunk)
-            print(f"تم التنزيل: {target.name} ← {url}")
-        except Exception as exc:
-            print(f"فشل تنزيل {item['id']}: {exc}")
+        print(f"{item.get('id', 'بدون معرّف')}: {download(item)}")
+
 
 if __name__ == "__main__":
     main()
