@@ -106,7 +106,7 @@ function render(items){
   if(!x||x.status!=='published'||!x.title||!x.source||!safeUrl(x.url)||allowed.indexOf(x.verification)<0)return;
   if(x.section!=='news'&&x.section!=='newsletter')return;
   var stamp=Date.parse(x.published_at||'');
-  if(!isFinite(stamp)||stamp>now||now-stamp>172800000)return;
+  if(!isFinite(stamp)||stamp>now||now-stamp>=172800000)return;
   var key=String(x.title).replace(/\s+/g,' ').trim().toLowerCase();
   if(!key||seen[key])return;seen[key]=true;rows.push(x);
  });
