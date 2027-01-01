@@ -53,10 +53,35 @@ jobs:
           git add news.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh live news feed for newsletter and ticker"
-            # Rebase the feed commit onto the latest main before pushing.
-            # This preserves concurrent non-feed commits and fails safely on conflicts.
-            git pull --rebase origin main
-            git push
+            # Retry safely if another writer updates main during this run.
+            # On a news.json conflict, discard only this unpushed feed commit,
+            # reload the latest main, and recollect/merge against that exact feed.
+            pushed=false
+            for attempt in 1 2 3; do
+              git fetch origin main
+              if git rebase origin/main; then
+                if git push origin HEAD:main; then
+                  pushed=true
+                  break
+                fi
+              else
+                git rebase --abort || true
+                git reset --hard origin/main
+                python scripts/update_news.py
+                git add news.json
+                if git diff --cached --quiet; then
+                  echo "Latest feed already contains all available changes."
+                  pushed=true
+                  break
+                fi
+                git commit -m "Refresh live news feed after concurrent update"
+              fi
+              sleep 3
+            done
+            if [ "$pushed" != true ]; then
+              echo "Could not publish feed safely after three attempts."
+              exit 1
+            fi
           else
             echo "No feed changes to publish."
           fi
