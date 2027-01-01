@@ -108,7 +108,7 @@ def fetch_source(label, domain, now):
         # Require an explicit Yemen-related signal in the actual headline.
         # RSS descriptions and publisher labels are not relevance evidence.
         searchable_title = headline.casefold()
-        if not any(term.casefold() in searchable_title for term in YEMEN_RELEVANCE_TERMS):
+        if not any(re.search(r"(?<!\\w)" + re.escape(term.casefold()) + r"(?!\\w)", searchable_title) for term in YEMEN_RELEVANCE_TERMS):
             continue
         found.append({
             "title": headline,
