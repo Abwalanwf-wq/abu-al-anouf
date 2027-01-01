@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "العليمي يوسع التحرك الدولي لإنهاء حصار تعز وتشديد حظر تسليح الحوثيين واستعادة مؤسسات الدولة",
+      "url": "https://abwalanwf-wq.github.io/abu-al-anouf/alimi-diplomatic-movements-2027-01-01.html",
+      "source_url": "https://abwalanwf-wq.github.io/abu-al-anouf/alimi-diplomatic-movements-2027-01-01.html",
+      "source": "شبكة أبو الأنوف الإعلامية",
+      "summary": "تقرير إخباري وتحليلي عن لقاءات رشاد العليمي مع الجانب الصيني والأمريكي، ومساعي حظر توريد الأسلحة، ودعم مؤسسات الدولة، ومتابعة حصار تعز.",
+      "section": "newsletter",
+      "category": "سياسة | دبلوماسية | تعز",
+      "status": "published",
+      "verification": "attributed",
+      "published_at": "2027-01-01T19:00:00+03:00",
+      "event_date": "2027-01-01",
+      "date_precision": "day"
+    },
+    {
       "title": "الموجز اليمني — خمسة مستجدات من تعز والتطورات العسكرية | 1 يناير 2027",
       "url": "https://abwalanwf-wq.github.io/abu-al-anouf/conversation-yemen-news-2027-01-01.html",
       "source_url": "https://abwalanwf-wq.github.io/abu-al-anouf/conversation-yemen-news-2027-01-01.html",
@@ -7150,7 +7164,7 @@
       "date_precision": "day"
     }
   ],
-  "updated_at": "2027-01-01T16:55:00+03:00",
+  "updated_at": "2027-01-01T19:00:00+03:00",
   "current_issue": 66,
   "current_edition_date": "2026-12-08"
 }
