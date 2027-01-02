@@ -34,7 +34,7 @@ function render(items,updated){if(!target)return;target.replaceChildren();
  const hdr=node('div',null,'live-header');hdr.append(node('h2','أحدث الأخبار المنشورة في الموقع'));
  hdr.append(node('span','آخر تحديث للمحتوى المنشور: '+date(updated),'live-updated'));target.append(hdr);
  const grid=node('div',null,'live-grid');for(const item of items.slice(0,target.dataset.all==='true'?50:7)){
-  const card=node('article',null,'live-story');if(item.image){let pic=isSafe(item.image);if(pic){let im=node('img');im.src=pic;im.alt='صورة توضيحية: '+item.title;im.className='live-photo';im.loading='lazy';card.append(im);if(item.image_credit)card.append(node('small',item.image_credit,'live-photo-credit'));}}
+  const card=node('article',null,'live-story');let pic=item.image&&isSafe(item.image);if(pic){let im=node('img');im.src=pic;im.alt='صورة توضيحية: '+item.title;im.className='live-photo';im.loading='lazy';im.onerror=()=>{im.onerror=null;let fallback=node('div','شبكة أبو الأنوف الإعلامية\n'+item.title,'live-photo-fallback');im.replaceWith(fallback);};card.append(im);if(item.image_credit)card.append(node('small',item.image_credit,'live-photo-credit'));}else{card.append(node('div','شبكة أبو الأنوف الإعلامية\n'+item.title,'live-photo-fallback'));}
   card.append(node('div',(item.category||'أخبار')+' • '+date(item.published_at),'live-source'));
   card.append(node('h3',item.title));if(item.summary)card.append(node('p',item.summary));
   card.append(node('div','المصدر: '+item.source,'live-source'));
